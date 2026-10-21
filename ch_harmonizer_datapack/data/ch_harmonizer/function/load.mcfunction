@@ -1,0 +1,47 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:load
+#||
+#||    # tags/function
+#||        @minecraft:load
+#||
+#|| ------ End ------ ||#
+
+scoreboard objectives add ch_harmonizer.random dummy
+scoreboard objectives add ch_harmonizer.sifter_amount dummy
+scoreboard objectives add ch_harmonizer.axis_x dummy
+scoreboard objectives add ch_harmonizer.axis_y dummy
+scoreboard objectives add ch_harmonizer.axis_angle dummy
+scoreboard objectives add ch_harmonizer.axis_angle_y dummy
+scoreboard objectives add ch_harmonizer.set_axis_rerun dummy
+scoreboard objectives add ch_harmonizer.movement_rerun dummy
+scoreboard objectives add ch_harmonizer.height.own dummy
+scoreboard objectives add ch_harmonizer.height.target dummy
+scoreboard objectives add ch_harmonizer.target.id dummy
+scoreboard objectives add ch_harmonizer.attacked_amount dummy
+scoreboard objectives add ch_harmonizer.success_to_moving_forward dummy
+scoreboard objectives add ch_harmonizer.amount dummy
+scoreboard players set $ch_harmonizer.number.0 ch_harmonizer.amount 0
+scoreboard objectives add ch_harmonizer.despawn dummy
+scoreboard objectives add ch_harmonizer.despawn.random dummy
+scoreboard objectives add ch_harmonizer.check_move dummy
+scoreboard objectives add ch_harmonizer.poise dummy
+scoreboard objectives add ch_harmonizer.check_distance dummy
+
+scoreboard objectives add ch_harmonizer.attack.cooldown.1 dummy
+scoreboard objectives add ch_harmonizer.attack.cooldown.2 dummy
+scoreboard objectives add ch_harmonizer.attack.cooldown.3 dummy
+scoreboard objectives add ch_harmonizer.attack.cooldown.4 dummy
+
+scoreboard objectives add ch_harmonizer_motion_x1 dummy
+scoreboard objectives add ch_harmonizer_motion_x2 dummy
+scoreboard objectives add ch_harmonizer_motion_y1 dummy
+scoreboard objectives add ch_harmonizer_motion_y2 dummy
+scoreboard objectives add ch_harmonizer_motion_z1 dummy
+scoreboard objectives add ch_harmonizer_motion_z2 dummy
+
+scoreboard objectives add ch_harmonizer.complex_particles.tick dummy
+
+scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.count dummy
+scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.x dummy
+scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.y dummy
+scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.z dummy

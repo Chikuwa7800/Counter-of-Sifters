@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:sub",
+  "right": {
+      "type": "score",
+      "target": "this",
+      "score": "ch_custom_entity.health.collision"
+    },
+    "left": 100000
+}

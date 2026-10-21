@@ -1,0 +1,1 @@
+particle item{item:"lapis_lazuli"} ~ ~ ~ 0.0125 0.0125 0.0125 0 5

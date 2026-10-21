@@ -1,0 +1,10 @@
+particle minecraft:explosion ~ ~ ~ 0.75 0.75 0.75 0 10
+particle minecraft:poof ~ ~ ~ 0 0 0 0.2 10
+particle minecraft:wax_on ~ ~ ~ 1 1 1 0 20
+particle minecraft:noxious_gas ~ ~ ~ 0 0 0 0.3 30
+particle minecraft:noxious_gas ~ ~ ~ 0 0 0 0.1 20
+particle minecraft:flash{color:-6656} ~ ~ ~ 0 0 0 0 1
+execute positioned ~-1.5 ~-0.5 ~-1.5 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=3,dy=0,dz=3] run damage @s 3 ch_harmonizer:glob_explotion
+summon area_effect_cloud ~ ~ ~ {Duration:100,Radius:2,RadiusOnUse:0,DurationOnUse:0,ReapplicationDelay:0,custom_particle:{type:"entity_effect",color:[1,0.941,0,1]},potion_contents:{custom_effects:[{id:"slowness",duration:5,amplifier:2}]},Tags:["ch_groobler_sentinel.glob.area_effect"]}
+execute on passengers run kill @s
+kill @s

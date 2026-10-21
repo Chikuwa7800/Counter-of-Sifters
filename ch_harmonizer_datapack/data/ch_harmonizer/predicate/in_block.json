@@ -1,0 +1,9 @@
+{    
+    "type": "location_check",
+    "predicate": {
+        "can_see_sky": true,
+        "block": {
+            "blocks": "#ch_harmonizer:does_not_cause_suffocate"
+        }
+    }
+}

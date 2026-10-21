@@ -1,0 +1,91 @@
+{
+  "description": {
+    "text": "harmonizer"
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "saddle"
+  ],
+  "supported_items": "minecraft:saddle",
+  "weight": 1,
+  "primary_items": "saddle",
+  "effects": {
+    "minecraft:damage_protection": [
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:witch_resistant_to",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 6.25
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:witch_resistant_to",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 0
+        }
+      }
+    ],
+    "damage_immunity": [
+      {
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "damage_source_properties",
+              "predicate": {
+                "tags": [
+                  {
+                    "id": "in_wall",
+                    "expected": true
+                  }
+                ]
+              }
+            },
+            {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:entity_tags": {
+                  "none_of": [
+                    "ch_harmonizer.suffocating"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "effect": {}
+      }
+    ]
+  }
+}

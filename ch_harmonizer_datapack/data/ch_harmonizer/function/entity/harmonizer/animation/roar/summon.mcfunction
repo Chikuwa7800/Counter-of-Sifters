@@ -1,0 +1,14 @@
+execute store result score @s ch_harmonizer.random run random value 1..2
+function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"wild_sentinel"}
+execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"wild_sentinel"}
+
+execute store result score @s ch_harmonizer.random run random value 1..2
+function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"baby_sentinel"}
+execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"baby_sentinel"}
+
+execute store result score @s ch_harmonizer.random run random value 1..2
+function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"crested_sentinel"}
+execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"crested_sentinel"}
+
+execute store result score @s ch_harmonizer.random run random value 1..2
+execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"groobler_sentinel"}

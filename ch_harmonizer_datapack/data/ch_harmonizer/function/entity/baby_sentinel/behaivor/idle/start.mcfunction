@@ -1,0 +1,14 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/baby_sentinel/behaivor/idle/start
+#||
+#||    # function
+#||        @ch_harmonizer:entity/baby_sentinel/behaivor/set_target
+#||        @ch_harmonizer:entity/baby_sentinel/_1_summon
+#||
+#|| ------ End ------ ||#
+function ch_harmonizer:entity/baby_sentinel/animation/reset
+tag @s add ch_harmonizer.root.behaive.idle
+tag @s add ch_custom_entity.behaving
+function ch_harmonizer:entity/baby_sentinel/behaivor/can_move
+execute on vehicle run data remove entity @s Brain."memories"."minecraft:angry_at"
+execute on vehicle run data remove entity @s data."target_id"

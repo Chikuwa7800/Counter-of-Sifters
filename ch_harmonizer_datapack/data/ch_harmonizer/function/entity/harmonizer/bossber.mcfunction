@@ -1,0 +1,13 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/bossber
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/tick
+#||
+#|| ------ End ------ ||#
+tag @s add ch_harmonizer.has_bossber
+$bossbar add ch_harmonizer:harmonizer.$(id) {translate:"entity.ch_harmonizer.harmonizer"}
+$bossbar set ch_harmonizer:harmonizer.$(id) color red
+$bossbar set ch_harmonizer:harmonizer.$(id) max 26600
+$bossbar set ch_harmonizer:harmonizer.$(id) style notched_6
+$bossbar set ch_harmonizer:harmonizer.$(id) players @a

@@ -1,0 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/death/remove
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/death/tick
+#||
+#|| ------ End ------ ||#
+execute positioned ^ ^ ^-2 run particle poof ~ ~8 ~ 2 4 2 0 30 force
+$bossbar remove ch_harmonizer:harmonizer.$(id)
+function z_ch_harmonizer_model:harmonizer/remove/this

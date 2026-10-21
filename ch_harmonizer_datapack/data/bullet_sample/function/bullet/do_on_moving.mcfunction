@@ -1,0 +1,5 @@
+## 移動時に再起実行
+ # hit検知
+ function bullet_sample:bullet/check_hit
+ # 処理
+  $function $(tick)

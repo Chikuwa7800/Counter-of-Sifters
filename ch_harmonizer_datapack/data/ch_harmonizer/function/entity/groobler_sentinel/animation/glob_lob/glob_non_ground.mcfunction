@@ -1,0 +1,2 @@
+execute positioned ^ ^ ^0.5 unless block ~ ~ ~ #bullet_sample:no_collision run return run function ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/on_ground with entity @s data
+$tp @s ^ ^ ^0.5 ~ ~$(angle)

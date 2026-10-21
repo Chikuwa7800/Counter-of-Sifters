@@ -1,0 +1,15 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/death/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/check_death
+#||
+#|| ------ End ------ ||#
+function ch_harmonizer:entity/harmonizer/animation/reset
+
+
+function z_ch_harmonizer_model:harmonizer/variants/default/apply
+function z_ch_harmonizer_model:harmonizer/animations/death/play
+tag @s add ch_harmonizer.root.animation.death
+tag @s add ch_custom_entity.death
+$execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}

@@ -1,0 +1,11 @@
+{
+	"replace": false,
+	"values": [
+		"z_ch_harmonizer_model:baby_sentinel/on_load",
+		"z_ch_harmonizer_model:crested_sentinel/on_load",
+		"z_ch_harmonizer_model:floaty_sentinel/on_load",
+		"z_ch_harmonizer_model:groobler_sentinel/on_load",
+		"z_ch_harmonizer_model:harmonizer/on_load",
+		"z_ch_harmonizer_model:wild_sentinel/on_load"
+	]
+}

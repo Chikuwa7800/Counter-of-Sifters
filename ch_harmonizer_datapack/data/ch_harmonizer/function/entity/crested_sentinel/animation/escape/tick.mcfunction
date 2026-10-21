@@ -1,0 +1,17 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/crested_sentinel/animation/backstep/tick
+#||
+#||    # function
+#||        @ch_harmonizer:entity/crested_sentinel/tick
+#||
+#|| ------ End ------ ||#
+scoreboard players add @s ch_custom_entity.animation.tick 1
+$execute if score @s ch_custom_entity.animation.tick matches 0 on vehicle facing entity @a[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~180 0
+$execute if score @s ch_custom_entity.animation.tick matches 0 facing entity @a[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~180 0
+execute if score @s ch_custom_entity.animation.tick matches 0 run function z_ch_harmonizer_model:crested_sentinel/animations/walk_hostile/play
+execute if score @s ch_custom_entity.animation.tick matches 0..14 on vehicle positioned ^ ^ ^0.75 if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.35 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.5 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.75 ~ #ch_harmonizer:no_collision_exclude_liquid rotated ~ 0 run tp @s ~ ~ ~
+execute if score @s ch_custom_entity.animation.tick matches 0..14 on vehicle run data merge entity @s {OnGround:1b}
+execute unless score @s ch_custom_entity.animation.tick matches 0..14 run scoreboard players set @s ch_harmonizer.attack.cooldown.2 60
+execute unless score @s ch_custom_entity.animation.tick matches 0..14 run function ch_harmonizer:entity/crested_sentinel/animation/end_attack
+$execute if entity @a[scores={eii.entity_id=$(targeting_id)},limit=1,distance=9..] run scoreboard players set @s ch_harmonizer.attack.cooldown.2 60
+$execute if entity @a[scores={eii.entity_id=$(targeting_id)},limit=1,distance=9..] run function ch_harmonizer:entity/crested_sentinel/animation/end_attack

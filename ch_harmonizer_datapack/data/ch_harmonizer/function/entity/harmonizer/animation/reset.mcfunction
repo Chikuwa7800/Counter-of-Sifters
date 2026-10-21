@@ -1,0 +1,29 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/reset
+#||
+#||    # function
+#||        @ch_custom_entity:entity/death
+#||        @ch_harmonizer:entity/harmonizer/animation/buff/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/death/play
+#||        @ch_harmonizer:entity/harmonizer/animation/gravity_slam/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/move/end
+#||        @ch_harmonizer:entity/harmonizer/animation/move/play
+#||        @ch_harmonizer:entity/harmonizer/animation/roar/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/swipe/tick
+#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/find_target
+#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/start
+#||        @ch_harmonizer:entity/harmonizer/behaivor/random_root
+#||
+#|| ------ End ------ ||#
+function z_ch_harmonizer_model:harmonizer/animations/pause_all
+scoreboard players set @s ch_custom_entity.animation.tick -1
+tag @s remove ch_custom_entity.behaving
+tag @s remove ch_harmonizer.root.animation.death
+tag @s remove ch_harmonizer.root.animation.roar
+tag @s remove ch_harmonizer.root.animation.swipe
+tag @s remove ch_harmonizer.root.animation.gravity_slam
+tag @s remove ch_harmonizer.root.animation.buff
+tag @s remove ch_harmonizer.root.animation.idle
+tag @s remove ch_harmonizer.root.animation.move
+tag @s remove ch_harmonizer.root.near_to_target
+tag @s remove ch_harmonizer.root.behaive.idle

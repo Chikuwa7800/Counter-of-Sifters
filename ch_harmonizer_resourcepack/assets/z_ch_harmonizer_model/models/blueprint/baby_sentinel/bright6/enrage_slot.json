@@ -1,0 +1,50 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_enrage_slot": "z_ch_harmonizer_model:blueprint/baby_sentinel/unenraged"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [6.49, 3.99, 6.49],
+			"to": [9.51, 8.01, 9.51],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8.5, 4, 7.5]
+			},
+			"faces": {
+				"north": {
+					"uv": [13.25, 0.75, 14, 1.75],
+					"texture": "#slot_enrage_slot"
+				},
+				"east": {
+					"uv": [12.5, 0.75, 13.25, 1.75],
+					"texture": "#slot_enrage_slot"
+				},
+				"south": {
+					"uv": [14.75, 0.75, 15.5, 1.75],
+					"texture": "#slot_enrage_slot"
+				},
+				"west": {
+					"uv": [14, 0.75, 14.75, 1.75],
+					"texture": "#slot_enrage_slot"
+				},
+				"up": {
+					"uv": [14, 0.75, 13.25, 0],
+					"texture": "#slot_enrage_slot"
+				},
+				"down": {
+					"uv": [14.75, 0, 14, 0.75],
+					"texture": "#slot_enrage_slot"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"index": 0,
+		"cases": [
+			{
+				"when": "enraged",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/enrage_slot/enraged",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/enrage_slot",
+			"tints": [
+				{"type": "minecraft:dye", "default": [1, 1, 1]}
+			]
+		}
+	}
+}

@@ -1,0 +1,1 @@
+function ch_harmonizer:entity/groobler_sentinel/_1_summon

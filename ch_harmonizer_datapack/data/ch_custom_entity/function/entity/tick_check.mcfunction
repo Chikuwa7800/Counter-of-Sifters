@@ -1,0 +1,14 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_custom_entity:entity/tick_check
+#||
+#||    # function
+#||        @ch_custom_entity:tick
+#||
+#|| ------ End ------ ||#
+$function $(tick) with entity @s data
+$execute if entity @s[tag=!ch_custom_entity.death] run function ch_custom_entity:entity/behavior/$(behavior)/tick with entity @s data
+
+
+execute if entity @s[tag=ch_custom_entity.death] run return fail
+$execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run function ch_custom_entity:entity/health with entity @n[tag=ch_custom_entity.root] data
+execute if score @s ch_custom_entity.health.now matches ..0 run function ch_custom_entity:entity/death with entity @s data

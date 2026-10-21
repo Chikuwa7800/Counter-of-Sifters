@@ -1,0 +1,6 @@
+{
+    "effects": "hurt",
+    "exhaustion": 0.25,
+    "message_id": "explosion",
+    "scaling": "always"
+}

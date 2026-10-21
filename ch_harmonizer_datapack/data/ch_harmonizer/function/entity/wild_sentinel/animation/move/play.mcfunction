@@ -1,0 +1,12 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/wild_sentinel/animation/move/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/wild_sentinel/move
+#||
+#|| ------ End ------ ||#
+tag @s remove ch_harmonizer.root.animation.idle
+tag @s remove ch_harmonizer.root.animation.idle_hostile
+function z_ch_harmonizer_model:wild_sentinel/animations/pause_all
+function z_ch_harmonizer_model:wild_sentinel/animations/walk_normal/play
+tag @s add ch_harmonizer.root.animation.move

@@ -1,0 +1,23 @@
+{
+    "criteria": {
+        "locate":{
+            "trigger": "location",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_tags": {
+                            "none_of": [
+                                "eii.has_entity_id"
+                            ]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "entity_id:_set_id"
+    }
+}

@@ -1,0 +1,26 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"index": 0,
+		"cases": [
+			{
+				"when": "aj_model_energy",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/harmonizer/left/aj_model_slot/aj_model_energy",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "z_ch_harmonizer_model:blueprint/harmonizer/left/aj_model_slot",
+			"tints": [
+				{"type": "minecraft:dye", "default": [1, 1, 1]}
+			]
+		}
+	}
+}

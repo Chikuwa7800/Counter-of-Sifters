@@ -1,0 +1,12 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/scratch/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/groobler_sentinel/behaivor/main
+#||
+#|| ------ End ------ ||#
+function ch_harmonizer:entity/groobler_sentinel/animation/reset
+tag @s add ch_custom_entity.behaving
+
+function z_ch_harmonizer_model:groobler_sentinel/animations/strike/play
+tag @s add ch_harmonizer.root.animation.strike

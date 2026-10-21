@@ -1,0 +1,7 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/_1_summon
+#||
+#|| ------ End ------ ||#
+# 剣のコンボ1段の基礎ダメージが14、ハーモナイザーの体力が630、原作の鉄の剣のダメージが6とすると、ハーモナイザーの体力は266が丁度いい
+function ch_custom_entity:summon {"model":"z_ch_harmonizer_model:harmonizer","root_tag":"z_ch_harmonizer_model.harmonizer.root","collision_tag":"ch_harmonizer.collision","max_health":266,"health":266,"tick":"ch_harmonizer:entity/harmonizer/tick","death":"ch_harmonizer:entity/harmonizer/animation/death/play with entity @s data","behavior":"custom","circulation_count":0,"behaive_1":"ch_harmonizer:entity/harmonizer/behaivor/random_root with entity @s data","behaive_2":"","hurt":"ch_harmonizer:entity/harmonizer/behaivor/hurt"}
+execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] at @s run function ch_harmonizer:entity/harmonizer/behaivor/idle/start

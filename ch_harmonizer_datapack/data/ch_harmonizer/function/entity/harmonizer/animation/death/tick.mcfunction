@@ -1,0 +1,12 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/death/tick
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/tick
+#||
+#|| ------ End ------ ||#
+scoreboard players add @s ch_custom_entity.animation.tick 1
+execute if score @s ch_custom_entity.animation.tick matches ..10 rotated ~ 0 run tp ^ ^ ^-0.25
+execute if score @s ch_custom_entity.animation.tick matches 11..20 rotated ~ 0 run tp ^ ^ ^-0.1
+execute if score @s ch_custom_entity.animation.tick matches 21..30 rotated ~ 0 run tp ^ ^ ^-0.05
+execute if score @s ch_custom_entity.animation.tick matches 32 run function ch_harmonizer:entity/harmonizer/animation/death/remove with entity @s data

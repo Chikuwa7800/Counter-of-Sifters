@@ -1,0 +1,23 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/behaivor/random_root
+#||
+#|| ------ End ------ ||#
+## ランダム行動
+ # ターゲット選択
+  # ターゲットが居なくなるとターゲット再選択
+   $execute unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..100,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/set_target
+  # 攻撃回数保存
+   scoreboard players add @s ch_harmonizer.attacked_amount 1
+  # 3行動するとターゲット再選択
+   execute if score @s ch_harmonizer.attacked_amount matches 4.. run function ch_harmonizer:entity/harmonizer/behaivor/set_target
+
+function ch_harmonizer:entity/harmonizer/animation/reset
+
+ # ダイスロールスターツ！！
+  execute store result score @s ch_harmonizer.random run random value 1..2
+ 
+ # 1の場合攻撃
+  execute if score @s ch_harmonizer.random matches 1 run return run function ch_harmonizer:entity/harmonizer/behaivor/attack
+
+ # 2の場合特殊
+  function ch_harmonizer:entity/harmonizer/behaivor/special

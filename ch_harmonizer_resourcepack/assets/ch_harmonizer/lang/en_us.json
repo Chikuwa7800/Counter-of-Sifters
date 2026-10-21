@@ -1,0 +1,11 @@
+{
+    "entity.ch_harmonizer.harmonizer": "Harmonizer",
+    "entity.ch_harmonizer.wild_sentinel": "Nester",
+    "entity.ch_harmonizer.crested_sentinel": "Sentinel",
+    "entity.ch_harmonizer.groobler_sentinel": "Pollinator",
+    "entity.ch_harmonizer.baby_sentinel": "Seedling",
+    "entity.ch_harmonizer.floaty_sentinel": "Sprout",
+    "death.attack.crestedThroun": "%1$s was turned into a pincushion by %2$s's thorns",
+    "death.attack.globFloor": "%1$s discovered the floor was acid",
+    "death.attack.globFloor.player": "%1$s walked into the danger zone due to %2$s"
+}

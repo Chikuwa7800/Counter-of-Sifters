@@ -1,0 +1,1 @@
+function ch_harmonizer:entity/wild_sentinel/_1_summon

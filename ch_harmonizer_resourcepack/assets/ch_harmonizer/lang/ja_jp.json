@@ -1,0 +1,11 @@
+{
+    "entity.ch_harmonizer.harmonizer": "ハーモナイザー",
+    "entity.ch_harmonizer.wild_sentinel": "ネスター",
+    "entity.ch_harmonizer.crested_sentinel": "センチネル",
+    "entity.ch_harmonizer.groobler_sentinel": "ポリネーター",
+    "entity.ch_harmonizer.baby_sentinel": "シードリング",
+    "entity.ch_harmonizer.floaty_sentinel": "スプラウト",
+    "death.attack.crestedThroun": "%1$sは%2$sの棘に蜂の巣にされた",
+    "death.attack.globFloor": "%1$sは床が酸だったと気付いた",
+    "death.attack.globFloor.player": "%1$sは%2$sに妨害されて強酸地帯に足を踏み入れた"
+}

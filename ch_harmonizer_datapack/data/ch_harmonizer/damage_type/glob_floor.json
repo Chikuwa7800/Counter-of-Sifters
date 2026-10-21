@@ -1,0 +1,6 @@
+{
+    "effects": "burning",
+    "exhaustion": 0.025,
+    "message_id": "globFloor",
+    "scaling": "always"
+}
