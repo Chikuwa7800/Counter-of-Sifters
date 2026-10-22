@@ -14,5 +14,6 @@ execute if score @s ch_custom_entity.animation.tick matches 43 run function z_ch
 execute if score @s ch_custom_entity.animation.tick matches 43..50 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"function ch_harmonizer:entity/harmonizer/animation/buff/spike"}
 execute if score @s ch_custom_entity.animation.tick matches 43 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.5 100"}
 execute if score @s ch_custom_entity.animation.tick matches 50..206 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.25 1"}
+execute if score @s ch_custom_entity.animation.tick matches 43..206 run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/confirm with entity @s data
 execute if score @s ch_custom_entity.animation.tick matches 206 run function ch_harmonizer:entity/harmonizer/animation/buff/end_play
 execute if score @s ch_custom_entity.animation.tick matches 234 run function ch_harmonizer:entity/harmonizer/animation/reset

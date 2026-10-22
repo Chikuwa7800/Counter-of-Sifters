@@ -11,4 +11,5 @@ $execute if entity @s[tag=!ch_custom_entity.death] run function ch_custom_entity
 
 execute if entity @s[tag=ch_custom_entity.death] run return fail
 $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run function ch_custom_entity:entity/health with entity @n[tag=ch_custom_entity.root] data
+execute if score @s ch_custom_entity.health.now > @s ch_custom_entity.health.max run scoreboard players operation @s ch_custom_entity.health.now = @s ch_custom_entity.health.max
 execute if score @s ch_custom_entity.health.now matches ..0 run function ch_custom_entity:entity/death with entity @s data

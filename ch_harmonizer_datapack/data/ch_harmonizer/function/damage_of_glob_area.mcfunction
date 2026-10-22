@@ -1,0 +1,1 @@
+$execute positioned ~-1.5 ~-0.5 ~-1.5 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=3,dy=0,dz=3] run damage @s 1 ch_harmonizer:glob_floor by @n[tag=ch_groobler_sentinel.glob.area_effect,scores={eii.entity_id=$(owner)}] from @n[tag=ch_groobler_sentinel.collision,scores={eii.entity_id=$(owner)}]
