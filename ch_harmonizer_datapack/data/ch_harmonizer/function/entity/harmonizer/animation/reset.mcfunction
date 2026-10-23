@@ -25,5 +25,7 @@ tag @s remove ch_harmonizer.root.animation.gravity_slam
 tag @s remove ch_harmonizer.root.animation.buff
 tag @s remove ch_harmonizer.root.animation.idle
 tag @s remove ch_harmonizer.root.animation.move
+tag @s remove ch_harmonizer.root.animation.stun
+tag @s remove ch_harmonizer.root.animation.stun_in_buff
 tag @s remove ch_harmonizer.root.near_to_target
 tag @s remove ch_harmonizer.root.behaive.idle

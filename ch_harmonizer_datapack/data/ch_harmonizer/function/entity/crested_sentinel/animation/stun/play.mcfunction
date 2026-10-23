@@ -12,3 +12,4 @@ tag @s add ch_crested_sentinel.stuned
 function ch_harmonizer:entity/crested_sentinel/behaivor/cannot_move
 function z_ch_harmonizer_model:crested_sentinel/animations/stun/play
 tag @s add ch_harmonizer.root.animation.stun
+scoreboard players reset @s ch_custom_entity.hurted_damage

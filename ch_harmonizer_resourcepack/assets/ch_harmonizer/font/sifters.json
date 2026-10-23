@@ -12,8 +12,8 @@
     {
       "type": "bitmap",
       "file": "ch_harmonizer:font/gravity.png",
-      "height": 64,
-      "ascent": 32,
+      "height": 256,
+      "ascent": 128,
       "chars": [
         "\uE001"
       ]

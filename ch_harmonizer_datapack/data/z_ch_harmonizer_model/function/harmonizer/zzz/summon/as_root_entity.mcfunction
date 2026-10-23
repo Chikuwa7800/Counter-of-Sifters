@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:harmonizer"
-data modify storage animated_java:temp entry.data.rig_hash set value "ef0a9fb098946a5edeefc0919cb7b17cd996d12709bfbd74cc6ca6128b345170"
+data modify storage animated_java:temp entry.data.rig_hash set value "0c4da1f9d508efa9d2969707c121d01cbfb5d851cef4e91bb1e78654c12e53b4"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:frog ^0 ^7.6875 ^0 {Tags:["aj.global.bone.head.child","aj.global.bone.head.child.locator","aj.global.bone.head.decendant","aj.global.bone.head.decendant.locator","aj.global.bone.head.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision_head","aj.new","z_ch_harmonizer_model.harmonizer.bone.head.child","z_ch_harmonizer_model.harmonizer.bone.head.child.locator","z_ch_harmonizer_model.harmonizer.bone.head.decendant","z_ch_harmonizer_model.harmonizer.bone.head.decendant.locator","z_ch_harmonizer_model.harmonizer.bone.head.tree","z_ch_harmonizer_model.harmonizer.entity","z_ch_harmonizer_model.harmonizer.locator","z_ch_harmonizer_model.harmonizer.locator.collision_head","z_ch_harmonizer_model.harmonizer.node","z_ch_harmonizer_model.harmonizer.node.collision_head"]}
 execute as @n[ type=minecraft:frog, tag=z_ch_harmonizer_model.harmonizer.locator.collision_head, tag=aj.new, distance=..10 ] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_locator/collision_head
@@ -27,9 +27,9 @@ data modify storage animated_java:temp entry.data.locators.collision_body.uuid s
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.head] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/head
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.head set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.mouse] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/mouse
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.mouse1] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/mouse1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.mouse set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.mouse1 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.eye] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/eye
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.eye set from storage animated_java:gu out
@@ -198,5 +198,6 @@ function z_ch_harmonizer_model:harmonizer/zzz/summon/zzz/4 with storage animated
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:temp uuids
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.eye] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_eye
 tag @s remove aj.new
 execute on passengers run tag @s remove aj.new

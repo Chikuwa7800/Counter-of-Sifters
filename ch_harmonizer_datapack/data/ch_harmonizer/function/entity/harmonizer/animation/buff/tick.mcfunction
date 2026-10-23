@@ -13,7 +13,8 @@ execute if score @s ch_custom_entity.animation.tick matches 43 run function ch_h
 execute if score @s ch_custom_entity.animation.tick matches 43 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"function ch_harmonizer:complex_particle/buff_start/play"}
 execute if score @s ch_custom_entity.animation.tick matches 43..50 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"function ch_harmonizer:entity/harmonizer/animation/buff/spike"}
 execute if score @s ch_custom_entity.animation.tick matches 43 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.5 100"}
-execute if score @s ch_custom_entity.animation.tick matches 50..206 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.25 1"}
-execute if score @s ch_custom_entity.animation.tick matches 43..206 run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/confirm with entity @s data
-execute if score @s ch_custom_entity.animation.tick matches 206 run function ch_harmonizer:entity/harmonizer/animation/buff/end_play
-execute if score @s ch_custom_entity.animation.tick matches 234 run function ch_harmonizer:entity/harmonizer/animation/reset
+execute if score @s ch_custom_entity.animation.tick matches 50..405 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"mouse","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.25 1"}
+execute if score @s ch_custom_entity.animation.tick matches 43..405 run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/confirm with entity @s data
+execute if score @s ch_custom_entity.animation.tick matches 43..405 if entity @e[tag=ch_custom_entity.death,scores={ch_custom_entity.animation.tick=0},distance=..20] run function ch_harmonizer:entity/harmonizer/animation/stun_in_buff/play
+execute if score @s ch_custom_entity.animation.tick matches 406 run function ch_harmonizer:entity/harmonizer/animation/buff/end_play
+execute if score @s ch_custom_entity.animation.tick matches 434 run function ch_harmonizer:entity/harmonizer/animation/reset

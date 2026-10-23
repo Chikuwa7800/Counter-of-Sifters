@@ -21,5 +21,7 @@
  # ダメージ適応
   scoreboard players operation @n[tag=ch_custom_entity.root] ch_custom_entity.health.now -= @s ch_custom_entity.health.collision_damage
 
+  scoreboard players operation @n[tag=ch_custom_entity.root] ch_custom_entity.hurted_damage += @s ch_custom_entity.health.collision_damage
+
  # ダメージ喰らった処理
   $execute as @n[tag=ch_custom_entity.root] at @s run function $(hurt) with entity @s data
