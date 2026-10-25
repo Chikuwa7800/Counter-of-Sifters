@@ -9,7 +9,6 @@
  # 演出
   particle explosion_emitter ~ ~ ~ 0.0 0.0 0.0 0 1
   particle gust_emitter_large ~ ~ ~ 0.0 0.0 0.0 0 1
-  particle dust{color:16767416,scale:3} ~ ~0.5 ~ 1.5 0.5 1.5 0 50
   particle end_rod ~ ~0.5 ~ 0.0 0.0 0.0 0.1 25
   execute positioned ~ ~0.5 ~ run function ch_harmonizer:entity/harmonizer/animation/roar/circle_first {"particle":"poof"}
  # ダメージ処理

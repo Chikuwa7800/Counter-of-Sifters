@@ -7,5 +7,15 @@
     "entity.ch_harmonizer.floaty_sentinel": "Sprout",
     "death.attack.crestedThroun": "%1$s was turned into a pincushion by %2$s's thorns",
     "death.attack.globFloor": "%1$s discovered the floor was acid",
-    "death.attack.globFloor.player": "%1$s walked into the danger zone due to %2$s"
+    "death.attack.globFloor.player": "%1$s walked into the danger zone due to %2$s",
+    "subtitles.entity.harmonizer.buff_declined": "Energy lift",
+    "subtitles.entity.harmonizer.buff_loop": "Give energy",
+    "subtitles.entity.harmonizer.cirri": "Move cirri",
+    "subtitles.entity.harmonizer.death": "Harmonizer die",
+    "subtitles.entity.harmonizer.gravity_slam": "Gravity apply",
+    "subtitles.entity.harmonizer.hurt": "Harmonizer hurt",
+    "subtitles.entity.harmonizer.roar": "Harmonizer cry",
+    "subtitles.entity.harmonizer.stun": "Harmonizer stun",
+    "subtitles.entity.harmonizer.swipe": "Swipe cirri",
+    "subtitles.entity.harmonizer.wisper": "Harmonizer wisper"
 }

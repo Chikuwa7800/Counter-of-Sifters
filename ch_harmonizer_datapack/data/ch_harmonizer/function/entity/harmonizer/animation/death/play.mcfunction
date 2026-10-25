@@ -13,3 +13,4 @@ function z_ch_harmonizer_model:harmonizer/animations/death/play
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death
 $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}
+playsound ch_harmonizer:entity.harmonizer.death hostile @a ~ ~ ~ 4 1

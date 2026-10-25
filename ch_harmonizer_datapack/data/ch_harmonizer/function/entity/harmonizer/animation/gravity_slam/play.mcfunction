@@ -11,3 +11,4 @@ tag @s add ch_custom_entity.behaving
 
 function z_ch_harmonizer_model:harmonizer/animations/gravity_slam/play
 tag @s add ch_harmonizer.root.animation.gravity_slam
+playsound ch_harmonizer:entity.harmonizer.gravity_slam.start.vocal hostile @a ~ ~ ~ 2 1
