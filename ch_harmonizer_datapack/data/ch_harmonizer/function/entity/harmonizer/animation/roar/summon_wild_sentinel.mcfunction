@@ -1,3 +1,4 @@
+execute if entity @n[tag=ch_harmonizer.sifters_without_harmonizer,distance=..0.01] run return fail
 particle dust{color:13041151,scale:3} ~ ~1 ~ 0.25 0.5 0.25 0 50 force
-playsound entity.illusioner.mirror_move hostile @a ~ ~ ~ 1 1
+playsound ch_harmonizer:entity.harmonizer.summon hostile @a ~ ~ ~ 1 1
 function ch_harmonizer:entity/wild_sentinel/_1_summon

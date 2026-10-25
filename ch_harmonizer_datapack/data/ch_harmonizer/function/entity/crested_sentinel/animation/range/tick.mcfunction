@@ -6,6 +6,7 @@
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.animation.tick 1
+execute if score @s ch_custom_entity.animation.tick matches 17 run playsound minecraft:entity.horse.step hostile @a ~ ~ ~ 1 1
 execute if score @s ch_custom_entity.animation.tick matches 23 run function z_ch_harmonizer_model:crested_sentinel/at_locator {"name":"throun","command":"function ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_1 with entity @s data"}
 execute if score @s ch_custom_entity.animation.tick matches 26 run function z_ch_harmonizer_model:crested_sentinel/at_locator {"name":"throun","command":"function ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_2 with entity @s data"}
 execute if score @s ch_custom_entity.animation.tick matches 29 run function z_ch_harmonizer_model:crested_sentinel/at_locator {"name":"throun","command":"function ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_3 with entity @s data"}

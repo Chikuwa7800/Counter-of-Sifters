@@ -10,3 +10,4 @@ tag @s add ch_custom_entity.behaving
 
 function z_ch_harmonizer_model:groobler_sentinel/animations/glob_lob/play
 tag @s add ch_harmonizer.root.animation.glob_lob
+playsound ch_harmonizer:entity.groobler_sentinel.glob.charge hostile @a ~ ~ ~ 1 1

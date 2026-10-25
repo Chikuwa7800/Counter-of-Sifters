@@ -16,3 +16,4 @@ scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.4=1..}] ch_ha
 
 function z_ch_harmonizer_model:wild_sentinel/animations/attack/play
 tag @s add ch_harmonizer.root.animation.scratch
+playsound ch_harmonizer:entity.wild_sentinel.growl hostile @a ~ ~ ~ 1 1

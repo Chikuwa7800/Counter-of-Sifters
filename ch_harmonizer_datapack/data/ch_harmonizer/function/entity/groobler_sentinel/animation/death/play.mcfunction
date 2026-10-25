@@ -13,3 +13,5 @@ function ch_harmonizer:entity/groobler_sentinel/behaivor/cannot_move
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death
 $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}
+playsound ch_harmonizer:entity.groobler_sentinel.death.frog hostile @a ~ ~ ~ 1 1
+playsound ch_harmonizer:entity.groobler_sentinel.death.rabbit hostile @a ~ ~ ~ 1 1

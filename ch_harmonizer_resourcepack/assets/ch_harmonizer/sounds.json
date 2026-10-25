@@ -197,20 +197,16 @@
     "entity.wild_sentinel.hurt":{
         "sounds": [
             {
-                "name": "mob/rabbit/hurt1",
-                "pitch": 1.125
+                "name": "mob/sniffer/hurt1",
+                "pitch": 1.5
             },
             {
-                "name": "mob/rabbit/hurt2",
-                "pitch": 1.125
+                "name": "mob/sniffer/hurt2",
+                "pitch": 1.5
             },
             {
-                "name": "mob/rabbit/hurt3",
-                "pitch": 1.125
-            },
-            {
-                "name": "mob/rabbit/hurt4",
-                "pitch": 1.125
+                "name": "mob/sniffer/hurt3",
+                "pitch": 1.5
             }
         ],
         "subtitle": "subtitles.entity.wild_sentinel.hurt"
@@ -218,8 +214,12 @@
     "entity.wild_sentinel.death":{
         "sounds": [
             {
-                "name": "mob/rabbit/bunnymurder",
-                "pitch": 0.75
+                "name": "mob/fox/death1",
+                "pitch": 0.5
+            },
+            {
+                "name": "mob/fox/death2",
+                "pitch": 0.5
             }
         ],
         "subtitle": "subtitles.entity.baby_sentinel.bite"
@@ -278,7 +278,7 @@
         ],
         "subtitle": "subtitles.entity.baby_sentinel.bite"
     },
-    "entity.cresetd_sentinel.range_prep":{
+    "entity.crested_sentinel.range_prep":{
         "sounds": [
             {
                 "name": "mob/rabbit/attack1",
@@ -296,9 +296,10 @@
                 "name": "mob/rabbit/attack4",
                 "pitch": 1.25
             }
-        ]
+        ],
+        "subtitle": "subtitles.entity.crested_sentinel.growl"
     },
-    "entity.cresetd_sentinel.range":{
+    "entity.crested_sentinel.range":{
         "sounds": [
             "item/crossbow/shoot1",
             "item/crossbow/shoot2",
@@ -306,32 +307,32 @@
         ],
         "subtitle": "subtitles.entity.crested_sentinel.range"
     },
-    "entity.cresetd_sentinel.hurt":{
+    "entity.crested_sentinel.hurt":{
         "sounds": [
             {
-                "name": "mob/rabbit/hurt1",
-                "pitch": 1.25
+                "name": "mob/sniffer/hurt1",
+                "pitch": 1.75
             },
             {
-                "name": "mob/rabbit/hurt2",
-                "pitch": 1.25
+                "name": "mob/sniffer/hurt2",
+                "pitch": 1.75
             },
             {
-                "name": "mob/rabbit/hurt3",
-                "pitch": 1.25
-            },
-            {
-                "name": "mob/rabbit/hurt4",
-                "pitch": 1.25
+                "name": "mob/sniffer/hurt3",
+                "pitch": 1.75
             }
         ],
         "subtitle": "subtitles.entity.crested_sentinel.hurt"
     },
-    "entity.cresetd_sentinel.death":{
+    "entity.crested_sentinel.death":{
         "sounds": [
             {
-                "name": "mob/rabbit/bunnymurder",
-                "pitch": 1.25
+                "name": "mob/fox/death1",
+                "pitch": 0.75
+            },
+            {
+                "name": "mob/fox/death2",
+                "pitch": 0.75
             }
         ],
         "subtitle": "subtitles.entity.crested_sentinel.death"
@@ -339,20 +340,16 @@
     "entity.groobler_sentinel.hurt.rabbit":{
         "sounds": [
             {
-                "name": "mob/rabbit/hurt1",
-                "pitch": 1
+                "name": "mob/sniffer/hurt1",
+                "pitch": 1.5
             },
             {
-                "name": "mob/rabbit/hurt2",
-                "pitch": 1
+                "name": "mob/sniffer/hurt2",
+                "pitch": 1.5
             },
             {
-                "name": "mob/rabbit/hurt3",
-                "pitch": 1
-            },
-            {
-                "name": "mob/rabbit/hurt4",
-                "pitch": 1
+                "name": "mob/sniffer/hurt3",
+                "pitch": 1.5
             }
         ],
         "subtitle": "subtitles.entity.groobler_sentinel.hurt"
@@ -398,8 +395,12 @@
     "entity.groobler_sentinel.death.rabbit":{
         "sounds": [
             {
-                "name": "mob/rabbit/bunnymurder",
-                "pitch": 0.75
+                "name": "mob/fox/death1",
+                "pitch": 0.5
+            },
+            {
+                "name": "mob/fox/death2",
+                "pitch": 0.5
             }
         ],
         "subtitle": "subtitles.entity.groobler_sentinel.death"
@@ -411,7 +412,7 @@
             "mob/frog/tongue3",
             "mob/frog/tongue4"
         ],
-        "subtitle": "subtitles.entity.groobler_sentinel.death"
+        "subtitle": "subtitles.entity.groobler_sentinel.strike"
     },
     "entity.groobler_sentinel.strike.spear_attack":{
         "sounds": [
@@ -419,7 +420,7 @@
             "item/spear/wood/attack2",
             "item/spear/wood/attack3"
         ],
-        "subtitle": "subtitles.entity.groobler_sentinel.death"
+        "subtitle": "subtitles.entity.groobler_sentinel.strike"
     },
     "entity.groobler_sentinel.strike.spear_hit":{
         "sounds": [
@@ -427,17 +428,42 @@
             "item/spear/wood/hit2",
             "item/spear/wood/hit3"
         ],
-        "subtitle": "subtitles.entity.groobler_sentinel.death"
+        "subtitle": "subtitles.entity.groobler_sentinel.strike"
     },
     "entity.groobler_sentinel.glob.charge":{
         "sounds": [
             "mob/magmacube/jump1"
-        ]
+        ],
+        "subtitle": "subtitles.entity.groobler_sentinel.charge"
     },
     "entity.groobler_sentinel.glob.shot":{
         "sounds": [
-            "mob/llama/spit1",
-            "mob/llama/spit2"
-        ]
+            {
+                "name": "mob/llama/spit1",
+                "pitch": 0.75
+            },
+            {
+                "name": "mob/llama/spit2",
+                "pitch": 0.75
+            }
+        ],
+        "subtitle": "subtitles.entity.groobler_sentinel.glob_lob"
+    },
+    "entity.groobler_sentinel.glob.creak":{
+        "sounds": [
+            "mob/creaking/creaking_freeze1",
+            "mob/creaking/creaking_freeze2",
+            "mob/creaking/creaking_freeze3"
+        ],
+        "subtitle": "subtitles.entity.groobler_sentinel.glob_lob.creak"
+    },
+    "entity.harmonizer.summon":{
+        "sounds": [
+            {
+                "name": "mob/illusion_illager/mirror_move1",
+                "pitch": 1.5
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.summon"
     }
 }
