@@ -3,9 +3,9 @@ $execute as $(head) run function z_ch_harmonizer_model:floaty_sentinel/variants/
 $execute as $(eye) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_eye
 $execute as $(iris) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_iris
 $execute as $(left_front) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_left_front
-$execute as $(third_joint) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_third_joint
 $execute as $(second_joint) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_second_joint
 $execute as $(first_joint) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_first_joint
+$execute as $(bright) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_bright
 $execute as $(left_middle) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_left_middle
 $execute as $(third_joint1) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_third_joint1
 $execute as $(second_joint1) run function z_ch_harmonizer_model:floaty_sentinel/variants/buff/zzz/apply_to_node_second_joint1

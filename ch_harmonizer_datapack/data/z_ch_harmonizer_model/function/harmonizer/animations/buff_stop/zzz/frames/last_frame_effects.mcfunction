@@ -4,4 +4,3 @@ execute positioned ^0 ^7.6875 ^0 rotated ~0 ~0 run function z_ch_harmonizer_mode
 execute positioned ^0 ^8.25 ^0 rotated ~0 ~0 run function z_ch_harmonizer_model:harmonizer/animations/buff_stop/zzz/frames/29_locator_mouse
 execute positioned ^0.7894 ^2.6704 ^1.7371 rotated ~337.5 ~0 run function z_ch_harmonizer_model:harmonizer/animations/buff_stop/zzz/frames/29_locator_left_tentacle
 $execute as $(collision_body) positioned ^0 ^0 ^0 rotated ~0 ~0 run function z_ch_harmonizer_model:harmonizer/animations/buff_stop/zzz/frames/29_locator_collision_body
-function z_ch_harmonizer_model:harmonizer/animations/buff_stop/zzz/frame_effects/28

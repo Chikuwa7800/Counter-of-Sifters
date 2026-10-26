@@ -7,4 +7,5 @@ execute if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.animation.buff_lo
 execute if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.animation.buff_stop.playing] run function z_ch_harmonizer_model:floaty_sentinel/animations/buff_stop/zzz/on_tick
 execute if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.animation.stun.playing] run function z_ch_harmonizer_model:floaty_sentinel/animations/stun/zzz/on_tick
 execute if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.animation.death.playing] run function z_ch_harmonizer_model:floaty_sentinel/animations/death/zzz/on_tick
+function z_ch_harmonizer_model:floaty_sentinel/root/on_tick/transform_floating_entities
 execute on passengers run rotate @s ~ ~

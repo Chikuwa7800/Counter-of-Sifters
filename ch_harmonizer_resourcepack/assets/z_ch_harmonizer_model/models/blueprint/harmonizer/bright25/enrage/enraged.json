@@ -1,0 +1,7 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"parent": "z_ch_harmonizer_model:blueprint/harmonizer/bright25/enrage",
+	"textures": {
+		"slot_enrage": "z_ch_harmonizer_model:blueprint/harmonizer/enraged"
+	}
+}

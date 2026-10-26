@@ -1,0 +1,38 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "z_ch_harmonizer_model:blueprint/floaty_sentinel/bright16",
+				"tints": [
+					{"type": "minecraft:dye", "default": [1, 1, 1]}
+				]
+			},
+			{
+				"type": "minecraft:select",
+				"property": "minecraft:custom_model_data",
+				"index": 1,
+				"cases": [
+					{
+						"when": "enraged",
+						"model": {
+							"type": "minecraft:model",
+							"model": "z_ch_harmonizer_model:blueprint/floaty_sentinel/bright16/enraged_slot/enraged",
+							"tints": [
+								{"type": "minecraft:dye", "default": [1, 1, 1]}
+							]
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/floaty_sentinel/bright16/enraged_slot",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		]
+	}
+}

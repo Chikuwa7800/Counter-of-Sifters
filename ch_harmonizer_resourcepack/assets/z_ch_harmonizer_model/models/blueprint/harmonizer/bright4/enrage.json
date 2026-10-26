@@ -1,0 +1,50 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_enrage": "z_ch_harmonizer_model:blueprint/harmonizer/eye"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [7.1349, 7.99143, -15.1349],
+			"to": [27.70878, 8.00857, 8.8651],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 8, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"south": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"up": {
+					"uv": [9.6875, 1.75, 8.1875, 0],
+					"texture": "#slot_enrage"
+				},
+				"down": {
+					"uv": [9.6875, 0, 8.1875, 1.75],
+					"texture": "#slot_enrage"
+				}
+			}
+		}
+	]
+}

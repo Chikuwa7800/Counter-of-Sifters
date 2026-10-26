@@ -1,0 +1,122 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_enrage": "z_ch_harmonizer_model:blueprint/harmonizer/eye"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [2.57852, 7.99613, 8.3831],
+			"to": [8.39084, 22.7088, 8.39084],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [8, 8, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 3.4375, 0.9375, 5.6875],
+					"texture": "#slot_enrage"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"south": {
+					"uv": [0.9375, 3.4375, 0, 5.6875],
+					"texture": "#slot_enrage"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"up": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"down": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				}
+			}
+		},
+		{
+			"from": [20.7662, 7.99613, 8.3831],
+			"to": [26.57852, 22.7088, 8.39084],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [26.18768, 7.61303, 8]
+			},
+			"faces": {
+				"north": {
+					"uv": [0.9375, 3.4375, 0, 5.6875],
+					"texture": "#slot_enrage"
+				},
+				"east": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"south": {
+					"uv": [0, 3.4375, 0.9375, 5.6875],
+					"texture": "#slot_enrage"
+				},
+				"west": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"up": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				},
+				"down": {
+					"uv": [0, 0, 0, 0],
+					"texture": "#slot_enrage"
+				}
+			}
+		},
+		{
+			"from": [8.3831, 9.93099, 2.19155],
+			"to": [20.77394, 18.83908, 14.58239],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [11.48275, 6.45211, 2.58239]
+			},
+			"faces": {
+				"north": {
+					"uv": [2, 2, 4, 3.4375],
+					"texture": "#slot_enrage"
+				},
+				"east": {
+					"uv": [0, 2, 2, 3.4375],
+					"texture": "#slot_enrage"
+				},
+				"south": {
+					"uv": [6, 2, 8, 3.4375],
+					"texture": "#slot_enrage"
+				},
+				"west": {
+					"uv": [4, 2, 6, 3.4375],
+					"texture": "#slot_enrage"
+				},
+				"up": {
+					"uv": [4, 2, 2, 0],
+					"texture": "#slot_enrage"
+				},
+				"down": {
+					"uv": [6, 0, 4, 2],
+					"texture": "#slot_enrage"
+				}
+			}
+		}
+	]
+}

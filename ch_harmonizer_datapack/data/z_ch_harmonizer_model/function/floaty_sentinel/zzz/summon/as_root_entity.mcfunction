@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:floaty_sentinel"
-data modify storage animated_java:temp entry.data.rig_hash set value "82874370e8f2494043c8dd9dcdaa42c1c6999fa4b86ad8fa1fd2fe7558e075a8"
+data modify storage animated_java:temp entry.data.rig_hash set value "0370fe401d8b0b59defc565d21676833be2b29d15a08da140a4ad159b1e55f5e"
 tp @s ~ ~ ~ ~ ~
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.head] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/head
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
@@ -26,15 +26,21 @@ data modify storage animated_java:temp entry.data.uuids_by_name.iris set from st
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.left_front] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/left_front
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_front set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.third_joint] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/third_joint
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.third_joint set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.second_joint] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/second_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright2] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright2
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright1] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright1
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright1 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.left_middle] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/left_middle
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_middle set from storage animated_java:gu out
@@ -47,6 +53,15 @@ data modify storage animated_java:temp entry.data.uuids_by_name.second_joint1 se
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint1] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint1 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright17] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright17
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright17 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright16] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright16
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright16 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright15] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright15
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright15 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.left_back] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/left_back
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_back set from storage animated_java:gu out
@@ -59,6 +74,15 @@ data modify storage animated_java:temp entry.data.uuids_by_name.second_joint2 se
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint2] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint2
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright14] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright14
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright14 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright13] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright13
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright13 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright12] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright12
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright12 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.right_front] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/right_front
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_front set from storage animated_java:gu out
@@ -71,6 +95,15 @@ data modify storage animated_java:temp entry.data.uuids_by_name.second_joint3 se
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint3] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint3
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint3 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright5] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright5
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright5 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright4] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright4
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright4 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright3] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright3
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright3 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.right_middle] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/right_middle
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_middle set from storage animated_java:gu out
@@ -83,6 +116,15 @@ data modify storage animated_java:temp entry.data.uuids_by_name.second_joint4 se
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint4] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint4
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint4 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright8] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright8
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright8 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright7] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright7
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright7 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright6] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright6
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright6 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.right_back] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/right_back
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_back set from storage animated_java:gu out
@@ -95,6 +137,15 @@ data modify storage animated_java:temp entry.data.uuids_by_name.second_joint5 se
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.first_joint5] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/first_joint5
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint5 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright11] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright11
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright11 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright10] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright10
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright10 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright9] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/bright9
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright9 set from storage animated_java:gu out
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 function z_ch_harmonizer_model:floaty_sentinel/zzz/set_default_pose
@@ -106,5 +157,23 @@ execute on passengers run rotate @s ~ ~
 data modify entity @s teleport_duration set value 1
 execute on passengers run data modify entity @s teleport_duration set value 1
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.iris] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_iris
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright2] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright2
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright1] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright1
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright17] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright17
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright16] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright16
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright15] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright15
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright14] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright14
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright13] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright13
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright12] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright12
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright5] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright5
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright4] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright4
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright3] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright3
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright8] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright8
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright7] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright7
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright6] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright6
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright11] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright11
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright10] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright10
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright9] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright9
 tag @s remove aj.new
 execute on passengers run tag @s remove aj.new

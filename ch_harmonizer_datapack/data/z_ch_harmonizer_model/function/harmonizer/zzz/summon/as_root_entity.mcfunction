@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:harmonizer"
-data modify storage animated_java:temp entry.data.rig_hash set value "0c4da1f9d508efa9d2969707c121d01cbfb5d851cef4e91bb1e78654c12e53b4"
+data modify storage animated_java:temp entry.data.rig_hash set value "d941cf3d5ace43f754f58cb3042cc5f9c62d60eaf92f5d493474a9cbe25925eb"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:frog ^0 ^7.6875 ^0 {Tags:["aj.global.bone.head.child","aj.global.bone.head.child.locator","aj.global.bone.head.decendant","aj.global.bone.head.decendant.locator","aj.global.bone.head.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision_head","aj.new","z_ch_harmonizer_model.harmonizer.bone.head.child","z_ch_harmonizer_model.harmonizer.bone.head.child.locator","z_ch_harmonizer_model.harmonizer.bone.head.decendant","z_ch_harmonizer_model.harmonizer.bone.head.decendant.locator","z_ch_harmonizer_model.harmonizer.bone.head.tree","z_ch_harmonizer_model.harmonizer.entity","z_ch_harmonizer_model.harmonizer.locator","z_ch_harmonizer_model.harmonizer.locator.collision_head","z_ch_harmonizer_model.harmonizer.node","z_ch_harmonizer_model.harmonizer.node.collision_head"]}
 execute as @n[ type=minecraft:frog, tag=z_ch_harmonizer_model.harmonizer.locator.collision_head, tag=aj.new, distance=..10 ] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_locator/collision_head
@@ -33,150 +33,300 @@ data modify storage animated_java:temp entry.data.uuids_by_name.mouse1 set from 
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.eye] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/eye
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.eye set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright1] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright1
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright1 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.right_sepal] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/right_sepal
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_sepal set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright2
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright2 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.left_sepal] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/left_sepal
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_sepal set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright3] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright3
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright3 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.front] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/front
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.front set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright4] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright4
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright4 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.back] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/back
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.back set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright5] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright5
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright5 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.right] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/right
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright6] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright6
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright6 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.left] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/left
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright7] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright7
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright7 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.right_tentalcle] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/right_tentalcle
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_tentalcle set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright8] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright8
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright8 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.third_joint1] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/third_joint1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.third_joint1 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright9] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright9
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright9 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright10] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright10
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright10 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright11] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright11
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright11 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.left_tentalcle] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/left_tentalcle
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_tentalcle set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright12] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright12
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright12 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.third_joint3] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/third_joint3
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.third_joint3 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright13] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright13
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright13 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint2
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright14] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright14
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright14 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint2
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright15] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright15
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright15 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_right_i] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_right_i
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_right_i set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright16] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright16
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright16 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint9] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint9
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint9 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright17] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright17
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright17 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint5] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint5
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint5 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright18] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright18
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright18 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_right_ii] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_right_ii
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_right_ii set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright19] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright19
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright19 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint10] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint10
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint10 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright20] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright20
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright20 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint10] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint10
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint10 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright21] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright21
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright21 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_right_iii] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_right_iii
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_right_iii set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright22] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright22
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright22 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint11] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint11
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint11 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright23] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright23
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright23 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint12] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint12
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint12 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright24] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright24
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright24 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_left_i] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_left_i
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_left_i set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright25] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright25
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright25 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint6] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint6
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint6 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright26] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright26
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright26 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint11] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint11
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint11 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright27] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright27
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright27 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_left_ii] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_left_ii
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_left_ii set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright28] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright28
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright28 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint1] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint1 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright29] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright29
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright29 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint9] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint9
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint9 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright30] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright30
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright30 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.inside_cirri_left_iii] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/inside_cirri_left_iii
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.inside_cirri_left_iii set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright31] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright31
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright31 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint5] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint5
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint5 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright32] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright32
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright32 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint6] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint6
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint6 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright33] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright33
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright33 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.right_ribbon] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/right_ribbon
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right_ribbon set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright34] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright34
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright34 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.fourth_joint2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/fourth_joint2
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.fourth_joint2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright35] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright35
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright35 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.third_joint2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/third_joint2
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.third_joint2 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright36] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright36
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright36 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint3] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint3
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint3 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright37] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright37
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright37 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint7] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint7
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint7 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright38] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright38
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright38 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.left_ribbon] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/left_ribbon
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_ribbon set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright39] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright39
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright39 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.fourth_joint] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/fourth_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.fourth_joint set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright40] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright40
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright40 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.third_joint] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/third_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.third_joint set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright41] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright41
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright41 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.second_joint4] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/second_joint4
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint4 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright42] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright42
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright42 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint8] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint8
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint8 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright43] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright43
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright43 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint13] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint13
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint13 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright44] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright44
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright44 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint14] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint14
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint14 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright45] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright45
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright45 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint15] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint15
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint15 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright46] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright46
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright46 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint16] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint16
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint16 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright47] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright47
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright47 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint17] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint17
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint17 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright48] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright48
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright48 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.first_joint18] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/first_joint18
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.first_joint18 set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright49] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_node/bright49
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.bright49 set from storage animated_java:gu out
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 function z_ch_harmonizer_model:harmonizer/zzz/set_default_pose
@@ -199,5 +349,55 @@ data modify storage animated_java:temp entry.data.uuids append from storage anim
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.eye] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_eye
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright1] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright1
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright2] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright2
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright3] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright3
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright4] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright4
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright5] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright5
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright6] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright6
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright7] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright7
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright8] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright8
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright9] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright9
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright10] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright10
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright11] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright11
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright12] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright12
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright13] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright13
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright14] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright14
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright15] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright15
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright16] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright16
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright17] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright17
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright18] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright18
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright19] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright19
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright20] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright20
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright21] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright21
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright22] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright22
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright23] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright23
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright24] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright24
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright25] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright25
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright26] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright26
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright27] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright27
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright28] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright28
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright29] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright29
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright30] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright30
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright31] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright31
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright32] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright32
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright33] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright33
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright34] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright34
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright35] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright35
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright36] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright36
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright37] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright37
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright38] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright38
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright39] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright39
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright40] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright40
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright41] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright41
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright42] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright42
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright43] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright43
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright44] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright44
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright45] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright45
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright46] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright46
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright47] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright47
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright48] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright48
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.harmonizer.node.bright49] run function z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/bone_bright49
 tag @s remove aj.new
 execute on passengers run tag @s remove aj.new
