@@ -45,3 +45,6 @@ scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.count dumm
 scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.x dummy
 scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.y dummy
 scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.z dummy
+
+scoreboard objectives add ch_harmonizer.player.class dummy
+scoreboard objectives add ch_harmonizer.player.armor dummy

@@ -1,0 +1,210 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "any_of",
+            "terms": [
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "inventory.*": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":7
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "hotbar.*": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":7
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "weapon.offhand": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":7
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "inventory.*": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":4
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            },
+                                        "kinetic_weapon": {}
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "hotbar.*": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":4
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            },
+                                        "kinetic_weapon": {}
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "weapon.offhand": {
+                                    "predicates": {
+                                        "attribute_modifiers": {
+                                            "modifiers": {
+                                                "contains": [
+                                                    {
+                                                        "attribute": "attack_damage",
+                                                        "amount": {
+                                                            "min":4
+                                                        }
+                                                    }
+                                                    ]
+                                                }
+                                            },
+                                        "kinetic_weapon": {}
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "any_of",
+            "terms": [
+                {
+                    "type": "any_of",
+                    "terms": [
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "inventory.*": {
+                                    "items": "#ch_harmonizer:3_or_more_weapon"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "hotbar.*": {
+                                    "items": "#ch_harmonizer:3_or_more_weapon"
+                                    }
+                                }
+                            }
+                        },
+                        {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "slots": {
+                                "weapon.offhand": {
+                                    "items": "#ch_harmonizer:3_or_more_weapon"
+                                    }
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
