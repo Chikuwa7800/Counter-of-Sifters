@@ -7,4 +7,6 @@
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/harmonizer/animation/reset
 tag @s add ch_custom_entity.death
+$function $(model)/variants/default/apply
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted] run function z_ch_harmonizer_model:harmonizer/variants/soul_corapted/apply
 $function $(death)

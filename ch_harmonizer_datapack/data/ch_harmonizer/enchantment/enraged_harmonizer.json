@@ -1,0 +1,124 @@
+{
+  "description": {
+    "text": "harmonizer"
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "saddle"
+  ],
+  "supported_items": "minecraft:saddle",
+  "weight": 1,
+  "primary_items": "saddle",
+  "effects": {
+    "minecraft:damage_protection": [
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_explosion",
+                "expected": true
+              },
+              {
+                "id": "#minecraft:is_player_attack",
+                "expected": true
+              },
+              {
+                "id": "#minecraft:witch_resistant_to",
+                "expected": true
+              },
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 6
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_explosion",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 0.5
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_player_attack",
+                "expected": false
+              }
+            ],
+            "is_direct": true
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 4.875
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:witch_resistant_to",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 13
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": false
+              }
+            ],
+            "is_direct": false
+          }
+        },
+        "effect": {
+          "type": "minecraft:set",
+          "value": 11.75
+        }
+      }
+    ]
+  }
+}

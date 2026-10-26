@@ -465,5 +465,22 @@
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.summon"
+    },
+    "entity.sifter.enraged":{
+        "sounds": [
+            {
+                "name": "block/trial_spawner/eject_item1",
+                "pitch": 0.75
+            },
+            {
+                "name": "block/trial_spawner/eject_item1",
+                "pitch": 0.7
+            },
+            {
+                "name": "block/trial_spawner/eject_item1",
+                "pitch": 0.8
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.buff_loop"
     }
 }
