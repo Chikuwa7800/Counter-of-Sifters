@@ -1,0 +1,16 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/move/match_height
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/move/movement
+#||
+#|| ------ End ------ ||#
+execute store result score @s ch_harmonizer.height.own run data get entity @s Pos[1]
+$execute at @p[scores={eii.entity_id=$(targeting_id)}] \
+ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+ if block ~ ~-1 ~ #ch_harmonizer:no_collision_exclude_liquid \
+ if block ~ ~-2 ~ #ch_harmonizer:no_collision_exclude_liquid \
+ if block ~ ~-3 ~ #ch_harmonizer:no_collision_exclude_liquid \
+ run scoreboard players add @s ch_harmonizer.height.own 5
+$execute store result score @s ch_harmonizer.height.target run data get entity @p[scores={eii.entity_id=$(targeting_id)}] Pos[1]
+function ch_harmonizer:entity/harmonizer/animation/move/apply_height with entity @s data."move"

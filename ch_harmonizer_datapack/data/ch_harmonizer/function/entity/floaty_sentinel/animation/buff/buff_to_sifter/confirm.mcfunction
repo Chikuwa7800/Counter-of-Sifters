@@ -1,0 +1,1 @@
+$execute as @e[tag=!z_ch_harmonizer_model.floaty_sentinel.root,tag=ch_harmonzier.sifters,distance=..20] at @s run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/regenation with entity @n[tag=z_ch_harmonizer_model.floaty_sentinel.root,scores={eii.entity_id=$(id)}] data
