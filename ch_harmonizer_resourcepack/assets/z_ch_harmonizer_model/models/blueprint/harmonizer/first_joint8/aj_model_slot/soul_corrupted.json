@@ -1,0 +1,7 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"parent": "z_ch_harmonizer_model:blueprint/harmonizer/first_joint8/aj_model_slot",
+	"textures": {
+		"slot_aj_model_slot": "z_ch_harmonizer_model:blueprint/harmonizer/soul_corrupted"
+	}
+}

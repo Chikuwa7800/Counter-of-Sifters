@@ -1,0 +1,2 @@
+$item replace entity @n[tag=ch_harmonizer.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] saddle with saddle[enchantments={"ch_harmonizer:soul_corrupted_harmonizer":1}]
+$item replace entity @n[tag=ch_harmonizer.collision,tag=aj.global.node.collision_body,scores={eii.entity_id=$(id)}] saddle with saddle[enchantments={"ch_harmonizer:soul_corrupted_harmonizer":1}]
