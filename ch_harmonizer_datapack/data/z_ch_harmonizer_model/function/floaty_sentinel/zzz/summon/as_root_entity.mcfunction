@@ -12,8 +12,13 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:floaty_sentinel"
-data modify storage animated_java:temp entry.data.rig_hash set value "0370fe401d8b0b59defc565d21676833be2b29d15a08da140a4ad159b1e55f5e"
+data modify storage animated_java:temp entry.data.rig_hash set value "0fa4fb35c518aa14f0ebf0d16f3ad4e2ba12d609d645c9c6cdaa07539eaae839"
 tp @s ~ ~ ~ ~ ~
+summon minecraft:mannequin ^-0.0062 ^0 ^0 {Tags:["aj.global.bone.collision1.child","aj.global.bone.collision1.child.locator","aj.global.bone.collision1.decendant","aj.global.bone.collision1.decendant.locator","aj.global.bone.collision1.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision","aj.new","z_ch_harmonizer_model.floaty_sentinel.bone.collision1.child","z_ch_harmonizer_model.floaty_sentinel.bone.collision1.child.locator","z_ch_harmonizer_model.floaty_sentinel.bone.collision1.decendant","z_ch_harmonizer_model.floaty_sentinel.bone.collision1.decendant.locator","z_ch_harmonizer_model.floaty_sentinel.bone.collision1.tree","z_ch_harmonizer_model.floaty_sentinel.entity","z_ch_harmonizer_model.floaty_sentinel.locator","z_ch_harmonizer_model.floaty_sentinel.locator.collision","z_ch_harmonizer_model.floaty_sentinel.node","z_ch_harmonizer_model.floaty_sentinel.node.collision"]}
+execute as @n[ type=minecraft:mannequin, tag=z_ch_harmonizer_model.floaty_sentinel.locator.collision, tag=aj.new, distance=..2 ] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_locator/collision
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.collision set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.locators.collision.uuid set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.head] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/head
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.head set from storage animated_java:gu out
@@ -26,6 +31,9 @@ data modify storage animated_java:temp entry.data.uuids_by_name.iris set from st
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.left_front] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/left_front
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left_front set from storage animated_java:gu out
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.third_joint] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/third_joint
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.third_joint set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.second_joint] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/as_node/second_joint
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.second_joint set from storage animated_java:gu out
@@ -156,6 +164,15 @@ execute if score #success aj.i matches 0 run return fail
 execute on passengers run rotate @s ~ ~
 data modify entity @s teleport_duration set value 1
 execute on passengers run data modify entity @s teleport_duration set value 1
+function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/zzz/0 with storage animated_java:temp entry.data.locators
+# Data Manager: Prepare for Read / Write
+execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
+# Data Manager: Read
+function animated_java:global/data_manager/read with storage animated_java:temp args
+function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/zzz/2 with storage animated_java:temp entry.data.locators.collision
+data modify storage animated_java:temp entry.data.uuids append from storage animated_java:temp uuids
+# Data Manager: Write
+function animated_java:global/data_manager/write with storage animated_java:temp args
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.iris] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_iris
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright2] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright2
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.floaty_sentinel.node.bright1] run function z_ch_harmonizer_model:floaty_sentinel/zzz/summon/on_summon/bone_bright1

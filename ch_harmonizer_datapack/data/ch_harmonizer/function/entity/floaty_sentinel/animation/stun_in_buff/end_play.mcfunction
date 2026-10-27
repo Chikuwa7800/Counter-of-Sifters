@@ -1,4 +1,4 @@
-function ch_harmonizer:entity/harmonizer/animation/reset
+function ch_harmonizer:entity/floaty_sentinel/animation/reset
 scoreboard players set @s ch_custom_entity.animation.tick 405
 tag @s remove ch_harmonizer.stuned_in_buff
 tag @s add ch_harmonizer.root.behaive.buffed

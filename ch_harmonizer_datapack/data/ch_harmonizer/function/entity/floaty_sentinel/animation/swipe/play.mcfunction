@@ -3,11 +3,7 @@
 #||
 #|| ------ End ------ ||#
 
-tag @s remove ch_harmonizer.root.behaive.gravity_slamed
-tag @s remove ch_harmonizer.root.behaive.buffed
-tag @s remove ch_harmonizer.root.behaive.roared
-tag @s add ch_harmonizer.root.behaive.swiped
 tag @s add ch_custom_entity.behaving
 
-function z_ch_harmonizer_model:harmonizer/animations/swipe/play
+function z_ch_harmonizer_model:floaty_sentinel/animations/attack/play
 tag @s add ch_harmonizer.root.animation.swipe

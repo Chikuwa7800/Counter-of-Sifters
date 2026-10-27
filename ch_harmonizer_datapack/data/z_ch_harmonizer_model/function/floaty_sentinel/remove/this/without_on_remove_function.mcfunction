@@ -3,6 +3,7 @@
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
-execute unless data storage animated_java:temp {entry:{data:{rig_hash: '0370fe401d8b0b59defc565d21676833be2b29d15a08da140a4ad159b1e55f5e'}}} run function animated_java:global/remove/outdated_rig
+function animated_java:global/remove/entity_stack_by_uuid with storage animated_java:temp entry.data.locators.collision
+execute unless data storage animated_java:temp {entry:{data:{rig_hash: '0fa4fb35c518aa14f0ebf0d16f3ad4e2ba12d609d645c9c6cdaa07539eaae839'}}} run function animated_java:global/remove/outdated_rig
 function z_ch_harmonizer_model:floaty_sentinel/remove/this/zzz/0 with storage animated_java:temp entry.data.uuids_by_name
 function animated_java:global/remove/entity_stack

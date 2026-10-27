@@ -6,7 +6,7 @@
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.animation.tick 1
-execute if score @s ch_custom_entity.animation.tick matches ..14 run function ch_harmonizer:entity/harmonizer/behaivor/set_axis_smooth with entity @s data
+$execute if score @s ch_custom_entity.animation.tick matches ..14 facing entity @a[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~ 0
 $execute if score @s ch_custom_entity.animation.tick matches 15..26 on vehicle unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..1,gamemode=!creative,gamemode=!spectator] positioned ^ ^ ^0.35 if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.25 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.5 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-1 ~ #ch_harmonizer:no_collision_exclude_liquid rotated ~ 0 run tp @s ~ ~ ~
 execute if score @s ch_custom_entity.animation.tick matches 15..26 on vehicle run data merge entity @s {OnGround:1b}
 execute if score @s ch_custom_entity.animation.tick matches 15 run playsound entity.horse.step hostile @a ~ ~ ~ 1 2

@@ -5,5 +5,6 @@
 #||        @ch_harmonizer:entity/harmonizer/animation/move/tick
 #||
 #|| ------ End ------ ||#
-function ch_harmonizer:entity/harmonizer/animation/reset
-$function $(after_attack)
+function z_ch_harmonizer_model:floaty_sentinel/animations/pause_all
+function ch_harmonizer:entity/floaty_sentinel/animation/reset
+function ch_harmonizer:entity/floaty_sentinel/animation/swipe/play

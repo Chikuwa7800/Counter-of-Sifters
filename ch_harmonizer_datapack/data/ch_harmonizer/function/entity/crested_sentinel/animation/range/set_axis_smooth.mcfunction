@@ -18,7 +18,12 @@
   execute store result score @s ch_harmonizer.axis_x run data get entity @s Rotation[0] 10000
 
  #回転角度設定
-  scoreboard players set @s ch_harmonizer.axis_angle 10000
+  $execute unless entity @a[scores={eii.entity_id=$(target)},limit=1,distance=..5] run scoreboard players set @s ch_harmonizer.axis_angle 100000
+  $execute if entity @a[scores={eii.entity_id=$(target)},limit=1,distance=..5] run scoreboard players set @s ch_harmonizer.axis_angle 50000
+  $execute rotated as @s positioned as @a[scores={eii.entity_id=$(target)},limit=1] \
+  positioned ^-10000 ^ ^ positioned as @s[distance=..10000.5] \
+  rotated as @s positioned as @a[scores={eii.entity_id=$(target)},limit=1] \
+  positioned ^10000 ^ ^ positioned as @s[distance=..10000.5] run scoreboard players set @s ch_harmonizer.axis_angle 10000
 
  #回転角度加算
   $execute rotated as @s positioned as @a[scores={eii.entity_id=$(target)},limit=1] \
@@ -33,7 +38,5 @@ $execute if block ~ ~-0.5 ~ #bullet_sample:no_collision facing entity @a[scores=
   execute store result entity @s Rotation[0] float 0.0001 run scoreboard players get @s ch_harmonizer.axis_x
 
 scoreboard players add @s ch_harmonizer.set_axis_rerun 1
-$execute unless entity @a[scores={eii.entity_id=$(target)},limit=1,distance=..5] unless score @s ch_harmonizer.set_axis_rerun matches 10.. run return run function ch_harmonizer:entity/crested_sentinel/animation/range/set_axis_smooth {"target":$(target)}
-$execute if entity @a[scores={eii.entity_id=$(target)},limit=1,distance=..5] unless score @s ch_harmonizer.set_axis_rerun matches 5.. run return run function ch_harmonizer:entity/crested_sentinel/animation/range/set_axis_smooth {"target":$(target)}
 scoreboard players reset @s ch_harmonizer.set_axis_rerun
 

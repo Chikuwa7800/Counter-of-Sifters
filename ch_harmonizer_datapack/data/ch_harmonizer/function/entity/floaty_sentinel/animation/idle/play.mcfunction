@@ -6,6 +6,6 @@
 #||
 #|| ------ End ------ ||#
 
-function z_ch_harmonizer_model:harmonizer/animations/base/play
+function z_ch_harmonizer_model:floaty_sentinel/animations/base/play
 tag @s add ch_harmonizer.root.animation.idle
 tag @s remove ch_harmonizer.root.has_target

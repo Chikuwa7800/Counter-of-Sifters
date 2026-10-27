@@ -2,3 +2,4 @@
 data modify entity @s CustomName set value ""
 function animated_java:global/gu/get_entity_uuid_string
 scoreboard players operation @s aj.id = aj.last_id aj.id
+tag @s add ch_harmonizer.bright

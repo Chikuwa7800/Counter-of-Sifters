@@ -3,6 +3,7 @@ $data modify entity $(head) item.components."minecraft:custom_model_data".string
 $data modify entity $(eye) item.components."minecraft:custom_model_data".strings[0] set value "buff"
 $data modify entity $(iris) item.components."minecraft:custom_model_data".strings[0] set value "buff"
 $data modify entity $(left_front) item.components."minecraft:custom_model_data".strings[0] set value "buff"
+$data modify entity $(third_joint) item.components."minecraft:custom_model_data".strings[0] set value "buff"
 $data modify entity $(second_joint) item.components."minecraft:custom_model_data".strings[0] set value "buff"
 $data modify entity $(first_joint) item.components."minecraft:custom_model_data".strings[0] set value "buff"
 $data modify entity $(bright) item.components."minecraft:custom_model_data".strings[0] set value "buff"

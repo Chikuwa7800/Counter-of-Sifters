@@ -3,6 +3,7 @@ $data merge entity $(head) { transformation: [-2.0833f,0f,0f,0f,0f,2.0833f,0f,0f
 $data merge entity $(eye) { transformation: [-1f,0f,0f,0f,0f,1f,0f,2.6875f,0f,0f,-1f,0.5f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(iris) { transformation: [-1f,0f,0f,0f,0f,1f,0f,2.6875f,0f,0f,-1f,0.5313f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(left_front) { transformation: [-1f,0f,0f,0.3125f,0f,1f,0f,2.125f,0f,0f,-1f,0.3125f,0f,0f,0f,1f], start_interpolation: 0 }
+$data merge entity $(third_joint) { transformation: [-1f,0f,0f,0.3125f,0f,1f,0f,1.625f,0f,0f,-1f,0.3125f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(second_joint) { transformation: [-1f,0f,0f,0.3125f,0f,1f,0f,1.125f,0f,0f,-1f,0.3125f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(first_joint) { transformation: [-1f,0f,0f,0.3125f,0f,1f,0f,0.625f,0f,0f,-1f,0.3125f,0f,0f,0f,1f], start_interpolation: 0 }
 $data merge entity $(bright2) { transformation: [-1f,0f,0f,0.3125f,0f,1f,0f,0.625f,0f,0f,-1f,0.3125f,0f,0f,0f,1f], start_interpolation: 0 }

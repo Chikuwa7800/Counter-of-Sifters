@@ -3,6 +3,7 @@ $data merge entity $(head) {transformation: [-2.0833f,0f,0f,0f,0f,2.0626f,0.2719
 $data merge entity $(eye) {transformation: [-0.8f,0f,0f,0f,0f,0.9901f,0.1305f,2.5923f,0f,0.1303f,-0.9914f,0.596f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(iris) {transformation: [-1.2f,0f,0f,0f,0f,0.693f,0.1305f,2.5882f,0f,0.0912f,-0.9914f,0.627f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(left_front) {transformation: [-0.704f,-0.1215f,-0.6997f,0.3125f,-0.1826f,0.9817f,0.0133f,2.0599f,0.6863f,0.137f,-0.7143f,0.3368f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(third_joint) {transformation: [-0.616f,-0.2938f,-0.7309f,0.3732f,-0.4706f,0.8798f,0.043f,1.569f,0.6314f,0.3706f,-0.6811f,0.2683f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(second_joint) {transformation: [-0.4561f,-0.4786f,-0.7503f,0.5201f,-0.7445f,0.6649f,0.0284f,1.1292f,0.4863f,0.5721f,-0.6604f,0.083f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(first_joint) {transformation: [-0.2594f,-0.4451f,-0.857f,0.7594f,-0.8983f,0.4337f,0.0467f,0.7967f,0.3517f,0.7829f,-0.5131f,-0.203f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright2) {transformation: [-0.2594f,-0.4451f,-0.857f,0.7594f,-0.8983f,0.4337f,0.0467f,0.7967f,0.3517f,0.7829f,-0.5131f,-0.203f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
@@ -43,7 +44,7 @@ $data merge entity $(first_joint5) {transformation: [-0.7291f,-0.0825f,-0.6794f,
 $data merge entity $(bright11) {transformation: [-0.9421f,-0.1066f,-0.8779f,-0.665f,-0.8449f,0.481f,0.8483f,1.4384f,0.2574f,1.194f,-0.4213f,0.3146f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright10) {transformation: [-0.9502f,0.0681f,-0.873f,-0.4445f,-0.6026f,0.8813f,0.7246f,2.2306f,0.6347f,0.9409f,-0.6175f,0.4059f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright9) {transformation: [-0.713f,0.1207f,-0.6907f,-0.3717f,-0.3006f,0.8358f,0.4564f,1.6621f,0.6334f,0.5334f,-0.5606f,-0.375f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-data modify storage animated_java:temp entry.data merge value {"locators":{"cirri":{"px":0.5972,"py":0.2352,"pz":0.0168,"ry":300.8914,"rx":2.6696}}}
+data modify storage animated_java:temp entry.data merge value {"locators":{"head":{"px":0,"py":2.1007,"pz":0.027,"ry":0,"rx":7.5},"cirri":{"px":0.5972,"py":0.2352,"pz":0.0168,"ry":300.8914,"rx":2.6696}}}
 # Data Manager: Prepare for Read / Write
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Write

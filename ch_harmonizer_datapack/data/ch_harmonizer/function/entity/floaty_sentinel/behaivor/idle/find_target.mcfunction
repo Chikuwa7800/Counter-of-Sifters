@@ -10,7 +10,5 @@
   execute unless entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
  # 最も近いやつがターゲット
   scoreboard players reset @s ch_harmonizer.target.id
-  execute as @p[gamemode=!creative,gamemode=!spectator] run function ch_harmonizer:entity/harmonizer/behaivor/targeting
- # 咆哮
-  function ch_harmonizer:entity/harmonizer/animation/reset
-  function ch_harmonizer:entity/harmonizer/animation/roar/play
+  function ch_harmonizer:entity/floaty_sentinel/animation/reset
+  execute as @p[gamemode=!creative,gamemode=!spectator] run function ch_harmonizer:entity/floaty_sentinel/behaivor/targeting
