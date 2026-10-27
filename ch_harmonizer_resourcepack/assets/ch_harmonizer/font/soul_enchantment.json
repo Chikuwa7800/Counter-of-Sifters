@@ -1,0 +1,112 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "chars": [
+                "SoulSuppression"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Fire"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Ice"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "SoulLeech"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "SoulOrbs"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Health"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Melee"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Ranged"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "SoulRipple"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Speed"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Poison"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "Lightning"
+            ],
+            "height": 8,
+            "ascent": 0,
+            "file": ""
+        }
+    ]
+}
