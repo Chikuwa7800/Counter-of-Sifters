@@ -21,3 +21,5 @@ execute as @e[type=area_effect_cloud,tag=ch_groobler_sentinel.glob.area_effect] 
 execute store result score $ch_harmonizer.number.sifters ch_harmonizer.amount if entity @e[tag=ch_harmonizer.sifters_without_harmonizer]
 
 execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
+
+execute as @a run function ch_harmonizer:player/check_class

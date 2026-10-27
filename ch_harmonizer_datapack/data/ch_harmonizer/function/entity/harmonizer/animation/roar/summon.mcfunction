@@ -12,3 +12,6 @@ execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:en
 
 execute store result score @s ch_harmonizer.random run random value 1..2
 execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"groobler_sentinel"}
+
+execute store result score @s[tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel] ch_harmonizer.random run random value 1..2
+execute if score @s[tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel] ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"floaty_sentinel"}
