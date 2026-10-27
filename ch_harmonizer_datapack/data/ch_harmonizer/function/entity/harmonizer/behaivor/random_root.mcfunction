@@ -5,7 +5,7 @@
 ## ランダム行動
  # ターゲット選択
   # ターゲットが居なくなるとターゲット再選択
-   $execute unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..100,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/set_target
+   $execute unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..40,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/set_target
   # 攻撃回数保存
    scoreboard players add @s ch_harmonizer.attacked_amount 1
   # 3行動するとターゲット再選択

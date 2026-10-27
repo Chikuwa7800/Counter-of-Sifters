@@ -1,6 +1,7 @@
-execute store result score @s ch_harmonizer.amount run random value 1..12
+execute store result score @s ch_harmonizer.amount run random value 0..12
 
-execute if score @s ch_harmonizer.amount matches 1 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/fire
+execute if score @s ch_harmonizer.amount matches 0 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/fire
+execute if score @s ch_harmonizer.amount matches 1 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/health
 execute if score @s ch_harmonizer.amount matches 2 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/ice
 execute if score @s ch_harmonizer.amount matches 3 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/lightning
 execute if score @s ch_harmonizer.amount matches 4 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/melee
