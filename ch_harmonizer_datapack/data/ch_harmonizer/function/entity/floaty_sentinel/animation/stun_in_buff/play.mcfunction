@@ -12,4 +12,3 @@ tag @s add ch_custom_entity.behaving
 tag @s add ch_harmonizer.stuned_in_buff
 function z_ch_harmonizer_model:floaty_sentinel/animations/stun/play
 tag @s add ch_harmonizer.root.animation.stun_in_buff
-scoreboard players reset @s ch_custom_entity.hurted_damage

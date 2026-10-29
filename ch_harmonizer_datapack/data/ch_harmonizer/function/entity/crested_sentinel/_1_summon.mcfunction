@@ -6,4 +6,4 @@ function ch_custom_entity:summon {"tags":"ch_harmonzier.sifters","model":"z_ch_h
 summon piglin ~ ~ ~ {Tags:["ch_crested_sentinel.ai"]}
 execute as @n[type=piglin,tag=ch_crested_sentinel.ai,distance=..0.001] run function ch_harmonizer:entity/crested_sentinel/summon_ai with entity @n[tag=z_ch_harmonizer_model.crested_sentinel.root] data
 execute as @n[tag=z_ch_harmonizer_model.crested_sentinel.root] at @s run function ch_harmonizer:entity/crested_sentinel/behaivor/idle/start
-scoreboard players set @n[tag=z_ch_harmonizer_model.crested_sentinel.root] ch_harmonizer.poise 1600
+scoreboard players set @n[tag=z_ch_harmonizer_model.crested_sentinel.root] ch_harmonizer.poise 1000

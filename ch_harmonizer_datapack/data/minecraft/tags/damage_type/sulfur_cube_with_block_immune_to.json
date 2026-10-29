@@ -2,6 +2,7 @@
   "values": [
     "ch_harmonizer:crested_projectile",
     "ch_harmonizer:glob_floor",
-    "ch_harmonizer:glob_explotion"
+    "ch_harmonizer:glob_explotion",
+    "#ch_harmonizer:soul_corrupt"
   ]
 }

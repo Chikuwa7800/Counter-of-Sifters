@@ -1,5 +1,11 @@
 {
   "values": [
-    "ch_harmonizer:crested_projectile"
+    "ch_harmonizer:crested_projectile",
+    "ch_harmonizer:soul_corrupt/fire",
+    "ch_harmonizer:soul_corrupt/ice",
+    "ch_harmonizer:soul_corrupt/lightning",
+    "ch_harmonizer:soul_corrupt/poison",
+    "ch_harmonizer:soul_corrupt/soul",
+    "ch_harmonizer:soul_corrupt/soul_leech"
   ]
 }

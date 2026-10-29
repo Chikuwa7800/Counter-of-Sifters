@@ -1,2 +1,4 @@
 tag @s add ch_harmonizer.root.condition.soul_corapted.SoulSuppression
 data modify entity @s data."soul_enchant" set value "SoulSuppression"
+summon item_display ~ ~ ~ {"item":{id:"acacia_button",components:{"item_model":"ch_harmonizer:soul_suppression"}},Tags:["ch_harmonizer.complex_particle","ch_harmonizer.complex_particle.soul_suppression"],view_range:10,brightness:{block:15,sky:15},transformation:{left_rotation:[0,0,0,1],right_rotation:[0,0,0,1],scale:[3,5,3],translation:[0,5,0]}}
+execute on passengers run ride @n[tag=ch_harmonizer.complex_particle.soul_suppression] mount @s[tag=z_ch_harmonizer_model.harmonizer.node.bright49]

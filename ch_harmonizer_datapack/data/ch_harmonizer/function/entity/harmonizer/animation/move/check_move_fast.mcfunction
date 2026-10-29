@@ -1,5 +1,5 @@
 #予測で行ける？
-    $execute at @s positioned ^ ^ ^3 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute at @s positioned ^ ^ ^2.5 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -17,7 +17,7 @@
     positioned ^ ^ ^-2 \
     run function ch_harmonizer:entity/harmonizer/animation/move/forward with entity @s data."move"
    #予測無しなら行ける？
-    execute if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^3 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    execute if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^2.5 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \

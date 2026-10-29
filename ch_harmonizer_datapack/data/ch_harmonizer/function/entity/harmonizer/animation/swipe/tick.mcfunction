@@ -21,6 +21,10 @@ execute if score @s ch_custom_entity.animation.tick matches 39 run playsound ch_
 execute if score @s ch_custom_entity.animation.tick matches 43 run playsound ch_harmonizer:entity.harmonizer.move hostile @a ~ ~ ~ 2 2
 execute if score @s ch_custom_entity.animation.tick matches 39..45 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"particle dust{color:15138303,scale:2} ~ ~ ~ 0.5 0.5 0.5 0 10"}
 execute if score @s ch_custom_entity.animation.tick matches 40..45 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"function ch_harmonizer:entity/harmonizer/animation/swipe/damage with entity @s data"}
+execute if score @s ch_custom_entity.animation.tick matches 42 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Fire] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/fire/play with entity @s data
+execute if score @s ch_custom_entity.animation.tick matches 42 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ice] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/ice/play with entity @s data
+execute if score @s ch_custom_entity.animation.tick matches 42 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Lightning] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/play with entity @s data
+execute if score @s ch_custom_entity.animation.tick matches 42 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Poison] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/poison/play with entity @s data
 execute if score @s ch_custom_entity.animation.tick matches 40 run playsound ch_harmonizer:entity.harmonizer.swipe.foley hostile @a ~ ~ ~ 2 1
 execute if score @s ch_custom_entity.animation.tick matches 40 run playsound ch_harmonizer:entity.harmonizer.swipe.vocal hostile @a ~ ~ ~ 2 1
 execute if score @s ch_custom_entity.animation.tick matches 43..45 if block ^ ^ ^0.5 #ch_harmonizer:no_collision_exclude_liquid run tp @s ^ ^ ^0.5

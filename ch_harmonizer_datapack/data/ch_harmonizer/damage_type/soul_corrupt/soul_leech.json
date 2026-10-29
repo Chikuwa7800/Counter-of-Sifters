@@ -1,0 +1,6 @@
+{
+    "effects": "hurt",
+    "exhaustion": 0.01,
+    "message_id": "soulCorruptedSoulLeech",
+    "scaling": "always"
+}

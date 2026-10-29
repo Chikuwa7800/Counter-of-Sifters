@@ -48,3 +48,6 @@ scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.z dummy
 
 scoreboard objectives add ch_harmonizer.player.class dummy
 scoreboard objectives add ch_harmonizer.player.armor dummy
+
+scoreboard objectives add ch_harmonizer.soul_corrupted.bolt_random dummy
+scoreboard objectives add ch_harmonizer.soul_corrupted.bolt dummy
