@@ -1,1 +1,1 @@
-$execute as @e[tag=ch_harmonizer.sifters_without_harmonizer,distance=..20] at @s run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/regenation with entity @n[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] data
+$execute as @e[tag=ch_harmonizer.sifters_without_harmonizer,distance=0.01..20,limit=5,sort=nearest] at @s run function ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/regenation with entity @n[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] data

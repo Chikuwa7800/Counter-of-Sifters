@@ -1,0 +1,5 @@
+tag @s add ch_harmonizer.root.effect.melee
+$execute if score @s bullet.10 matches 1 positioned ^ ^ ^1.5 positioned ~-1.5 ~ ~-1.5 as @e[dx=2,dy=0,dz=2,type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision] positioned ~1.5 ~ ~1.5 positioned ^ ^ ^-1.5 run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/damage with entity @n[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] data
+execute if score @s bullet.10 matches 1 positioned ~ ~0.25 ~ run particle gust_emitter_small ~ ~ ~ 0.0 0.0 0.0 0 1
+execute if score @s bullet.10 matches 1 rotated ~ ~ positioned ~ ~0.25 ~ run particle poof ^ ^ ^2.7 0.0 0.0 0.0 0 1 force
+execute if score @s bullet.10 matches 1 rotated ~ ~ positioned ~ ~0.25 ~ run return run particle sweep_attack ^ ^ ^2.7 0.0 0.0 0.0 0 1 force
