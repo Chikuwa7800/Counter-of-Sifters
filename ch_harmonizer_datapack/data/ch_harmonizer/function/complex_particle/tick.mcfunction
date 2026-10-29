@@ -5,3 +5,6 @@ execute if entity @s[tag=ch_harmonizer.complex_particle.buff_start_inverse] run 
 execute if entity @s[tag=ch_harmonizer.complex_particle.gravity] run function ch_harmonizer:complex_particle/gravity/tick
 execute if entity @s[tag=ch_harmonizer.complex_particle.gravity_circle] run function ch_harmonizer:complex_particle/gravity_circle/tick
 execute if entity @s[tag=ch_harmonizer.complex_particle.summon_light] run function ch_harmonizer:complex_particle/summon_light/tick
+execute if entity @s[tag=ch_harmonizer.complex_particle.gravity_core] run function ch_harmonizer:complex_particle/gravity_core/tick
+execute if entity @s[tag=ch_harmonizer.complex_particle.gravity_core_normal] run function ch_harmonizer:complex_particle/gravity_core_normal/tick
+execute if entity @s[tag=ch_harmonizer.complex_particle.explotion] run function ch_harmonizer:complex_particle/explotion/tick

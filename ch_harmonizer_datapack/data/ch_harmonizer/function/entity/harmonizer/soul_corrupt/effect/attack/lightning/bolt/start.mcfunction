@@ -7,7 +7,7 @@ particle dust{color:16774739,scale:0.5} ^ ^ ^0.25 0.0125 0.0125 0.0125 0 5
 particle dust{color:16774739,scale:0.5} ^ ^ ^0.5 0.0125 0.0125 0.0125 0 5
 particle dust{color:16774739,scale:0.5} ^ ^ ^0.75 0.0125 0.0125 0.0125 0 5
 scoreboard players add @s ch_harmonizer.soul_corrupted.bolt 1
-execute if score @s ch_harmonizer.soul_corrupted.bolt matches 8.. run return run scoreboard players reset @s ch_harmonizer.soul_corrupted.bolt
+execute if score @s ch_harmonizer.soul_corrupted.bolt matches 9.. run return run scoreboard players reset @s ch_harmonizer.soul_corrupted.bolt
 execute store result score @s ch_harmonizer.soul_corrupted.bolt_random run random value 0..8
 execute if score @s ch_harmonizer.soul_corrupted.bolt_random matches 0 rotated ~ ~ positioned ^ ^ ^1 run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/end
 execute if score @s ch_harmonizer.soul_corrupted.bolt_random matches 1 rotated ~ ~20 positioned ^ ^ ^1 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/end

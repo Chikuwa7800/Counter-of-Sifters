@@ -3,4 +3,4 @@ execute if score $ch_harmonizer.summon.random ch_harmonizer.amount matches 42..7
 execute if score $ch_harmonizer.summon.random ch_harmonizer.amount matches 7..41 run return run function ch_harmonizer:entity/harmonizer/about_spawn/type/soul_corrupted
 execute if score $ch_harmonizer.summon.random ch_harmonizer.amount matches 2..6 run return run function ch_harmonizer:entity/harmonizer/about_spawn/type/both
 execute if score $ch_harmonizer.summon.random ch_harmonizer.amount matches 1 run return run function ch_harmonizer:entity/harmonizer/about_spawn/type/superme
-function ch_harmonizer:entity/harmonizer/_1_summon
+function ch_harmonizer:entity/harmonizer/about_spawn/type/normal

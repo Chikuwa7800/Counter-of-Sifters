@@ -6,11 +6,7 @@
 #||
 #|| ------ End ------ ||#
 tag @s add ch_harmonizer.has_bossber
-$execute unless entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run bossbar add ch_harmonizer:harmonizer.$(id) {translate:"entity.ch_harmonizer.harmonizer"}
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.soul_corrupted.superme] run bossbar add ch_harmonizer:harmonizer.$(id) [{translate:"entity.ch_harmonizer.harmonizer_soul_corrupted"},{text:" "},{text:"$(soul_enchant)",font:"ch_harmonizer:soul_enchantment",color:white},{translate:"entity.ch_harmonizer.harmonizer_soul_corrupted.$(soul_enchant)"}]
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.soul_corrupted.superme] run bossbar add ch_harmonizer:harmonizer.$(id) [{translate:"entity.ch_harmonizer.harmonizer_soul_corrupted"},{text:" "},{translate:"entity.ch_harmonizer.harmonizer_soul_corrupted.All"}]
+function ch_harmonizer:entity/harmonizer/bossbar_name with entity @s data
 $bossbar set ch_harmonizer:harmonizer.$(id) color red
-$bossbar set ch_harmonizer:harmonizer.$(id) max 26600
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.soul_corrupted.superme] run bossbar set ch_harmonizer:harmonizer.$(id) max 133000
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.soul_corrupted.superme] run bossbar set ch_harmonizer:harmonizer.$(id) max 266000
+function ch_harmonizer:entity/harmonizer/bossbar_max with entity @s data
 $bossbar set ch_harmonizer:harmonizer.$(id) players @a[distance=..50]

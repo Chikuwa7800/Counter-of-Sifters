@@ -17,6 +17,15 @@
       "chars": [
         "\uE001"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "ch_harmonizer:font/explotion.png",
+      "height": 256,
+      "ascent": 128,
+      "chars": [
+        "\uE002"
+      ]
     }
   ]
 }
