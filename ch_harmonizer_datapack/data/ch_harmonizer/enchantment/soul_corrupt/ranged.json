@@ -19,25 +19,6 @@
   "weight": 1,
   "primary_items": "saddle",
   "effects": {
-    "minecraft:damage_protection": [
-      {
-        "requirements": {
-          "type": "minecraft:damage_source_properties",
-          "predicate": {
-            "tags": [
-              {
-                "id": "#is_player_attack",
-                "expected": false
-              }
-            ]
-          }
-        },
-        "effect": {
-          "type": "minecraft:add",
-          "value": 5
-        }
-      }
-    ],
     "damage": [
       {
         "requirements":{

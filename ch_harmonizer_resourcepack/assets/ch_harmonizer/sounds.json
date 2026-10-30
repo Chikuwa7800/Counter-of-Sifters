@@ -517,15 +517,15 @@
         "sounds": [
             {
                 "name": "block/lodestone/place1",
-                "pitch": 0.5
+                "pitch": 0.25
             },
             {
                 "name": "block/lodestone/place2",
-                "pitch": 0.5
+                "pitch": 0.25
             },
             {
                 "name": "block/lodestone/place3",
-                "pitch": 0.5
+                "pitch": 0.25
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_ripple"
@@ -564,15 +564,15 @@
         "sounds": [
             {
                 "name": "minecraft:block/trial_spawner/spawn_item1",
-                "pitch": 0.75
+                "pitch": 0.5
             },
             {
                 "name": "minecraft:block/trial_spawner/spawn_item2",
-                "pitch": 0.75
+                "pitch": 0.5
             },
             {
                 "name": "minecraft:block/trial_spawner/spawn_item3",
-                "pitch": 0.75
+                "pitch": 0.5
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot"
