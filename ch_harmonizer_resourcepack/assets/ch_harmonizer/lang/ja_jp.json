@@ -62,5 +62,10 @@
     "subtitles.entity.harmonizer.soul_corrupted.ice": "冷気が吹く",
     "subtitles.entity.harmonizer.soul_corrupted.poison": "毒が飛び散る",
     "subtitles.entity.harmonizer.soul_corrupted.lightning": "電気が広がる",
-    "subtitles.entity.harmonizer.soul_corrupted.reverse": "跳ね返る"
+    "subtitles.entity.harmonizer.soul_corrupted.reverse": "跳ね返る",
+    "subtitles.entity.harmonizer.soul_corrupted.soul_ripple": "波動が飛ぶ",
+    "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.charge": "弾をチャージする",
+    "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot": "弾を打つ",
+    "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit": "弾が当たる",
+    "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "命を吸われる"
 }

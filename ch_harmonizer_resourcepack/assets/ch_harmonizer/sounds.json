@@ -491,5 +491,111 @@
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.guard"
+    },
+    "entity.harmonizer.soul_corrupted.reverse":{
+        "sounds": [
+            {
+                "name": "enchant/thorns/hit1",
+                "pitch": 1.5
+            },
+            {
+                "name": "enchant/thorns/hit2",
+                "pitch": 1.5
+            },
+            {
+                "name": "enchant/thorns/hit3",
+                "pitch": 1.5
+            },
+            {
+                "name": "enchant/thorns/hit4",
+                "pitch": 1.5
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.reverse"
+    },
+    "entity.harmonizer.soul_corrupted.soul_ripple":{
+        "sounds": [
+            {
+                "name": "block/lodestone/place1",
+                "pitch": 0.5
+            },
+            {
+                "name": "block/lodestone/place2",
+                "pitch": 0.5
+            },
+            {
+                "name": "block/lodestone/place3",
+                "pitch": 0.5
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_ripple"
+    },
+    "entity.harmonizer.soul_corrupted.soul_leech":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:entity/harmonizer/buff_loop_vocal",
+                "pitch": 2
+            },
+            {
+                "name": "ch_harmonizer:entity/harmonizer/buff_loop_vocal",
+                "pitch": 2.25
+            },
+            {
+                "name": "ch_harmonizer:entity/harmonizer/buff_loop_vocal",
+                "pitch": 2.5
+            },
+            {
+                "name": "ch_harmonizer:entity/harmonizer/buff_loop_vocal",
+                "pitch": 1.75
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_leech"
+    },
+    "entity.harmonizer.soul_corrupted.soul_orbs.charge":{
+        "sounds": [
+            {
+                "name": "minecraft:block/trial_spawner/about_to_spawn_item",
+                "pitch": 1.25
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.charge"
+    },
+    "entity.harmonizer.soul_corrupted.soul_orbs.shot":{
+        "sounds": [
+            {
+                "name": "minecraft:block/trial_spawner/spawn_item1",
+                "pitch": 0.75
+            },
+            {
+                "name": "minecraft:block/trial_spawner/spawn_item2",
+                "pitch": 0.75
+            },
+            {
+                "name": "minecraft:block/trial_spawner/spawn_item3",
+                "pitch": 0.75
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot"
+    },
+    "entity.harmonizer.soul_corrupted.soul_orbs.hit":{
+        "sounds": [
+            {
+                "name": "minecraft:block/amethyst/break1",
+                "pitch": 1.5
+            },
+            {
+                "name": "minecraft:block/amethyst/break2",
+                "pitch": 1.5
+            },
+            {
+                "name": "minecraft:block/amethyst/break3",
+                "pitch": 1.5
+            },
+            {
+                "name": "minecraft:block/amethyst/break4",
+                "pitch": 1.5
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit"
     }
 }
