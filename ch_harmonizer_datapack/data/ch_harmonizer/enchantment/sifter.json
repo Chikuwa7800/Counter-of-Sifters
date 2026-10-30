@@ -33,7 +33,7 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
+          "type": "minecraft:add",
           "value": 6.25
         }
       },
@@ -50,7 +50,7 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
+          "type": "minecraft:add",
           "value": 0
         }
       }

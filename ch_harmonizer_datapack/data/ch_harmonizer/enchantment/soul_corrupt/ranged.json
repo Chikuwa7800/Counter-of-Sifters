@@ -1,0 +1,57 @@
+{
+  "description": {
+    "text": "harmonizer"
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "saddle"
+  ],
+  "supported_items": "minecraft:saddle",
+  "weight": 1,
+  "primary_items": "saddle",
+  "effects": {
+    "minecraft:damage_protection": [
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#is_player_attack",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:add",
+          "value": 5
+        }
+      }
+    ],
+    "damage": [
+      {
+        "requirements":{
+          "type": "entity_properties",
+          "entity": "direct_attacker",
+          "predicate": {
+            "entity_type": "#impact_projectiles"
+          }
+        },
+        "effect": {
+          "type": "multiply",
+          "factor": 1.5
+        }
+      }
+    ]
+  }
+}

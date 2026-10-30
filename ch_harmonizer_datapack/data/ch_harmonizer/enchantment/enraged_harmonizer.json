@@ -45,8 +45,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
-          "value": 6
+          "type": "minecraft:add",
+          "value": 8
         }
       },
       {
@@ -62,8 +62,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
-          "value": 0.5
+          "type": "minecraft:add",
+          "value": 2.5
         }
       },
       {
@@ -80,8 +80,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
-          "value": 4.875
+          "type": "minecraft:add",
+          "value": 6.875
         }
       },
       {
@@ -97,8 +97,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
-          "value": 13
+          "type": "minecraft:add",
+          "value": 15
         }
       },
       {
@@ -115,8 +115,25 @@
           }
         },
         "effect": {
-          "type": "minecraft:set",
-          "value": 11.75
+          "type": "minecraft:add",
+          "value": 13.75
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:mace_smash",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "effect": {
+          "type": "minecraft:add",
+          "value": 32.6
         }
       }
     ]
