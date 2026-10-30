@@ -10,5 +10,5 @@ execute if score @s ch_harmonizer.amount matches 7 run return run function ch_ha
 execute if score @s ch_harmonizer.amount matches 8 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/health with entity @s data
 execute if score @s ch_harmonizer.amount matches 9 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/soul_orbs
 execute if score @s ch_harmonizer.amount matches 10 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/soul_ripple
-execute if score @s ch_harmonizer.amount matches 11 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/soul_suppression
+execute if score @s ch_harmonizer.amount matches 11 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/soul_suppression with entity @s data
 execute if score @s ch_harmonizer.amount matches 12 run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/speed

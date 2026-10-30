@@ -9,3 +9,4 @@ execute if entity @s[tag=ch_harmonizer.complex_particle.gravity_core] run functi
 execute if entity @s[tag=ch_harmonizer.complex_particle.gravity_core_normal] run function ch_harmonizer:complex_particle/gravity_core_normal/tick
 execute if entity @s[tag=ch_harmonizer.complex_particle.explotion] run function ch_harmonizer:complex_particle/explotion/tick
 execute if entity @s[tag=ch_harmonizer.complex_particle.soul_suppression] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_suppression/check
+execute if entity @s[tag=ch_harmonizer.complex_particle.soul_ripple] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/tick with entity @s data

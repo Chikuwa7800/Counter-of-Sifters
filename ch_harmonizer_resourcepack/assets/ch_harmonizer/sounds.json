@@ -482,5 +482,14 @@
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.buff_loop"
+    },
+    "entity.harmonizer.soul_corrupted.guard":{
+        "sounds": [
+            {
+                "name": "random/anvil_land",
+                "pitch": 2
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.guard"
     }
 }

@@ -6,6 +6,6 @@
 #||
 #|| ------ End ------ ||#
 execute positioned ^ ^ ^-2 run particle poof ~ ~8 ~ 2 4 2 0 30 force
-kill @n[tag=ch_harmonizer.complex_particle.soul_suppression]
+$kill @n[tag=ch_harmonizer.complex_particle.soul_suppression,scores={eii.entity_id=$(id)}]
 $bossbar remove ch_harmonizer:harmonizer.$(id)
 function z_ch_harmonizer_model:harmonizer/remove/this

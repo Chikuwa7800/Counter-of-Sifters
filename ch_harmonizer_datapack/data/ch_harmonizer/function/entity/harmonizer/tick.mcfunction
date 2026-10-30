@@ -8,7 +8,14 @@ function ch_harmonizer:entity/harmonizer/despawn with entity @s data
 execute if entity @s[tag=!ch_harmonizer.has_bossber] run function ch_harmonizer:entity/harmonizer/bossber with entity @s data
 function ch_harmonizer:entity/harmonizer/bossber_amount with entity @s data
 
+execute if entity @s[tag=ch_harmonizer.root.effect.melee] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/tick
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ranged] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
+
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/harmonizer/animation/death/tick
+
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulRipple,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/cooltime with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulOrbs,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/cooltime with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulLeech,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick with entity @s data
 
 function ch_harmonizer:entity/harmonizer/check_death with entity @s data
 

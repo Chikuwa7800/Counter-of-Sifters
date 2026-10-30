@@ -1,3 +1,0 @@
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.soul_corrupted.superme] run return run bossbar set ch_harmonizer:harmonizer.$(id) max 133000
-$execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.soul_corrupted.superme] run return run bossbar set ch_harmonizer:harmonizer.$(id) max 266000
-$bossbar set ch_harmonizer:harmonizer.$(id) max 26600

@@ -32,19 +32,17 @@ scoreboard objectives add ch_harmonizer.attack.cooldown.2 dummy
 scoreboard objectives add ch_harmonizer.attack.cooldown.3 dummy
 scoreboard objectives add ch_harmonizer.attack.cooldown.4 dummy
 
-scoreboard objectives add ch_harmonizer_motion_x1 dummy
-scoreboard objectives add ch_harmonizer_motion_x2 dummy
-scoreboard objectives add ch_harmonizer_motion_y1 dummy
-scoreboard objectives add ch_harmonizer_motion_y2 dummy
-scoreboard objectives add ch_harmonizer_motion_z1 dummy
-scoreboard objectives add ch_harmonizer_motion_z2 dummy
+scoreboard objectives add ch_harmonizer.motion_x1 dummy
+scoreboard objectives add ch_harmonizer.motion_x2 dummy
+scoreboard objectives add ch_harmonizer.motion_y1 dummy
+scoreboard objectives add ch_harmonizer.motion_y2 dummy
+scoreboard objectives add ch_harmonizer.motion_z1 dummy
+scoreboard objectives add ch_harmonizer.motion_z2 dummy
 
 scoreboard objectives add ch_harmonizer.complex_particles.tick dummy
 
 scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.count dummy
-scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.x dummy
-scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.y dummy
-scoreboard objectives add ch_harmonizer.complex_particles.buff_absorb.z dummy
+scoreboard objectives add ch_harmonizer.complex_particles.leech_absorb.count dummy
 
 scoreboard objectives add ch_harmonizer.player.class dummy
 scoreboard objectives add ch_harmonizer.player.armor dummy

@@ -1,0 +1,1 @@
+execute positioned ~-4 ~-2.5 ~-4 as @e[dx=7,dy=14,dz=7,type=#impact_projectiles,tag=!ch_harmonizer.reflected] at @s run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_suppression/delete

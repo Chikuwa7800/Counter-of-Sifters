@@ -56,5 +56,11 @@
     "subtitles.entity.wild_sentinel.bite": "噛みつく",
     "subtitles.entity.wild_sentinel.growl": "ネスターが唸る",
     "subtitles.entity.wild_sentinel.hurt": "ネスターがダメージを受ける",
-    "subtitles.entity.wild_sentinel.death": "ネスターが死ぬ"
+    "subtitles.entity.wild_sentinel.death": "ネスターが死ぬ",
+    "subtitles.entity.harmonizer.soul_corrupted.guard": "シールドが防ぐ",
+    "subtitles.entity.harmonizer.soul_corrupted.fire": "炎が舞う",
+    "subtitles.entity.harmonizer.soul_corrupted.ice": "冷気が吹く",
+    "subtitles.entity.harmonizer.soul_corrupted.poison": "毒が飛び散る",
+    "subtitles.entity.harmonizer.soul_corrupted.lightning": "電気が広がる",
+    "subtitles.entity.harmonizer.soul_corrupted.reverse": "跳ね返る"
 }

@@ -3,6 +3,12 @@
     "ch_harmonizer:crested_projectile",
     "ch_harmonizer:glob_floor",
     "ch_harmonizer:glob_explotion",
-    "#ch_harmonizer:soul_corrupt"
+    "ch_harmonizer:soul_corrupt/fire",
+    "ch_harmonizer:soul_corrupt/ice",
+    "ch_harmonizer:soul_corrupt/lightning",
+    "ch_harmonizer:soul_corrupt/poison",
+    "ch_harmonizer:soul_corrupt/melee",
+    "ch_harmonizer:soul_corrupt/soul_ripple",
+    "ch_harmonizer:soul_corrupt/soul_orbs"
   ]
 }

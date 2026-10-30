@@ -1,0 +1,4 @@
+$summon item_display ~ ~0.75 ~ {Tags:["ch_harmonizer.complex_particle","ch_harmonizer.complex_particle.soul_ripple"],teleport_duration:1,data:{"id":$(id)}}
+$execute as @n[tag=ch_harmonizer.complex_particle.soul_ripple] facing entity @a[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~ 0
+$execute as @n[tag=ch_harmonizer.complex_particle.soul_ripple] facing entity @a[scores={eii.entity_id=$(targeting_id)},limit=1] feet rotated ~ 0 run tp @s ^ ^ ^-3
+scoreboard players reset @s bullet.ammo
