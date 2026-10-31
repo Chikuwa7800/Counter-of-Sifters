@@ -21,6 +21,8 @@
     "entity.ch_harmonizer.floaty_sentinel": "Sprout",
     "death.attack.crestedThroun": "%1$s was turned into a pincushion by %2$s's thorns",
     "death.attack.globFloor": "%1$s discovered the floor was acid",
+    "death.attack.swipe": "%1$s was lashed by %2$s",
+    "death.attack.gravitySlam": "%1$s was crushed by %2$s",
     "death.attack.globFloor.player": "%1$s walked into the danger zone due to %2$s",
     "death.attack.soulCorruptedFire": "%1$s was burned to a crisp by %2$s",
     "death.attack.soulCorruptedIce": "%1$s was frozen solid by %2$s",

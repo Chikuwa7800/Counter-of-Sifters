@@ -1,6 +1,6 @@
 {
     "entity.ch_harmonizer.harmonizer": "ハーモナイザー",
-    "entity.ch_harmonizer.harmonizer_soul_corrupted": "魂に冒されたハーモナイザー",
+    "entity.ch_harmonizer.harmonizer_soul_corrupted": "ソウルに冒されたハーモナイザー",
     "entity.ch_harmonizer.harmonizer_soul_corrupted.SoulSuppression": "バブルシールド",
     "entity.ch_harmonizer.harmonizer_soul_corrupted.Fire": "バーニング",
     "entity.ch_harmonizer.harmonizer_soul_corrupted.Ice": "フリージング",
@@ -22,6 +22,8 @@
     "death.attack.crestedThroun": "%1$sは%2$sの棘に蜂の巣にされた",
     "death.attack.globFloor": "%1$sは床が酸だったと気付いた",
     "death.attack.globFloor.player": "%1$sは%2$sに妨害されて強酸地帯に足を踏み入れた",
+    "death.attack.swipe": "%1$sは%2$sにむち打ちにされた",
+    "death.attack.gravitySlam": "%1$sは%2$sに叩き潰された",
     "death.attack.soulCorruptedFire": "%1$sは%2$sに焼き尽くされた",
     "death.attack.soulCorruptedIce": "%1$sは%2$sにカチコチにされた",
     "death.attack.soulCorruptedSoulLeech": "%1$sは%2$sに命を吸い尽くされた",
