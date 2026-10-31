@@ -8,5 +8,5 @@
 #|| ------ End ------ ||#
 ## ダメージ判定
  # ダメージ処理
-  $execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
+  $execute positioned ~-0.5 ~-0.5 ~-0.5 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
   

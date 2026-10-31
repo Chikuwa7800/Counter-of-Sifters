@@ -1,5 +1,5 @@
+$execute if function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/$(soul_enchantment) run return fail
 execute store result score @s ch_harmonizer.amount run random value 1..12
-
 execute if score @s ch_harmonizer.amount matches 1 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/fire
 execute if score @s ch_harmonizer.amount matches 2 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/ice
 execute if score @s ch_harmonizer.amount matches 3 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/lightning

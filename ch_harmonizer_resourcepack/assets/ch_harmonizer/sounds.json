@@ -496,19 +496,19 @@
         "sounds": [
             {
                 "name": "enchant/thorns/hit1",
-                "pitch": 1.5
+                "pitch": 1
             },
             {
                 "name": "enchant/thorns/hit2",
-                "pitch": 1.5
+                "pitch": 1
             },
             {
                 "name": "enchant/thorns/hit3",
-                "pitch": 1.5
+                "pitch": 1
             },
             {
                 "name": "enchant/thorns/hit4",
-                "pitch": 1.5
+                "pitch": 1
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.reverse"
@@ -555,7 +555,7 @@
         "sounds": [
             {
                 "name": "minecraft:block/trial_spawner/about_to_spawn_item",
-                "pitch": 1.25
+                "pitch": 0.75
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.charge"
@@ -597,5 +597,82 @@
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit"
+    },
+    "entity.harmonizer.soul_corrupted.fire":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/fire1"
+            },
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/fire2"
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.fire"
+    },
+    "entity.harmonizer.soul_corrupted.ice":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/ice1"
+            },
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/ice2"
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.ice"
+    },
+    "entity.harmonizer.soul_corrupted.lightning":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/lightning1"
+            },
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/lightning2"
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.lightning"
+    },
+    "entity.harmonizer.soul_corrupted.poison":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/poison1"
+            },
+            {
+                "name": "ch_harmonizer:entity/soul_corrupt/poison2"
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.poison"
+    },
+    "entity.harmonizer.soul_corrupted.melee":{
+        "sounds": [
+            {
+                "name": "entity/player/attack/sweep1",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep2",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep3",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep4",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep5",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep6",
+                "pitch": 0.1
+            },
+            {
+                "name": "entity/player/attack/sweep7",
+                "pitch": 0.1
+            }
+        ],
+        "subtitle": "subtitles.entity.player.attack.sweep"
     }
 }

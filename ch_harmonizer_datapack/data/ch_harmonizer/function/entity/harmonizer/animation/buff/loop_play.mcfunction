@@ -8,3 +8,4 @@
 execute if entity @s[tag=!ch_harmonizer.root.condition.enraged,tag=!ch_harmonizer.root.condition.soul_corrupted] run function z_ch_harmonizer_model:harmonizer/variants/energy/apply
 function z_ch_harmonizer_model:harmonizer/animations/pause_all
 function z_ch_harmonizer_model:harmonizer/animations/buff_loop/play
+scoreboard players reset @s ch_harmonizer.complex_particles.tick

@@ -25,6 +25,7 @@
       "minecraft:experience_orb",
       "minecraft:leash_knot",
       "minecraft:item_display",
-      "area_effect_cloud"
+      "minecraft:area_effect_cloud",
+      "minecraft:cushion"
     ]
 }

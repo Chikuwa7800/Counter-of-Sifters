@@ -17,7 +17,7 @@ function ch_harmonizer:entity/floaty_sentinel/animation/reset
   execute store result score @s ch_harmonizer.random run random value 1..2
  
  # 1の場合強化
- execute if entity @e[tag=ch_harmonzier.sifters,distance=0.01..20] run return run function ch_harmonizer:entity/floaty_sentinel/animation/buff/play
+ execute if entity @e[tag=ch_harmonizer.sifters,distance=0.01..20] run return run function ch_harmonizer:entity/floaty_sentinel/animation/buff/play
 
  # 2の場合攻撃
  function ch_harmonizer:entity/floaty_sentinel/animation/move/play

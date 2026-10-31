@@ -6,3 +6,4 @@ $execute store result score @s ch_custom_entity.health.now run compute entity @s
 $execute store result entity @s data."max_health" float 1 run compute entity @s float {"type":"mul",inputs:[1.5,$(max_health)]}
 $execute store result entity @s data."first_health" float 1 run compute entity @s float {"type":"mul",inputs:[1.5,$(first_health)]}
 data modify entity @s data."soul_enchant_value" set value "5"
+return 1

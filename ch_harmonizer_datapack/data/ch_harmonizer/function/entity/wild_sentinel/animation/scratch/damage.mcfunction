@@ -11,7 +11,7 @@
   execute rotated as @s run particle dust{color:12642559,scale:1} ^ ^ ^ 0.125 0.125 0.125 0 4
   execute rotated as @s run particle dust{color:12642559,scale:1} ^-0.5 ^ ^ 0.125 0.125 0.125 0 4
  # ダメージ処理
-  $execute rotated as @s positioned ^0.5 ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
-  $execute rotated as @s positioned ^ ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
-  $execute rotated as @s positioned ^-0.5 ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
+  $execute rotated as @s positioned ^0.5 ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
+  $execute rotated as @s positioned ^ ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
+  $execute rotated as @s positioned ^-0.5 ^ ^ positioned ~-0.25 ~-0.25 ~-0.25 as @e[type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai,dx=0] positioned ~-0.5 ~-0.5 ~-0.5 if entity @s[dx=0] run damage @s 3 mob_attack by @n[tag=ch_custom_entity.collision,scores={eii.entity_id=$(id)}]
   

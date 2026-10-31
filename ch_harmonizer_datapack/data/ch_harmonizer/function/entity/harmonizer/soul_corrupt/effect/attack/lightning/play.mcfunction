@@ -1,3 +1,4 @@
+playsound ch_harmonizer:entity.harmonizer.soul_corrupted.lightning hostile @a ~ ~ ~ 2 1
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start

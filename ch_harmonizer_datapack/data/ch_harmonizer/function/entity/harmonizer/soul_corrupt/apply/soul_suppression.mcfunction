@@ -4,3 +4,4 @@ summon item_display ~ ~ ~ {"item":{id:"acacia_button",components:{"item_model":"
 execute on passengers run ride @n[tag=ch_harmonizer.complex_particle.soul_suppression] mount @s[tag=z_ch_harmonizer_model.harmonizer.node.bright49]
 $scoreboard players set @n[tag=ch_harmonizer.complex_particle.soul_suppression] eii.entity_id $(id)
 data modify entity @s data."soul_enchant_value" set value "0"
+return 1

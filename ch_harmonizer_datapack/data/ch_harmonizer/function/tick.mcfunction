@@ -19,6 +19,7 @@ execute as @e[type=area_effect_cloud,tag=ch_groobler_sentinel.glob.area_effect] 
 
 execute store result score $ch_harmonizer.number.sifters ch_harmonizer.amount if entity @e[tag=ch_harmonizer.sifters_without_harmonizer]
 execute store result score $ch_harmonizer.number.players ch_harmonizer.amount if entity @a[gamemode=!creative,gamemode=!spectator]
+execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 
 execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
 

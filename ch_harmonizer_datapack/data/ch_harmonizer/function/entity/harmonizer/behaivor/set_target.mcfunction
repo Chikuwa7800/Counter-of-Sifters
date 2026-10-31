@@ -14,8 +14,6 @@
  # 再ターゲット
   execute as @r[distance=..10,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
   execute as @r[distance=..20,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
-  execute as @r[distance=..40,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
-  execute as @r[distance=..60,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
-  execute as @r[distance=..80,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  execute as @r[distance=..30,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
  # ターゲットが見つからない場合はアイドル状態へ
   function ch_harmonizer:entity/harmonizer/behaivor/idle/start
