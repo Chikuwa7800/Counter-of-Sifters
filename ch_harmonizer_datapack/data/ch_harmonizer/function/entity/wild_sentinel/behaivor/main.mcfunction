@@ -3,11 +3,14 @@
 #||
 #|| ------ End ------ ||#
 ## ランダム行動
+ # アイドル状態なら実行切り上げ
+  execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
+  
  # ターゲットが居なくなるとターゲット再選択
-   $execute unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..32,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/wild_sentinel/behaivor/set_target
+   $execute unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..32,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/wild_sentinel/behaivor/set_target
 
  # ターゲットが近くにいるかどうか
-   $execute unless entity @a[scores={eii.entity_id=$(targeting_id)},distance=..3,gamemode=!creative,gamemode=!spectator] run return run function ch_harmonizer:entity/wild_sentinel/behaivor/can_move
+   $execute unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/wild_sentinel/behaivor/can_move
  # 攻撃選択
   function ch_harmonizer:entity/wild_sentinel/behaivor/cannot_move
   execute store result score @s ch_harmonizer.random run random value 1..4

@@ -15,7 +15,6 @@ $execute as @n[tag=ch_custom_entity.collision] if score @s eii.entity_id matches
 
 scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.1=1..}] ch_harmonizer.attack.cooldown.1 1
 scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.2=1..}] ch_harmonizer.attack.cooldown.2 1
-scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.3=1..}] ch_harmonizer.attack.cooldown.3 1
 
 execute if entity @s[tag=ch_harmonizer.root.animation.stun] run return run function ch_harmonizer:entity/crested_sentinel/animation/stun/tick
 

@@ -69,5 +69,6 @@
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.charge": "弾をチャージする",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot": "弾を打つ",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit": "弾が当たる",
-    "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "命を吸われる"
+    "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "命を吸われる",
+    "subtitles.entity.harmonizer.eat": "ハーモナイザーが食べる"
 }

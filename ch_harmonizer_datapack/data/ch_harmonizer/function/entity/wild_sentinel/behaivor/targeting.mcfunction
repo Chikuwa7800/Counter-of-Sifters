@@ -8,5 +8,12 @@
 #|| ------ End ------ ||#
 ## ターゲットタグなど
  tag @n[tag=z_ch_harmonizer_model.wild_sentinel.root] add ch_harmonizer.root.has_target
+ # スコアを持っていないなら適用
+  execute unless score @s eii.entity_id matches -2147483648..2147483647 at @s run function entity_id:_set_id
  execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."targeting_id" int 1 run scoreboard players get @s eii.entity_id
- execute as @n[tag=z_ch_harmonizer_model.wild_sentinel.root] on vehicle run function ch_harmonizer:entity/wild_sentinel/behaivor/ai_set_target with entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data
+ execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"."id" int 1 run scoreboard players get @s eii.entity_id
+ execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"."0" int 1 run data get entity @s UUID[0]
+ execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"."1" int 1 run data get entity @s UUID[1]
+ execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"."2" int 1 run data get entity @s UUID[2]
+ execute store result entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"."3" int 1 run data get entity @s UUID[3]
+ execute as @n[tag=z_ch_harmonizer_model.wild_sentinel.root] on vehicle run function ch_harmonizer:entity/wild_sentinel/behaivor/ai_set_target with entity @n[tag=z_ch_harmonizer_model.wild_sentinel.root] data."target"

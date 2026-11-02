@@ -13,6 +13,8 @@ execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ranged] run 
 
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/harmonizer/animation/death/tick
 
+$execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,distance=..48] run tag @s add ch_harmonizer.player.attacked_to_harmonizer
+
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulRipple,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/cooltime with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulOrbs,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/cooltime with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulLeech,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick with entity @s data

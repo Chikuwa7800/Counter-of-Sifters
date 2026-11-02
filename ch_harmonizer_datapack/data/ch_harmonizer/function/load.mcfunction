@@ -46,6 +46,7 @@ scoreboard objectives add ch_harmonizer.complex_particles.leech_absorb.count dum
 
 scoreboard objectives add ch_harmonizer.player.class dummy
 scoreboard objectives add ch_harmonizer.player.armor dummy
+scoreboard objectives add ch_harmonizer.player.tame_ratio dummy
 
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt_random dummy
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt dummy

@@ -1,0 +1,11 @@
+{
+    "type": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "movement": {
+            "y": {
+                "min": 0
+            }
+        }
+    }
+}

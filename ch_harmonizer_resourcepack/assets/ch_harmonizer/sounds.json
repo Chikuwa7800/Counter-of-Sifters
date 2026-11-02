@@ -674,5 +674,22 @@
             }
         ],
         "subtitle": "subtitles.entity.player.attack.sweep"
+    },
+    "entity.harmonizer.eat":{
+        "sounds": [
+            {
+                "name": "mob/strider/eat1",
+                "pitch": 1.5
+            },
+            {
+                "name": "mob/strider/eat2",
+                "pitch": 1.5
+            },
+            {
+                "name": "mob/strider/eat3",
+                "pitch": 1.5
+            }
+        ],
+        "subtitle": "subtitles.entity.harmonizer.soul_corrupted.eat"
     }
 }

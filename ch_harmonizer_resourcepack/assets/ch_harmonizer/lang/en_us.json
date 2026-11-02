@@ -69,5 +69,6 @@
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.charge": "Orbs charge",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot": "Orb launched",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit": "Orb hits",
-    "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "Life drained"
+    "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "Life drained",
+    "subtitles.entity.harmonizer.eat": "Harmonizer eats"
 }

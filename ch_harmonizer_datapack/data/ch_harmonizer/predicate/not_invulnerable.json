@@ -1,0 +1,33 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "all_of",
+            "terms": [
+                {
+                    "type": "inverted",
+                    "term": {
+                        "type": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "entity_type": "player"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "entity_properties",
+            "entity": "this",
+            "predicate": {
+                "entity_type": "player",
+                "minecraft:type_specific/player": {
+                    "gamemode": [
+                        "adventure",
+                        "survival"
+                    ]
+                }
+            }
+        }
+    ]
+}

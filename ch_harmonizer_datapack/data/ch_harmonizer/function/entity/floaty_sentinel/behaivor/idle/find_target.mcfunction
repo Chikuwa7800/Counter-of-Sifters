@@ -11,4 +11,4 @@
  # 最も近いやつがターゲット
   scoreboard players reset @s ch_harmonizer.target.id
   function ch_harmonizer:entity/floaty_sentinel/animation/reset
-  execute as @p[gamemode=!creative,gamemode=!spectator] run function ch_harmonizer:entity/floaty_sentinel/behaivor/targeting
+  execute as @n[distance=..32,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters] run function ch_harmonizer:entity/floaty_sentinel/behaivor/targeting

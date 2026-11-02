@@ -1,0 +1,45 @@
+{
+    "criteria": {
+        "use_to_frog":{
+            "trigger": "player_interacted_with_entity",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "minecraft:entity_tags": {
+                            "none_of": [
+                                "ch_harmonizer.player.attacked_to_harmonizer"
+                            ]
+                        }
+                    }
+                },
+                "entity": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": "frog",
+                        "entity_tags": {
+                            "all_of": [
+                                "ch_custom_entity.collision",
+                                "ch_harmonizer.collision",
+                                "aj.global.node.collision_head"
+                            ],
+                            "none_of": [
+                                "ch_harmonizer.collision.tamed"
+                            ]
+                        }
+                    }
+                },
+                "item": {
+                    "items": [
+                        "echo_shard"
+                    ]
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "ch_harmonizer:player/tame/random"
+    }
+}

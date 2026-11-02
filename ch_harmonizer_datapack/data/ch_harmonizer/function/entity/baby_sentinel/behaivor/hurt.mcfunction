@@ -6,5 +6,8 @@
  # 音
   playsound ch_harmonizer:entity.baby_sentinel.hurt hostile @a ~ ~ ~ 1 1
   
+ # ターゲット再設定
+  $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,type=!#bullet_sample:cannot_hurt_entities,tag=!ch_sentinels.collision,distance=..48] as @n[tag=ch_custom_entity.root,tag=!ch_harmonizer.root.has_permanent_target] if score @s eii.entity_id matches $(id) run function ch_harmonizer:entity/baby_sentinel/behaivor/idle/find_target_by_attack with entity @s data
+
  #デスポーンスコアをリセット
   scoreboard players reset @s ch_harmonizer.despawn
