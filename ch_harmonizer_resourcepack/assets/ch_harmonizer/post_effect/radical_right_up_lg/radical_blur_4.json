@@ -1,0 +1,32 @@
+{
+    "passes": [
+        {
+            "vertex_shader": "minecraft:core/screenquad",
+            "fragment_shader": "ch_harmonizer:post/radical_blur",
+
+            "inputs": [
+                {
+                    "sampler_name": "In",
+                    "target": "minecraft:main"
+                }
+            ],
+
+            "output": "minecraft:main",
+
+            "uniforms": {
+                "RadialConfig": [
+                    {
+                        "name": "Center",
+                        "type": "vec2",
+                        "value": [1, 1]
+                    },
+                    {
+                        "name": "Strength",
+                        "type": "float",
+                        "value": 0.6
+                    }
+                ]
+            }
+        }
+    ]
+}
