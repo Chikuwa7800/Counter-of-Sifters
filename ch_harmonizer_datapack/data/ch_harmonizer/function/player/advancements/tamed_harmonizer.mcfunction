@@ -1,0 +1,1 @@
+$tag @s remove ch_harmonizer.player.attacked_to_harmonizer.$(id)
