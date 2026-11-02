@@ -40,32 +40,43 @@ void main()
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 8.0
+        texCoord + ray * oneTexel * Strength * 15.0
     ) * 0.25;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 14.0
+        texCoord + ray * oneTexel * Strength * 35.0
     ) * 0.15;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 20.0
+        texCoord + ray * oneTexel * Strength * 50.0
     ) * 0.10;
 
-    fragColor = color;
+    float zoom =
+        1.0 +
+        Strength * 0.1;
 
     vec2 zoomUV =
         Center +
-        (texCoord - Center) * 1.03;
+        (texCoord - Center) * zoom;
 
-    vec4 zoom =
-        texture(InSampler, zoomUV);
+    zoomUV = clamp(
+        zoomUV,
+        vec2(0.001),
+        vec2(0.999)
+    );
+
+    vec4 zoomColor =
+        texture(
+            InSampler,
+            zoomUV
+        );
 
     fragColor =
         mix(
-            zoom,
+            zoomColor,
             color,
-            0.8
+            0.7
         );
 }
