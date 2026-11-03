@@ -13,3 +13,6 @@ scoreboard objectives add z_ch_harmonizer_model.harmonizer.buff_stop.frame dummy
 scoreboard objectives add z_ch_harmonizer_model.harmonizer.buff_stun.frame dummy
 scoreboard objectives add z_ch_harmonizer_model.harmonizer.stun.frame dummy
 scoreboard objectives add z_ch_harmonizer_model.harmonizer.death.frame dummy
+scoreboard objectives add z_ch_harmonizer_model.harmonizer.sit_start.frame dummy
+scoreboard objectives add z_ch_harmonizer_model.harmonizer.sit_loop.frame dummy
+scoreboard objectives add z_ch_harmonizer_model.harmonizer.sit_end.frame dummy

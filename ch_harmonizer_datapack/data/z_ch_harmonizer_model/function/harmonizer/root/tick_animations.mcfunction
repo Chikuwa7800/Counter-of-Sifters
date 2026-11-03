@@ -12,3 +12,6 @@ execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.buff_stop.pl
 execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.buff_stun.playing] run function z_ch_harmonizer_model:harmonizer/animations/buff_stun/zzz/on_tick
 execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.stun.playing] run function z_ch_harmonizer_model:harmonizer/animations/stun/zzz/on_tick
 execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.death.playing] run function z_ch_harmonizer_model:harmonizer/animations/death/zzz/on_tick
+execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.sit_start.playing] run function z_ch_harmonizer_model:harmonizer/animations/sit_start/zzz/on_tick
+execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.sit_loop.playing] run function z_ch_harmonizer_model:harmonizer/animations/sit_loop/zzz/on_tick
+execute if entity @s[tag=z_ch_harmonizer_model.harmonizer.animation.sit_end.playing] run function z_ch_harmonizer_model:harmonizer/animations/sit_end/zzz/on_tick

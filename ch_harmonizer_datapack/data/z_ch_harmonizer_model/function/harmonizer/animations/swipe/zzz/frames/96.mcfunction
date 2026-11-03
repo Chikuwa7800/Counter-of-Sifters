@@ -19,14 +19,14 @@ $data merge entity $(second_joint) {transformation: [-0.9235f,0.0501f,0.3802f,-0
 $data merge entity $(bright10) {transformation: [-0.9243f,0.0502f,0.3805f,-0.7464f,-0.0003f,0.9921f,-0.1316f,4.6765f,-0.3838f,-0.1217f,-0.9163f,1.6338f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(first_joint) {transformation: [-0.9235f,0.0169f,0.3831f,-0.8969f,-0.0003f,0.999f,-0.0449f,3.3217f,-0.3835f,-0.0416f,-0.9226f,1.8341f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright11) {transformation: [-0.9235f,0.0169f,0.3831f,-0.7564f,-0.0003f,0.999f,-0.0449f,3.3813f,-0.3835f,-0.0416f,-0.9226f,1.8218f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(left_tentalcle) {transformation: [-0.9235f,-0.0996f,-0.3704f,0.5f,-0.0001f,0.9658f,-0.2594f,7.6877f,0.3836f,-0.2395f,-0.8919f,0.875f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(bright12) {transformation: [-1.7704f,-0.191f,-0.7101f,0.2821f,-0.0003f,1.8515f,-0.4973f,8.9994f,0.7354f,-0.4592f,-1.7099f,0.5139f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(third_joint3) {transformation: [-0.9235f,-0.0998f,-0.3704f,0.6495f,-0.0001f,0.9657f,-0.2598f,6.239f,0.3836f,-0.2399f,-0.8918f,1.2343f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(bright13) {transformation: [-1.7704f,-0.1913f,-0.71f,0.4314f,-0.0003f,1.8512f,-0.4981f,7.5505f,0.7354f,-0.4599f,-1.7097f,0.8727f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(second_joint2) {transformation: [-0.9235f,-0.034f,-0.3821f,0.7991f,-0.0001f,0.9961f,-0.0883f,4.7905f,0.3836f,-0.0815f,-0.9199f,1.5941f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(bright14) {transformation: [-0.9243f,-0.034f,-0.3824f,0.7218f,-0.0001f,0.9969f,-0.0884f,4.6605f,0.3839f,-0.0816f,-0.9207f,1.5708f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(first_joint2) {transformation: [-0.9235f,-0.0008f,-0.3836f,0.8502f,-0.0001f,1f,-0.0018f,3.2964f,0.3836f,-0.0016f,-0.9235f,1.7164f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(bright15) {transformation: [-0.9235f,-0.0008f,-0.3836f,0.7107f,-0.0001f,1f,-0.0018f,3.3588f,0.3836f,-0.0016f,-0.9235f,1.7066f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(left_tentalcle) {transformation: [-0.9238f,-0.0994f,-0.3698f,0.5f,-0.0001f,0.9658f,-0.2594f,7.6877f,0.3829f,-0.2396f,-0.8922f,0.875f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(bright12) {transformation: [-1.771f,-0.1906f,-0.7089f,0.2825f,-0.0002f,1.8515f,-0.4973f,8.9994f,0.7341f,-0.4593f,-1.7104f,0.5138f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(third_joint3) {transformation: [-0.9238f,-0.0996f,-0.3698f,0.6491f,-0.0001f,0.9657f,-0.2598f,6.239f,0.3829f,-0.24f,-0.8921f,1.2344f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(bright13) {transformation: [-1.771f,-0.1909f,-0.7088f,0.4314f,-0.0002f,1.8513f,-0.4981f,7.5505f,0.7341f,-0.46f,-1.7102f,0.8726f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(second_joint2) {transformation: [-0.9238f,-0.0339f,-0.3814f,0.7985f,-0.0001f,0.9961f,-0.0883f,4.7905f,0.3829f,-0.0815f,-0.9202f,1.5943f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(bright14) {transformation: [-0.9245f,-0.0339f,-0.3817f,0.7212f,-0.0001f,0.9969f,-0.0884f,4.6605f,0.3832f,-0.0816f,-0.9209f,1.5709f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(first_joint2) {transformation: [-0.9238f,-0.0008f,-0.3829f,0.8494f,-0.0001f,1f,-0.0017f,3.2964f,0.3829f,-0.0016f,-0.9238f,1.7166f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(bright15) {transformation: [-0.9238f,-0.0008f,-0.3829f,0.7099f,-0.0001f,1f,-0.0017f,3.3587f,0.3829f,-0.0016f,-0.9238f,1.7066f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(inside_cirri_right_i) {transformation: [-0.6645f,-0.2418f,-0.7071f,0.75f,-0.3419f,0.9397f,-0.0001f,7.6874f,0.6645f,0.2417f,-0.7071f,-0.5625f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright16) {transformation: [-1.3846f,-0.5039f,-1.4734f,0.3543f,-0.7124f,1.9582f,-0.0003f,9.2358f,1.3847f,0.5036f,-1.4734f,-0.2555f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(second_joint9) {transformation: [-0.7064f,-0.0308f,-0.7071f,1.1128f,-0.0435f,0.9991f,-0.0001f,6.2778f,0.7064f,0.0307f,-0.7071f,-0.925f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
@@ -95,7 +95,7 @@ $data merge entity $(first_joint17) {transformation: [0f,0f,0f,0f,0f,0f,0f,10.68
 $data merge entity $(bright48) {transformation: [0f,0f,0f,0f,0f,0f,0f,10.6875f,0f,0f,0f,-0.0005f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(first_joint18) {transformation: [0f,0f,0f,0f,0f,0f,0f,10.6875f,0f,0f,0f,-0.0005f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright49) {transformation: [0f,0f,0f,0f,0f,0f,0f,10.6875f,0f,0f,0f,-0.0005f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-data modify storage animated_java:temp entry.data merge value {"locators":{"left_tentacle":{"px":0.793,"py":2.6714,"pz":1.7414,"ry":337.4442,"rx":-0.1006}}}
+data modify storage animated_java:temp entry.data merge value {"locators":{"left_tentacle":{"px":0.7921,"py":2.6713,"pz":1.7415,"ry":337.485,"rx":-0.0988}}}
 # Data Manager: Prepare for Read / Write
 execute store result storage animated_java:temp args.id int 1 run scoreboard players get @s aj.id
 # Data Manager: Write

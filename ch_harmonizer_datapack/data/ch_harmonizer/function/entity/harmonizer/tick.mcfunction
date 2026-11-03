@@ -8,6 +8,8 @@ function ch_harmonizer:entity/harmonizer/despawn with entity @s data
 execute if entity @s[tag=!ch_harmonizer.has_bossber] run function ch_harmonizer:entity/harmonizer/bossber with entity @s data
 function ch_harmonizer:entity/harmonizer/bossber_amount with entity @s data
 
+$execute unless entity @s[tag=ch_harmonizer.root.has_owner] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
+
 execute if entity @s[tag=ch_harmonizer.root.effect.melee] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/tick
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ranged] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
 
@@ -32,3 +34,5 @@ execute if entity @s[tag=ch_harmonizer.root.animation.gravity_slam] run function
 execute if entity @s[tag=ch_harmonizer.root.animation.buff] run function ch_harmonizer:entity/harmonizer/animation/buff/tick with entity @s data
 
 execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/harmonizer/behaivor/idle/tick with entity @s data
+
+$execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[type=#ch_harmonizer:can_target_player,distance=..32,tag=!ch_harmonizer.is_violence,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai] at @s on target if score @s eii.entity_id matches $(tamed_by) run tag @n[type=#ch_harmonizer:can_target_player,tag=!ch_harmonizer.is_violence,tag=!ch_sentinels.collision] add ch_harmonizer.is_violence

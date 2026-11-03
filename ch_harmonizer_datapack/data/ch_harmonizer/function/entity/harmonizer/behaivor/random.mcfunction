@@ -1,2 +1,3 @@
-$execute if entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,type=player] store result score @s ch_harmonizer.random run random value 1..2
+execute if entity @s[tag=ch_harmonizer.root.has_owner] store result score @s ch_harmonizer.random run return run random value 1..2
+$execute if entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,type=player] store result score @s ch_harmonizer.random run return run random value 1..2
 execute store result score @s ch_harmonizer.random run random value 1..3

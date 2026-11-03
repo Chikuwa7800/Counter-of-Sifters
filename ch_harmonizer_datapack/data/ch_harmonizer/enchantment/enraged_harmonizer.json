@@ -19,6 +19,23 @@
   "weight": 1,
   "primary_items": "saddle",
   "effects": {
+    "damage_immunity": [
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "source_entity": {
+              "entity_tags": {
+                "all_of": [
+                  "ch_harmonizer.is_tamed"
+                ]
+              }
+            }
+          }
+        },
+        "effect": {}
+      }
+    ],
     "minecraft:damage_protection": [
       {
         "requirements": {
@@ -137,7 +154,7 @@
         },
         "effect": {
           "type": "minecraft:set",
-          "value": 22
+          "value": 75
         }
       }
     ]

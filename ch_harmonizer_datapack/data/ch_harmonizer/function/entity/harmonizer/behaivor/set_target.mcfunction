@@ -15,8 +15,16 @@
   tag @s remove ch_harmonizer.root.has_target
   tag @s remove ch_harmonizer.root.has_permanent_target
  # 再ターゲット
-  execute as @e[distance=..10,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
-  execute as @e[distance=..20,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
-  execute as @e[distance=..30,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random] run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..10,predicate=ch_harmonizer:not_invulnerable,tag=ch_harmonizer.is_violence,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..20,predicate=ch_harmonizer:not_invulnerable,tag=ch_harmonizer.is_violence,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..30,predicate=ch_harmonizer:not_invulnerable,tag=ch_harmonizer.is_violence,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..10,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,type=!player,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..20,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,type=!player,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..30,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,type=!player,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+
+  $execute unless entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..10,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute unless entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..20,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
+  $execute unless entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..30,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,limit=1,sort=random,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) run return run function ch_harmonizer:entity/harmonizer/behaivor/targeting
  # ターゲットが見つからない場合はアイドル状態へ
   function ch_harmonizer:entity/harmonizer/behaivor/idle/start

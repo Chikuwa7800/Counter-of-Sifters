@@ -1,1 +1,0 @@
-function ch_harmonizer:player/tame/failed/check

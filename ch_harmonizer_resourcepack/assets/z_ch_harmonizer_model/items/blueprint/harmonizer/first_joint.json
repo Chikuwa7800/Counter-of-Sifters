@@ -15,10 +15,10 @@
 				}
 			},
 			{
-				"when": "soul_corrupted",
+				"when": "soul_corapted",
 				"model": {
 					"type": "minecraft:model",
-					"model": "z_ch_harmonizer_model:blueprint/harmonizer/first_joint/aj_model_slot/soul_corrupted",
+					"model": "z_ch_harmonizer_model:blueprint/harmonizer/first_joint/aj_model_slot/soul_corapted",
 					"tints": [
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]

@@ -21,9 +21,10 @@ execute store result score $ch_harmonizer.number.sifters ch_harmonizer.amount if
 execute store result score $ch_harmonizer.number.players ch_harmonizer.amount if entity @a[predicate=ch_harmonizer:not_invulnerable]
 execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur] run function ch_harmonizer:complex_particle/blur/tick
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.camera_shake] run function ch_harmonizer:complex_particle/camera_shake/tick
-
 execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
 
-execute as @a run function ch_harmonizer:player/check_class
+execute as @e[type=item,predicate=ch_harmonizer:is_echo_shard,tag=!ch_harmonizer.defined_echo_shard] run function ch_harmonizer:echo_shard
+
+execute as @a run function ch_harmonizer:player_tick
+
+execute as @e[type=#ch_harmonizer:can_be_tamed,tag=!ch_harmonizer.is_tamed] run function ch_harmonizer:tamed_mobs

@@ -12,4 +12,7 @@ tag @s remove z_ch_harmonizer_model.harmonizer.animation.buff_stop.playing
 tag @s remove z_ch_harmonizer_model.harmonizer.animation.buff_stun.playing
 tag @s remove z_ch_harmonizer_model.harmonizer.animation.stun.playing
 tag @s remove z_ch_harmonizer_model.harmonizer.animation.death.playing
+tag @s remove z_ch_harmonizer_model.harmonizer.animation.sit_start.playing
+tag @s remove z_ch_harmonizer_model.harmonizer.animation.sit_loop.playing
+tag @s remove z_ch_harmonizer_model.harmonizer.animation.sit_end.playing
 tag @s remove aj.pause_after_tween

@@ -12,4 +12,7 @@ scoreboard objectives remove z_ch_harmonizer_model.harmonizer.buff_stop.frame
 scoreboard objectives remove z_ch_harmonizer_model.harmonizer.buff_stun.frame
 scoreboard objectives remove z_ch_harmonizer_model.harmonizer.stun.frame
 scoreboard objectives remove z_ch_harmonizer_model.harmonizer.death.frame
+scoreboard objectives remove z_ch_harmonizer_model.harmonizer.sit_start.frame
+scoreboard objectives remove z_ch_harmonizer_model.harmonizer.sit_loop.frame
+scoreboard objectives remove z_ch_harmonizer_model.harmonizer.sit_end.frame
 tellraw @a [[{color:gray,text:'\n '},{color:'#00aced',text:'ᴀɴɪᴍᴀᴛᴇᴅ ᴊᴀᴠᴀ'},{color:dark_gray,italic:true,text:'\n (z_ch_harmonizer_model:harmonizer)'},'\n → '],[{text:'Successfully uninstalled ',color:green},{text:'z_ch_harmonizer_model:harmonizer',color:yellow},{text:'!'},{text:'\n If you have exported multiple times, you may have to remove objectives from previous exports manually, as Animated Java only knows about the objectives from the most recent export.',color:gray,italic:true}],'\n']

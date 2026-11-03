@@ -7,7 +7,9 @@
 #|| ------ End ------ ||#
 ## アイドル状態
  # ターゲットを探す
-  execute if entity @e[distance=..32,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters] run function ch_harmonizer:entity/harmonizer/behaivor/idle/find_target
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..32,predicate=ch_harmonizer:not_invulnerable,tag=ch_harmonizer.is_violence,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) as @e[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] run return run function ch_harmonizer:entity/harmonizer/behaivor/idle/find_target with entity @s data
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..32,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters,type=!player,tag=!ch_harmonizer.is_tamed] unless score @s eii.entity_id matches $(tamed_by) as @e[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] run return run function ch_harmonizer:entity/harmonizer/behaivor/idle/find_target with entity @s data
+  $execute unless entity @s[tag=ch_harmonizer.root.has_owner] as @e[distance=..32,predicate=ch_harmonizer:not_invulnerable,type=#ch_harmonizer:can_be_targeted_by_sifters] as @e[tag=z_ch_harmonizer_model.harmonizer.root,scores={eii.entity_id=$(id)}] run return run function ch_harmonizer:entity/harmonizer/behaivor/idle/find_target with entity @s data
 
  # 停止状態
   execute if entity @s[tag=!ch_harmonizer.root.animation.idle] run function ch_harmonizer:entity/harmonizer/animation/idle/play

@@ -2,4 +2,3 @@
 execute positioned ^0 ^2.3 ^0 rotated ~0 ~0 run function z_ch_harmonizer_model:floaty_sentinel/animations/buff_start/zzz/frames/31_locator_head
 execute positioned ^-0.1489 ^2.3574 ^0.7792 rotated ~314.818 ~-25.1012 run function z_ch_harmonizer_model:floaty_sentinel/animations/buff_start/zzz/frames/31_locator_cirri
 $execute as $(collision) positioned ^-0.0062 ^0 ^0 rotated ~0 ~0 run function z_ch_harmonizer_model:floaty_sentinel/animations/buff_start/zzz/frames/31_locator_collision
-function z_ch_harmonizer_model:floaty_sentinel/animations/buff_start/zzz/frame_effects/30
