@@ -40,13 +40,17 @@
               {
                 "id": "#minecraft:is_projectile",
                 "expected": true
+              },
+              {
+                "id": "#minecraft:mace_smash",
+                "expected": true
               }
             ]
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 8
+          "type": "minecraft:set",
+          "value": 6.5
         }
       },
       {
@@ -62,8 +66,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 2.5
+          "type": "minecraft:set",
+          "value": 1
         }
       },
       {
@@ -80,8 +84,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 6.875
+          "type": "minecraft:set",
+          "value": 5.375
         }
       },
       {
@@ -97,8 +101,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 15
+          "type": "minecraft:set",
+          "value": 13.5
         }
       },
       {
@@ -115,8 +119,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 13.75
+          "type": "minecraft:set",
+          "value": 12.25
         }
       },
       {
@@ -132,8 +136,8 @@
           }
         },
         "effect": {
-          "type": "minecraft:add",
-          "value": 32.6
+          "type": "minecraft:set",
+          "value": 22
         }
       }
     ]

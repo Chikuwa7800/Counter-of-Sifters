@@ -21,5 +21,5 @@ execute if score @s ch_custom_entity.animation.tick matches 30..300 run function
 execute if score @s ch_custom_entity.animation.tick matches 30..300 as @n[tag=ch_harmonizer.sifters,distance=0.01..20] if entity @s[tag=ch_custom_entity.death,scores={ch_custom_entity.animation.tick=0}] as @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] run function ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/play
 execute if score @s ch_custom_entity.animation.tick matches 301 run playsound ch_harmonizer:entity.harmonizer.buff.end hostile @a ~ ~ ~ 1 2
 execute if score @s ch_custom_entity.animation.tick matches 301 run function ch_harmonizer:entity/floaty_sentinel/animation/buff/end_play
-execute if score @s ch_custom_entity.animation.tick matches 301..419 run function z_ch_harmonizer_model:floaty_sentinel/at_locator {"name":"head","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.125 1"}
+execute if score @s ch_custom_entity.animation.tick matches 301..419 run function z_ch_harmonizer_model:floaty_sentinel/at_locator {"name":"head","command":"particle end_rod ~ ~ ~ 0.0 0.0 0.0 0.05 1"}
 execute if score @s ch_custom_entity.animation.tick matches 336 run function ch_harmonizer:entity/floaty_sentinel/animation/reset

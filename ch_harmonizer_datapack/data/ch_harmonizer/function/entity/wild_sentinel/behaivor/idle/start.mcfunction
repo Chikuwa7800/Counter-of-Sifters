@@ -13,4 +13,6 @@ tag @s add ch_custom_entity.behaving
 function ch_harmonizer:entity/wild_sentinel/behaivor/can_move
 execute on vehicle run data remove entity @s Brain."memories"."minecraft:angry_at"
 execute on vehicle run data remove entity @s data."target_id"
+execute on vehicle run data merge entity @s {NoAI:1b}
+execute on vehicle run data merge entity @s {NoAI:0b}
 tag @s remove ch_harmonizer.root.has_permanent_target

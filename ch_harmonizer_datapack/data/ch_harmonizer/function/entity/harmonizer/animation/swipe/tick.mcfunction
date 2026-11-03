@@ -12,15 +12,15 @@ execute if score @s ch_custom_entity.animation.tick matches 6 run playsound ch_h
 execute if score @s ch_custom_entity.animation.tick matches 0 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 2 1
 execute if score @s ch_custom_entity.animation.tick matches 5 run playsound ch_harmonizer:entity.harmonizer.move hostile @a ~ ~ ~ 2 0.25
 $execute if score @s ch_custom_entity.animation.tick matches 5..26 facing entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~ 0
-execute if score @s ch_custom_entity.animation.tick matches 5..24 if block ^ ^ ^-0.25 #ch_harmonizer:no_collision_exclude_liquid run tp @s ^ ^ ^-0.25
-execute if score @s ch_custom_entity.animation.tick matches 25..31 if block ^ ^ ^-0.125 #ch_harmonizer:no_collision_exclude_liquid run tp @s ^ ^ ^-0.125
-$execute if score @s ch_custom_entity.animation.tick matches 37..41 if block ^ ^ ^3 #ch_harmonizer:no_collision_exclude_liquid unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run tp @s ^ ^ ^3
-$execute if score @s ch_custom_entity.animation.tick matches 42 if block ^ ^ ^3 #ch_harmonizer:no_collision_exclude_liquid unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run tp @s ^ ^ ^1
-$execute if score @s ch_custom_entity.animation.tick matches 43 if block ^ ^ ^3 #ch_harmonizer:no_collision_exclude_liquid unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run tp @s ^ ^ ^0.5
+execute if score @s ch_custom_entity.animation.tick matches 5..24 run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":-0.25,"sign":"-","sign_inversed":""}
+execute if score @s ch_custom_entity.animation.tick matches 25..31 run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":-0.125,"sign":"-","sign_inversed":""}
+$execute if score @s ch_custom_entity.animation.tick matches 37..41 unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":2,"sign":"","sign_inversed":"-"}
+$execute if score @s ch_custom_entity.animation.tick matches 42 unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":1,"sign":"","sign_inversed":"-"}
+$execute if score @s ch_custom_entity.animation.tick matches 43 unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..3] run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":0.5,"sign":"","sign_inversed":"-"}
 execute if score @s ch_custom_entity.animation.tick matches 39 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 2 1.25
 execute if score @s ch_custom_entity.animation.tick matches 43 run playsound ch_harmonizer:entity.harmonizer.move hostile @a ~ ~ ~ 2 2
-execute if score @s ch_custom_entity.animation.tick matches 39..45 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"particle dust{color:15138303,scale:2} ~ ~ ~ 0.5 0.5 0.5 0 10"}
-execute if score @s ch_custom_entity.animation.tick matches 40..45 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"function ch_harmonizer:entity/harmonizer/animation/swipe/damage with entity @s data"}
+execute if score @s ch_custom_entity.animation.tick matches 39..48 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"particle dust{color:15138303,scale:2} ~ ~ ~ 0.5 0.5 0.5 0 10"}
+execute if score @s ch_custom_entity.animation.tick matches 40..48 run function z_ch_harmonizer_model:harmonizer/at_locator {"name":"left_tentacle","command":"function ch_harmonizer:entity/harmonizer/animation/swipe/damage with entity @s data"}
 execute if score @s ch_custom_entity.animation.tick matches 44 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Fire] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/fire/play with entity @s data
 execute if score @s ch_custom_entity.animation.tick matches 44 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ice] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/ice/play with entity @s data
 execute if score @s ch_custom_entity.animation.tick matches 44 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Lightning] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/play with entity @s data
@@ -28,6 +28,6 @@ execute if score @s ch_custom_entity.animation.tick matches 44 if entity @s[tag=
 execute if score @s ch_custom_entity.animation.tick matches 44 if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Melee] positioned ~ ~1 ~ run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/play with entity @s data
 execute if score @s ch_custom_entity.animation.tick matches 40 run playsound ch_harmonizer:entity.harmonizer.swipe.foley hostile @a ~ ~ ~ 2 1
 execute if score @s ch_custom_entity.animation.tick matches 40 run playsound ch_harmonizer:entity.harmonizer.swipe.vocal hostile @a ~ ~ ~ 2 1
-execute if score @s ch_custom_entity.animation.tick matches 43..45 if block ^ ^ ^0.5 #ch_harmonizer:no_collision_exclude_liquid run tp @s ^ ^ ^0.5
+execute if score @s ch_custom_entity.animation.tick matches 43..45 run function ch_harmonizer:entity/harmonizer/animation/swipe/movement {"block":0.5,"sign":"","sign_inversed":"-"}
 execute if score @s ch_custom_entity.animation.tick matches 53 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 2 0.45
 execute if score @s ch_custom_entity.animation.tick matches 97 run function ch_harmonizer:entity/harmonizer/animation/reset

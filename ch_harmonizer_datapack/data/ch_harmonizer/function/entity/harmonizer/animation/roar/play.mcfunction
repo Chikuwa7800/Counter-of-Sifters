@@ -6,6 +6,7 @@
 #||        @ch_harmonizer:entity/harmonizer/behaivor/special
 #||
 #|| ------ End ------ ||#
+function ch_harmonizer:entity/harmonizer/animation/reset
 
 tag @s remove ch_harmonizer.root.behaive.gravity_slamed
 tag @s remove ch_harmonizer.root.behaive.buffed

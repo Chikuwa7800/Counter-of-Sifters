@@ -2,7 +2,7 @@
 #|| @ch_harmonizer:entity/harmonizer/animation/gravity_slam/play
 #||
 #|| ------ End ------ ||#
-
+function ch_harmonizer:entity/harmonizer/animation/reset
 tag @s remove ch_harmonizer.root.behaive.buffed
 tag @s remove ch_harmonizer.root.behaive.swiped
 tag @s remove ch_harmonizer.root.behaive.roared

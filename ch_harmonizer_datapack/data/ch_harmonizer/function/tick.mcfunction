@@ -21,24 +21,8 @@ execute store result score $ch_harmonizer.number.sifters ch_harmonizer.amount if
 execute store result score $ch_harmonizer.number.players ch_harmonizer.amount if entity @a[predicate=ch_harmonizer:not_invulnerable]
 execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.back] run function ch_harmonizer:complex_particle/blur/tick {"direction":"back"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.center] run function ch_harmonizer:complex_particle/blur/tick {"direction":"center"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.down_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"down_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.down_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"down_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_down_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_down_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_down_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_down_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_up_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_up_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.left_up_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"left_up_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.up_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"up_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.up_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"up_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_down_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_down_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_down_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_down_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_md"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_up_lg] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_up_lg"}
-execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur.right_up_md] run function ch_harmonizer:complex_particle/blur/tick {"direction":"right_up_md"}
+execute as @a[tag=ch_harmonizer.complex_particle.post_effect.blur] run function ch_harmonizer:complex_particle/blur/tick
+execute as @a[tag=ch_harmonizer.complex_particle.post_effect.camera_shake] run function ch_harmonizer:complex_particle/camera_shake/tick
 
 execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
 

@@ -13,13 +13,11 @@
   # 3行動するとターゲット再選択
    execute if score @s ch_harmonizer.attacked_amount matches 4.. run function ch_harmonizer:entity/harmonizer/behaivor/set_target with entity @s data
 
-function ch_harmonizer:entity/harmonizer/animation/reset
-
  # ダイスロールスターツ！！
-  execute store result score @s ch_harmonizer.random run random value 1..2
+  function ch_harmonizer:entity/harmonizer/behaivor/random with entity @s data
  
  # 1の場合攻撃
-  execute if score @s ch_harmonizer.random matches 1 run return run function ch_harmonizer:entity/harmonizer/behaivor/attack
+  execute if score @s ch_harmonizer.random matches 1 run return run function ch_harmonizer:entity/harmonizer/behaivor/attack with entity @s data
 
  # 2の場合特殊
-  function ch_harmonizer:entity/harmonizer/behaivor/special
+  function ch_harmonizer:entity/harmonizer/behaivor/special with entity @s data

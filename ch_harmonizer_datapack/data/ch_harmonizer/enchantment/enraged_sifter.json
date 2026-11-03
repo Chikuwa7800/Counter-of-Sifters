@@ -34,7 +34,7 @@
         },
         "effect": {
           "type": "minecraft:add",
-          "value": 8.75
+          "value": 9.25
         }
       },
       {
@@ -51,7 +51,7 @@
         },
         "effect": {
           "type": "minecraft:add",
-          "value": 2.5
+          "value": 3
         }
       }
     ],
