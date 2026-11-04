@@ -57,3 +57,4 @@ scoreboard objectives add ch_harmonizer.owner_uuid.0 dummy
 scoreboard objectives add ch_harmonizer.owner_uuid.1 dummy
 scoreboard objectives add ch_harmonizer.owner_uuid.2 dummy
 scoreboard objectives add ch_harmonizer.owner_uuid.3 dummy
+scoreboard objectives add ch_harmonizer.harmonizer_amount dummy

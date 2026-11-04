@@ -21,4 +21,4 @@
 
  # 2の場合支援
   execute unless entity @s[tag=ch_harmonizer.root.has_owner] if entity @s[tag=!ch_harmonizer.root.behaive.buffed] if entity @e[tag=ch_harmonizer.sifters_without_harmonizer,distance=..20] run return run function ch_harmonizer:entity/harmonizer/animation/buff/play
-  $execute if entity @s[tag=ch_harmonizer.root.has_owner] if entity @s[tag=!ch_harmonizer.root.behaive.buffed] if entity @e[scores={eii.entity_id=$(tamed_by)},distance=..20] run function ch_harmonizer:entity/harmonizer/animation/buff/play
+  $execute if entity @s[tag=ch_harmonizer.root.has_owner] if entity @s[tag=!ch_harmonizer.root.behaive.buffed] if entity @a[scores={eii.entity_id=$(tamed_by)},distance=..20] run function ch_harmonizer:entity/harmonizer/animation/buff/play

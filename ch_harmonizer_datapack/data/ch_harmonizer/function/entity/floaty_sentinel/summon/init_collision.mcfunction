@@ -12,5 +12,3 @@ scoreboard players operation @s eii.entity_id = @n[tag=z_ch_harmonizer_model.flo
 execute store result entity @s data."id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] eii.entity_id
 tag @s add ch_floaty_sentinel.collision
 tag @s add ch_sentinels.collision
-$team add ch_harmonizer.floaty_sentinel.$(id)
-$team modify ch_harmonizer.floaty_sentinel.$(id) collisionRule never

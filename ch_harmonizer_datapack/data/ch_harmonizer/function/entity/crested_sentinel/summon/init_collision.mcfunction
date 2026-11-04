@@ -16,3 +16,4 @@ tag @s add ch_crested_sentinel.collision
 tag @s add ch_sentinels.collision
 $team add ch_harmonizer.crested_sentinel.$(id)
 $team modify ch_harmonizer.crested_sentinel.$(id) collisionRule never
+$team join ch_harmonizer.crested_sentinel.$(id) @s

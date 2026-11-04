@@ -12,5 +12,8 @@ scoreboard players operation @s eii.entity_id = @n[tag=z_ch_harmonizer_model.har
 execute store result entity @s data."id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] eii.entity_id
 scoreboard players operation @s bullet.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] bullet.entity_id
 execute store result entity @s data."bullet_id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] bullet.entity_id
+$team add ch_harmonizer.harmonizer.$(id)
+$team join ch_harmonizer.harmonizer.$(id) @s
 tag @s add ch_harmonizer.collision
+$tag @s add ch_harmonizer.collision.$(id)
 tag @s add ch_sentinels.collision

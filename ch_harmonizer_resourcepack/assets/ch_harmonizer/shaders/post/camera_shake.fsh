@@ -1,6 +1,8 @@
 #version 330
 #extension GL_ARB_separate_shader_objects : require
 
+#include <minecraft:globals.glsl>
+
 uniform sampler2D InSampler;
 
 layout(std140) uniform SamplerInfo
@@ -22,7 +24,10 @@ void main()
 {
     vec2 uv =
         texCoord +
-        (Offset * 10 * Strength / InSize);
+        vec2(
+            Offset.x * Strength / ScreenSize.x,
+            Offset.y * Strength / ScreenSize.y
+        );
 
     uv = clamp(
         uv,

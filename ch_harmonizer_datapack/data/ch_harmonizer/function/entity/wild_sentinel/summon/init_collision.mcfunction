@@ -14,3 +14,4 @@ tag @s add ch_wild_sentinel.collision
 tag @s add ch_sentinels.collision
 $team add ch_harmonizer.wild_sentinel.$(id)
 $team modify ch_harmonizer.wild_sentinel.$(id) collisionRule never
+$team join ch_harmonizer.wild_sentinel.$(id) @s

@@ -23,7 +23,7 @@
                     {
                         "name": "Strength",
                         "type": "float",
-                        "value": 2.0
+                        "value": 20.0
                     }
                 ]
             }

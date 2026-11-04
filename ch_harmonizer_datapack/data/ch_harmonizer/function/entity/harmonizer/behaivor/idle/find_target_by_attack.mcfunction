@@ -13,6 +13,9 @@
   $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,type=player,distance=..48] unless score @s eii.entity_id matches $(tamed_by) run tag @s add ch_harmonizer.player.attacked_to_harmonizer.$(id)
   $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,type=player,distance=..48] unless score @s eii.entity_id matches $(tamed_by) run tag @s add ch_harmonizer.player.attacked_to_harmonizer
 
+ # 座っていたら解除
+  execute if entity @s[tag=ch_harmonizer.root.has_target,tag=ch_harmonizer.root.animation.sit] run function ch_harmonizer:entity/harmonizer/animation/sit/end_play
+
  # ターゲット設定
   tag @s add ch_harmonizer.root.has_permanent_target
   scoreboard players reset @s ch_harmonizer.target.id

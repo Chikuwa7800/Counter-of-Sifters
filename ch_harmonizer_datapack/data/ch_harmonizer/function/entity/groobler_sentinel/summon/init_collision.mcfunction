@@ -14,3 +14,4 @@ tag @s add ch_groobler_sentinel.collision
 tag @s add ch_sentinels.collision
 $team add ch_harmonizer.groobler_sentinel.$(id)
 $team modify ch_harmonizer.groobler_sentinel.$(id) collisionRule never
+$team join ch_harmonizer.groobler_sentinel.$(id) @s

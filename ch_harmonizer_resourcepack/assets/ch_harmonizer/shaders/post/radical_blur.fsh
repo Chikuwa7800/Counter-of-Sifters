@@ -40,17 +40,17 @@ void main()
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 15.0
+        texCoord + ray * oneTexel * Strength * 0.01
     ) * 0.25;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 35.0
+        texCoord + ray * oneTexel * Strength * 0.05
     ) * 0.15;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 50.0
+        texCoord + ray * oneTexel * Strength * 0.1
     ) * 0.10;
 
     float zoom =

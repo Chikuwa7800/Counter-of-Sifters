@@ -11,4 +11,4 @@ scoreboard players operation @s eii.entity_id = @n[tag=z_ch_harmonizer_model.wil
 execute store result entity @s data."id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.wild_sentinel.root] eii.entity_id
 ride @n[tag=z_ch_harmonizer_model.wild_sentinel.root] mount @s
 tag @s add ch_harmonizer.custom_ai
-$team join ch_harmonizer.wild_sentinel.$(id)
+$team join ch_harmonizer.wild_sentinel.$(id) @s

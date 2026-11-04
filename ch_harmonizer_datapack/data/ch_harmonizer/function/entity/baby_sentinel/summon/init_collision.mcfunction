@@ -14,3 +14,4 @@ tag @s add ch_baby_sentinel.collision
 tag @s add ch_sentinels.collision
 $team add ch_harmonizer.baby_sentinel.$(id)
 $team modify ch_harmonizer.baby_sentinel.$(id) collisionRule never
+$team join ch_harmonizer.baby_sentinel.$(id) @s
