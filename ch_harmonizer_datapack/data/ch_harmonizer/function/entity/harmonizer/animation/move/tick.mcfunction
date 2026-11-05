@@ -12,5 +12,5 @@ $execute facing entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] feet r
 execute if entity @s[tag=!ch_harmonizer.root.near_to_target] run function ch_harmonizer:entity/harmonizer/animation/move/loop_sound
 execute if entity @s[tag=!ch_harmonizer.root.near_to_target] run function ch_harmonizer:entity/harmonizer/animation/move/movement with entity @s data."move"
 $execute positioned ~-5 ~ ~-5 if entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,dx=10,dy=7,dz=10] if entity @s[tag=!ch_harmonizer.root.near_to_target] run function ch_harmonizer:entity/harmonizer/animation/move/end_play
-$execute unless entity @e[scores={eii.entity_id=$(targeting_id)},predicate=ch_harmonizer:not_invulnerable,distance=..40] if entity @s[tag=!ch_harmonizer.root.near_to_target] run function ch_harmonizer:entity/harmonizer/animation/move/end_play
+$execute unless entity @e[scores={eii.entity_id=$(targeting_id)},predicate=ch_harmonizer:not_invulnerable,distance=..40] if entity @s[tag=!ch_harmonizer.root.near_to_target] run function ch_harmonizer:entity/harmonizer/animation/move/end_play_no_motion
 execute if entity @s[tag=ch_harmonizer.root.near_to_target] if score @s ch_custom_entity.animation.tick matches 14 run function ch_harmonizer:entity/harmonizer/animation/move/end with entity @s data."move"

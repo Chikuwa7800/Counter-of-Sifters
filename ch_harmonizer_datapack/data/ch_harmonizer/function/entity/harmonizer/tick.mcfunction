@@ -3,7 +3,7 @@
 #||
 #|| ------ End ------ ||#
 
-function ch_harmonizer:entity/harmonizer/despawn with entity @s data
+execute unless entity @s[tag=ch_harmonizer.root.has_owner] run function ch_harmonizer:entity/harmonizer/despawn with entity @s data
 
 execute if entity @s[tag=!ch_harmonizer.has_bossber] run function ch_harmonizer:entity/harmonizer/bossber with entity @s data
 function ch_harmonizer:entity/harmonizer/bossber_amount with entity @s data
