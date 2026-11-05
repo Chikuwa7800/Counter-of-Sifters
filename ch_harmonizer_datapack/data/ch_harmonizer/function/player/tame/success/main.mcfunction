@@ -1,5 +1,6 @@
 particle heart ~ ~1 ~ 1 1 1 0 20 force
 playsound ch_harmonizer:entity.harmonizer.eat hostile @a ~ ~ ~ 1 1.5
 tag @s add ch_harmonizer.root.has_owner
+function ch_harmonizer:entity/harmonizer/animation/sit/play
 $data modify entity @s data."tamed_by" set value $(owner)
-$advancement grant @p[scores={eii.entity_id=$(owner)}] only husbandry/tame_an_animal
+$function ch_harmonizer:player/advancements/tamed_harmonizer {"owner":$(owner)}
