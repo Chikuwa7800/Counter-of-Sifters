@@ -1,0 +1,10 @@
+scoreboard players add @s ch_harmonizer.complex_particles.tick 1
+execute if score @s ch_harmonizer.complex_particles.tick matches 2 run data modify entity @s item."components"."minecraft:custom_model_data"."flags" set value [true,false,false]
+execute if score @s ch_harmonizer.complex_particles.tick matches 2 run data modify entity @s transformation."translation" set value [0,5,0]
+execute if score @s ch_harmonizer.complex_particles.tick matches 4 run data modify entity @s item."components"."minecraft:custom_model_data"."flags" set value [false,true,false]
+execute if score @s ch_harmonizer.complex_particles.tick matches 4 run data modify entity @s transformation."translation" set value [0,5,0]
+execute if score @s ch_harmonizer.complex_particles.tick matches 6 run data modify entity @s item."components"."minecraft:custom_model_data"."flags" set value [false,false,true]
+execute if score @s ch_harmonizer.complex_particles.tick matches 6 run data modify entity @s transformation."translation" set value [0,2.5,0]
+execute if score @s ch_harmonizer.complex_particles.tick matches 24 run function ch_harmonizer:entity/harmonizer/about_spawn/select_type {"pos_x":"0","pos_z":"0"}
+execute if score @s ch_harmonizer.complex_particles.tick matches 26 run playsound ch_harmonizer:item.lift_wand.close player @a ~ ~ ~ 1 1
+execute if score @s ch_harmonizer.complex_particles.tick matches 26 run kill @s

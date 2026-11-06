@@ -6,6 +6,8 @@
 #||
 #|| ------ End ------ ||#
 
+tellraw @a "再読み込み完了"
+
 scoreboard objectives add ch_harmonizer.random dummy
 scoreboard objectives add ch_harmonizer.sifter_amount dummy
 scoreboard objectives add ch_harmonizer.axis_x dummy
@@ -47,6 +49,8 @@ scoreboard objectives add ch_harmonizer.complex_particles.leech_absorb.count dum
 scoreboard objectives add ch_harmonizer.player.class dummy
 scoreboard objectives add ch_harmonizer.player.armor dummy
 scoreboard objectives add ch_harmonizer.player.tame_ratio dummy
+scoreboard objectives add ch_harmonizer.player.use_lift_wand dummy
+scoreboard objectives add ch_harmonizer.player.cooldown_lift_wand dummy
 
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt_random dummy
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt dummy

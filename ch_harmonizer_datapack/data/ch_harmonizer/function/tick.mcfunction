@@ -25,6 +25,6 @@ execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmoniz
 
 execute as @e[type=item,predicate=ch_harmonizer:is_echo_shard,tag=!ch_harmonizer.defined_echo_shard] run function ch_harmonizer:echo_shard
 
-execute as @a run function ch_harmonizer:player_tick
+execute as @a at @s run function ch_harmonizer:player_tick
 
 execute as @e[type=#ch_harmonizer:can_be_tamed,tag=!ch_harmonizer.is_tamed] run function ch_harmonizer:tamed_mobs

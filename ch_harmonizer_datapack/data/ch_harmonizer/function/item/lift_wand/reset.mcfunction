@@ -1,0 +1,1 @@
+scoreboard players reset @s ch_harmonizer.player.use_lift_wand

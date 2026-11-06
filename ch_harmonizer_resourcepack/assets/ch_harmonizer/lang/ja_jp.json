@@ -1,4 +1,14 @@
 {
+    "advancements.adventure.kill_harmonizer.title":"調和",
+    "advancements.adventure.kill_harmonizer.description":"ハーモナイザーを倒す",
+    "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.title":"どっちが守護者？",
+    "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.description":"ハーモナイザーを手懐けたハーモナイザーと共に倒す",
+    "advancements.adventure.kill_soul_corrupted_harmonizer.title":"「それ」は侵食されていた",
+    "advancements.adventure.kill_soul_corrupted_harmonizer.description":"ソウルに冒されたハーモナイザーを倒す",
+    "advancements.adventure.kill_supreme_harmonizer.title":"真の英雄",
+    "advancements.adventure.kill_supreme_harmonizer.description":"全てのソウルエンチャントを宿したハーモナイザーを討伐する",
+    "advancements.adventure.tame_harmonizer.title":"手懐け上手",
+    "advancements.adventure.tame_harmonizer.description":"ハーモナイザーを手懐ける。今はもう敵じゃない",
     "entity.ch_harmonizer.harmonizer": "ハーモナイザー",
     "entity.ch_harmonizer.harmonizer_soul_corrupted": "ソウルに冒されたハーモナイザー",
     "entity.ch_harmonizer.harmonizer_soul_corrupted.SoulSuppression": "バブルシールド",
@@ -30,6 +40,8 @@
     "death.attack.soulCorruptedSoul": "%1$sは%2$sに魂を焼かれた",
     "death.attack.soulCorruptedPoison": "%1$sは%2$sに毒殺された",
     "death.attack.soulCorruptedLightning": "%1$sは%2$sに感電させられた",
+    "item.ch_harmonizer.lift_wand": "裂け目の杖",
+    "item.ch_harmonizer.lift_wand.lore": "裂け目を開き、ハーモナイザーを召喚する杖",
     "subtitles.entity.baby_sentinel.bite": "噛みつく",
     "subtitles.entity.baby_sentinel.hurt": "シードリングがダメージを受ける",
     "subtitles.entity.baby_sentinel.death": "シードリングが死ぬ",
@@ -70,5 +82,8 @@
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot": "弾を打つ",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit": "弾が当たる",
     "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "命を吸われる",
-    "subtitles.entity.harmonizer.eat": "ハーモナイザーが食べる"
+    "subtitles.entity.harmonizer.eat": "ハーモナイザーが食べる",
+    "subtitles.item.lift.prep": "裂け目を呼び出す",
+    "subtitles.item.lift.open": "裂け目が開く",
+    "subtitles.item.lift.close": "裂け目が閉じる"
 }

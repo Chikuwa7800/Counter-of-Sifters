@@ -1,4 +1,14 @@
 {
+    "advancements.adventure.kill_harmonizer.title":"Harmonize",
+    "advancements.adventure.kill_harmonizer.description":"Kill a Harmonizer",
+    "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.title":"Who's the Sentinel Now?",
+    "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.description":"Defeat a Harmonizer, with the help of a Harmonizer you have tamed",
+    "advancements.adventure.kill_soul_corrupted_harmonizer.title":"It Was Spreaded",
+    "advancements.adventure.kill_soul_corrupted_harmonizer.description":"Kill a Soul Corrupted Harmonizer",
+    "advancements.adventure.kill_supreme_harmonizer.title":"Supreme Hero",
+    "advancements.adventure.kill_supreme_harmonizer.description":"Take down the Harmonizer that harbors all the Soul Enchants",
+    "advancements.adventure.tame_harmonizer.title":"Sifter Whisperer",
+    "advancements.adventure.tame_harmonizer.description":"Taming the Harmonizer. It’s no longer an enemy.",
     "entity.ch_harmonizer.harmonizer": "Harmonizer",
     "entity.ch_harmonizer.harmonizer_soul_corrupted": "Soul Corrupted Harmonizer",
     "entity.ch_harmonizer.harmonizer_soul_corrupted.SoulSuppression": "Bubble Shield",
@@ -30,6 +40,8 @@
     "death.attack.soulCorruptedSoul": "%1$s had the soul seared by %2$s",
     "death.attack.soulCorruptedPoison": "%1$s was poisoned by %2$s",
     "death.attack.soulCorruptedLightning": "%1$s was electrocuted by %2$s",
+    "item.ch_harmonizer.lift_wand": "Lift Wand",
+    "item.ch_harmonizer.lift_wand.lore": "A staff that opens a rift and summons a Harmonizer",
     "subtitles.entity.baby_sentinel.bite": "Bites",
     "subtitles.entity.baby_sentinel.hurt": "Seedling hurts",
     "subtitles.entity.baby_sentinel.death": "Seedling dies",
@@ -70,5 +82,8 @@
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.shot": "Orb launched",
     "subtitles.entity.harmonizer.soul_corrupted.soul_orbs.hit": "Orb hits",
     "subtitles.entity.harmonizer.soul_corrupted.soul_leech": "Life drained",
-    "subtitles.entity.harmonizer.eat": "Harmonizer eats"
+    "subtitles.entity.harmonizer.eat": "Harmonizer eats",
+    "subtitles.item.lift.prep": "Summons lift",
+    "subtitles.item.lift.open": "Lift opens",
+    "subtitles.item.lift.close": "Lift closes"
 }

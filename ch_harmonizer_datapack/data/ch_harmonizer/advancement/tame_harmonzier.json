@@ -1,5 +1,21 @@
 {
     "criteria":{
-        
-    }
+        "by_function":{
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "title": {
+            "translate": "advancements.adventure.tame_harmonizer.title"
+        },
+        "description": {
+            "translate": "advancements.adventure.tame_harmonizer.description"
+        },
+        "icon": "echo_shard",
+        "frame": "task",
+        "hidden": false,
+        "announce_to_chat": true,
+        "show_toast": true
+    },
+    "parent": "ch_harmonizer:kill_harmonzier"
 }

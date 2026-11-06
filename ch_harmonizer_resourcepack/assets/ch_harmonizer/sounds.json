@@ -691,5 +691,85 @@
             }
         ],
         "subtitle": "subtitles.entity.harmonizer.soul_corrupted.eat"
+    },
+    "item.lift_wand.prep.first":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:lift/prep_first",
+                "pitch": 1,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/prep_first",
+                "pitch": 0.9,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/prep_first",
+                "pitch": 1.1,
+                "volume": 2
+            }
+        ],
+        "subtitle": "subtitles.item.lift.prep"
+    },
+    "item.lift_wand.prep.second":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:lift/prep_second",
+                "pitch": 1,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/prep_second",
+                "pitch": 0.9,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/prep_second",
+                "pitch": 1.1,
+                "volume": 2
+            }
+        ],
+        "subtitle": "subtitles.item.lift.prep"
+    },
+    "item.lift_wand.open":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:lift/lift_open",
+                "pitch": 1,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/lift_open",
+                "pitch": 0.95,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/lift_open",
+                "pitch": 1.05,
+                "volume": 2
+            }
+        ],
+        "subtitle": "subtitles.item.lift.open"
+    },
+    "item.lift_wand.close":{
+        "sounds": [
+            {
+                "name": "ch_harmonizer:lift/lift_close",
+                "pitch": 1,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/lift_close",
+                "pitch": 0.95,
+                "volume": 2
+            },
+            {
+                "name": "ch_harmonizer:lift/lift_close",
+                "pitch": 1.05,
+                "volume": 2
+            }
+        ],
+        "subtitle": "subtitles.item.lift.close"
     }
 }

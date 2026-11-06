@@ -1,0 +1,21 @@
+{
+    "criteria":{
+        "by_function":{
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "title": {
+            "translate": "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.title"
+        },
+        "description": {
+            "translate": "advancements.adventure.kill_harmonizer_with_tamed_harmonizer.description"
+        },
+        "icon": "echo_shard",
+        "frame": "goal",
+        "hidden": false,
+        "announce_to_chat": true,
+        "show_toast": true
+    },
+    "parent": "ch_harmonizer:tame_harmonzier"
+}

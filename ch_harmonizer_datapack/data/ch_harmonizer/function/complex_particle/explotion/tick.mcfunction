@@ -5,7 +5,6 @@
  scoreboard players add @s ch_harmonizer.complex_particles.tick 1
 
 #テキストディスプレイの中身を書き換える
-  execute if entity @s[scores={ch_harmonizer.complex_particles.tick=1}] run data modify entity @s text_opacity set value 255
   execute if entity @s[scores={ch_harmonizer.complex_particles.tick=1}] run data modify entity @s transformation."scale" set value [1.7f,1.7f,1.7f]
   execute if entity @s[scores={ch_harmonizer.complex_particles.tick=2}] run data modify entity @s text_opacity set value 229
   execute if entity @s[scores={ch_harmonizer.complex_particles.tick=2}] run data modify entity @s transformation."scale" set value [1.8f,1.8f,1.8f]

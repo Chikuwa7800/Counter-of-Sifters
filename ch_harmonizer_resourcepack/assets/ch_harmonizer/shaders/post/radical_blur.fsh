@@ -40,22 +40,22 @@ void main()
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 20
+        texCoord + ray * oneTexel * Strength * 25
     ) * 0.25;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 25
+        texCoord + ray * oneTexel * Strength * 50
     ) * 0.15;
 
     color += texture(
         InSampler,
-        texCoord + ray * oneTexel * Strength * 50
+        texCoord + ray * oneTexel * Strength * 75
     ) * 0.10;
 
     float zoom =
         1.0 +
-        Strength * 0.5;
+        Strength;
 
     vec2 zoomUV =
         Center +

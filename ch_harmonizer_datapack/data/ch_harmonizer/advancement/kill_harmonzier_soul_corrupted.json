@@ -1,5 +1,21 @@
 {
     "criteria":{
-        
-    }
+        "by_function":{
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "title": {
+            "translate": "advancements.adventure.kill_soul_corrupted_harmonizer.title"
+        },
+        "description": {
+            "translate": "advancements.adventure.kill_soul_corrupted_harmonizer.description"
+        },
+        "icon": "soul_lantern",
+        "frame": "task",
+        "hidden": false,
+        "announce_to_chat": true,
+        "show_toast": true
+    },
+    "parent": "ch_harmonizer:kill_harmonzier"
 }

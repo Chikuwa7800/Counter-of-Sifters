@@ -1,9 +1,10 @@
-$execute as @e[type=!#bullet_sample:cannot_hurt_entities,distance=..32,tag=!ch_harmonizer.is_violence,tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai] at @s on target if score @s eii.entity_id matches $(tamed_by) run tag @n[type=#ch_harmonizer:can_target_player,tag=!ch_harmonizer.is_violence.$(id),tag=!ch_sentinels.collision] add ch_harmonizer.is_violence.$(id)
+$execute as @e[type=#ch_harmonizer:can_target_player,distance=..32,tag=!ch_harmonizer.is_violence.$(id),tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai] at @s on target if score @s eii.entity_id matches $(tamed_by) run tag @n[type=#ch_harmonizer:can_target_player,tag=!ch_harmonizer.is_violence.$(id),tag=!ch_sentinels.collision] add ch_harmonizer.is_violence.$(id)
 
 $execute if entity @a[scores={eii.entity_id=$(tamed_by)},predicate=ch_harmonizer:has_echo_shard] if score @s ch_harmonizer.harmonizer_amount matches 2.. on passengers run data modify entity @s Glowing set value true
 $execute if entity @a[scores={eii.entity_id=$(tamed_by)},predicate=ch_harmonizer:has_echo_shard] unless score @s ch_harmonizer.harmonizer_amount matches 2.. on passengers run data modify entity @s Glowing set value false
 $execute if entity @a[scores={eii.entity_id=$(tamed_by)},predicate=!ch_harmonizer:has_echo_shard] on passengers run data modify entity @s Glowing set value false
 
+$execute unless entity @a[scores={eii.entity_id=$(tamed_by)}] run return fail
 $execute if entity @a[scores={eii.entity_id=$(tamed_by)},predicate=!ch_harmonizer:has_echo_shard] run return fail
 $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=32..] run return fail
 $execute as @a[scores={eii.entity_id=$(tamed_by)},distance=..32,predicate=ch_harmonizer:has_echo_shard] unless predicate \

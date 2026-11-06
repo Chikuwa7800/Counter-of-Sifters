@@ -1,5 +1,21 @@
 {
     "criteria":{
-        
-    }
+        "by_function":{
+            "trigger": "impossible"
+        }
+    },
+    "display": {
+        "title": {
+            "translate": "advancements.adventure.kill_supreme_harmonizer.title"
+        },
+        "description": {
+            "translate": "advancements.adventure.kill_supreme_harmonizer.description"
+        },
+        "icon": "netherite_sword",
+        "frame": "challenge",
+        "hidden": true,
+        "announce_to_chat": true,
+        "show_toast": true
+    },
+    "parent": "ch_harmonizer:kill_harmonzier_soul_corrupted"
 }

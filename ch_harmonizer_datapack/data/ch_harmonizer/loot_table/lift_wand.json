@@ -1,0 +1,39 @@
+{
+    "type": "generic",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "clock",
+                    "modifier": {
+                        "type": "set_components",
+                        "components": {
+                            "item_name": {
+                                "translate": "item.ch_harmonizer.lift_wand"
+                            },
+                            "lore": [
+                                {
+                                    "translate": "item.ch_harmonizer.lift_wand.lore",
+                                    "color": "gray",
+                                    "italic": false
+                                }
+                            ],
+                            "item_model": "ch_harmonizer:lift_wand",
+                            "custom_data": {
+                                "datapack": "ch_harmonizer",
+                                "item": "lift_wand",
+                                "condition": "ready"
+                            },
+                            "consumable": {
+                                "animation": "trident",
+                                "consume_seconds": 1000000000
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "type": "set_components",
+    "components": {
+        "custom_data": {
+            "datapack": "ch_harmonizer",
+            "item": "lift_wand",
+            "condition": "ready"
+        },
+        "consumable": {
+            "animation": "trident",
+            "consume_seconds": 4
+        }
+    }
+}
