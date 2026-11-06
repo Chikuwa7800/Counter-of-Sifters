@@ -8,5 +8,5 @@ execute if score @s ch_harmonizer.player.use_lift_wand matches 2..66 anchored fe
 execute if score @s ch_harmonizer.player.use_lift_wand matches 5..66 anchored feet positioned ^0.75 ^ ^ positioned ~ ~2.25 ~ run particle ominous_spawning ~ ~ ~ 1.0 1.0 1.0 1 2 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 10..66 anchored feet positioned ^0.75 ^ ^ positioned ~ ~2.25 ~ run particle ominous_spawning ~ ~ ~ 1.0 1.0 1.0 1 2 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 28 run playsound ch_harmonizer:item.lift_wand.prep.second player @a ~ ~ ~ 2 1
-execute if score @s ch_harmonizer.player.use_lift_wand matches 28..66 anchored feet positioned ^0.75 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":} ~ ~ ~ 1.0 1.0 1.0 1 2 force
+execute if score @s ch_harmonizer.player.use_lift_wand matches 28..66 anchored feet positioned ^0.75 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-14828120} ~ ~ ~ 1.0 1.0 1.0 1 2 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 66 run function ch_harmonizer:item/lift_wand/used
