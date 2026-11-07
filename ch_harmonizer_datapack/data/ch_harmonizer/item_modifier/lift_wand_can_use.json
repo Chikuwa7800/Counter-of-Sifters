@@ -8,7 +8,7 @@
         },
         "consumable": {
             "animation": "trident",
-            "consume_seconds": 4
+            "consume_seconds": 1000000000
         }
     }
 }

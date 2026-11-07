@@ -29,7 +29,12 @@
                             "consumable": {
                                 "animation": "trident",
                                 "consume_seconds": 1000000000
-                            }
+                            },
+                            "use_effects":{
+                                "speed_multiplier": 0,
+                                "can_sprint": false
+                            },
+                            "max_stack_size": 1
                         }
                     }
                 }

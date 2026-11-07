@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:harmonizer"
-data modify storage animated_java:temp entry.data.rig_hash set value "d941cf3d5ace43f754f58cb3042cc5f9c62d60eaf92f5d493474a9cbe25925eb"
+data modify storage animated_java:temp entry.data.rig_hash set value "f7d25bc0c0109497218abc455240344c8d737d1127713492ff2bbdb06c6e0633"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:frog ^0 ^7.6875 ^0 {Tags:["aj.global.bone.head.child","aj.global.bone.head.child.locator","aj.global.bone.head.decendant","aj.global.bone.head.decendant.locator","aj.global.bone.head.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision_head","aj.new","z_ch_harmonizer_model.harmonizer.bone.head.child","z_ch_harmonizer_model.harmonizer.bone.head.child.locator","z_ch_harmonizer_model.harmonizer.bone.head.decendant","z_ch_harmonizer_model.harmonizer.bone.head.decendant.locator","z_ch_harmonizer_model.harmonizer.bone.head.tree","z_ch_harmonizer_model.harmonizer.entity","z_ch_harmonizer_model.harmonizer.locator","z_ch_harmonizer_model.harmonizer.locator.collision_head","z_ch_harmonizer_model.harmonizer.node","z_ch_harmonizer_model.harmonizer.node.collision_head"]}
 execute as @n[ type=minecraft:frog, tag=z_ch_harmonizer_model.harmonizer.locator.collision_head, tag=aj.new, distance=..10 ] run function z_ch_harmonizer_model:harmonizer/zzz/summon/as_locator/collision_head

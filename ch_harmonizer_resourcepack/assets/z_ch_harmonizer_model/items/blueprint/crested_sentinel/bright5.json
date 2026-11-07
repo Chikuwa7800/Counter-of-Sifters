@@ -5,10 +5,10 @@
 		"index": 0,
 		"cases": [
 			{
-				"when": "enraged",
+				"when": "hurt",
 				"model": {
 					"type": "minecraft:model",
-					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/enrage_slot/enraged",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/hurt_slot/hurt",
 					"tints": [
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
@@ -17,7 +17,7 @@
 		],
 		"fallback": {
 			"type": "minecraft:model",
-			"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/enrage_slot",
+			"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/bright5/hurt_slot",
 			"tints": [
 				{"type": "minecraft:dye", "default": [1, 1, 1]}
 			]

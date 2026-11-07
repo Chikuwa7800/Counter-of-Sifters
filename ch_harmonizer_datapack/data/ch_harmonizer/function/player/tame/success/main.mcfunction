@@ -4,3 +4,4 @@ tag @s add ch_harmonizer.root.has_owner
 function ch_harmonizer:entity/harmonizer/animation/sit/play
 $data modify entity @s data."tamed_by" set value $(owner)
 $function ch_harmonizer:player/advancements/tamed_harmonizer {"owner":$(owner)}
+tag @s remove ch_harmonizer.root.untamed

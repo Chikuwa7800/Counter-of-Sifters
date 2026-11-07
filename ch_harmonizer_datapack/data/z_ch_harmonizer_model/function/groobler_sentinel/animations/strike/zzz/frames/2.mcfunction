@@ -2,9 +2,9 @@
 $data merge entity $(head) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,1.1551f,0f,-0.0436f,-0.999f,-0.0545f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(mouse1) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,1.2011f,0f,-0.0436f,-0.999f,-0.4319f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright5) {transformation: [-1f,0f,0f,-0.25f,0f,0.999f,-0.0436f,1.2039f,0f,-0.0436f,-0.999f,-0.3695f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,0.2997f,-0.0436f,1.3275f,0f,-0.0131f,-0.999f,0.3133f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,0f,-0.0436f,1.3275f,0f,0f,-0.999f,0.3133f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(tongue) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,1.1414f,0f,-0.0436f,-0.999f,-0.3667f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,0f,0f,1.3275f,0f,0f,0f,0.3133f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,0f,0f,1.3275f,0f,0f,0f,0.3133f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(tongue1) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,1.1414f,0f,-0.0436f,-0.999f,-0.3667f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(stomach) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,0.156f,0f,-0.0436f,-0.999f,-0.0109f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright) {transformation: [-1f,0f,0f,0f,0f,0.999f,-0.0436f,0.6555f,0f,-0.0436f,-0.999f,-0.0327f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(left) {transformation: [-0.8439f,0.3585f,0.3991f,-0.1563f,0.0358f,0.7799f,-0.6249f,0.2565f,-0.5353f,-0.513f,-0.671f,0.1411f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}

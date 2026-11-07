@@ -16,15 +16,15 @@ execute if score @s bullet.previous_ammo matches 1.. run function ch_harmonizer:
 $execute unless entity @s[tag=ch_harmonizer.root.has_owner] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
 
 execute if entity @s[tag=ch_harmonizer.root.effect.melee] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/tick
-execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.Ranged] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.Ranged] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
 
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/harmonizer/animation/death/tick
 
 $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,distance=..48] run tag @s add ch_harmonizer.player.attacked_to_harmonizer
 
-execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulRipple,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/cooltime with entity @s data
-execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulOrbs,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/cooltime with entity @s data
-execute if entity @s[tag=ch_harmonizer.root.condition.soul_corapted.SoulLeech,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulRipple,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/cooltime with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulOrbs,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/cooltime with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulLeech,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick with entity @s data
 
 function ch_harmonizer:entity/harmonizer/check_death with entity @s data
 

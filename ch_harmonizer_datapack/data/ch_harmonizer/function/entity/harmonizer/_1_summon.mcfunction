@@ -7,3 +7,4 @@ function ch_custom_entity:summon {"tags":"ch_harmonizer.sifters","model":"z_ch_h
 data modify entity @n[tag=z_ch_harmonizer_model.harmonizer.root] data."tamed_by" set value 2147483647
 execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] at @s run function ch_harmonizer:entity/harmonizer/behaivor/idle/start
 scoreboard players set @n[tag=z_ch_harmonizer_model.harmonizer.root] ch_harmonizer.poise 65000
+tag @n[tag=z_ch_harmonizer_model.harmonizer.root] add ch_harmonizer.root.untamed

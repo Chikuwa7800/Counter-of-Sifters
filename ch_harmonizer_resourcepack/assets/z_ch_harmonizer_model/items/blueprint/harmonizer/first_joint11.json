@@ -23,6 +23,16 @@
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
 				}
+			},
+			{
+				"when": "hurt",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/harmonizer/first_joint11/aj_model_slot/hurt",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
 			}
 		],
 		"fallback": {

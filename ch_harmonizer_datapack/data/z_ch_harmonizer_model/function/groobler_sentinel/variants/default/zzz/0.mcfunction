@@ -4,7 +4,7 @@ $execute as $(mouse1) run function z_ch_harmonizer_model:groobler_sentinel/varia
 $execute as $(bright5) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_bright5
 $execute as $(eye) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_eye
 $execute as $(iris) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_iris
-$execute as $(tongue) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_tongue
+$execute as $(tongue1) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_tongue1
 $execute as $(stomach) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_stomach
 $execute as $(bright) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_bright
 $execute as $(left) run function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/apply_to_node_left

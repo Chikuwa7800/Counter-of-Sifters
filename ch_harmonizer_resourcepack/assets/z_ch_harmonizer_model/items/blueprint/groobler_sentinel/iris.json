@@ -1,9 +1,38 @@
 {
 	"model": {
-		"type": "minecraft:model",
-		"model": "z_ch_harmonizer_model:blueprint/groobler_sentinel/iris",
-		"tints": [
-			{"type": "minecraft:dye", "default": [1, 1, 1]}
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "z_ch_harmonizer_model:blueprint/groobler_sentinel/iris",
+				"tints": [
+					{"type": "minecraft:dye", "default": [1, 1, 1]}
+				]
+			},
+			{
+				"type": "minecraft:select",
+				"property": "minecraft:custom_model_data",
+				"index": 0,
+				"cases": [
+					{
+						"when": "hurt",
+						"model": {
+							"type": "minecraft:model",
+							"model": "z_ch_harmonizer_model:blueprint/groobler_sentinel/iris/hurt_slot/hurt",
+							"tints": [
+								{"type": "minecraft:dye", "default": [1, 1, 1]}
+							]
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/groobler_sentinel/iris/hurt_slot",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
 		]
 	}
 }

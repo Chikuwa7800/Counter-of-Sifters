@@ -4,14 +4,10 @@
     "predicate": {
         "slots": {
             "weapon.*": {
-                "items": [
-                    "clock"
-                ],
                 "predicates": {
                     "custom_data": {
                         "datapack": "ch_harmonizer",
-                        "item": "lift_wand",
-                        "condition": "ready"
+                        "item": "lift_wand"
                     }
                 }
             }

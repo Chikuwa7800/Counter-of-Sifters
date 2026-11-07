@@ -10,3 +10,4 @@ execute if entity @s[tag=ch_harmonizer.complex_particle.explotion] run function 
 execute if entity @s[tag=ch_harmonizer.complex_particle.soul_suppression] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_suppression/check
 execute if entity @s[tag=ch_harmonizer.complex_particle.soul_ripple] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.complex_particle.lift] run function ch_harmonizer:complex_particle/lift/tick
+execute if entity @s[tag=ch_harmonizer.complex_particle.lift_absorb] run function ch_harmonizer:complex_particle/lift_absorb/tick with entity @s data

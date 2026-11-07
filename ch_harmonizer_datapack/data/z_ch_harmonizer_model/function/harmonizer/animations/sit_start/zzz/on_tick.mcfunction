@@ -6,5 +6,5 @@ execute if score @s aj.tween_duration matches ..0 if entity @s[tag=aj.pause_afte
 data remove storage animated_java:temp args
 execute store result storage animated_java:temp args.frame int 1 run scoreboard players get @s z_ch_harmonizer_model.harmonizer.sit_start.frame
 function z_ch_harmonizer_model:harmonizer/animations/sit_start/zzz/apply_frame with storage animated_java:temp args
-execute if score @s z_ch_harmonizer_model.harmonizer.sit_start.frame matches 40 run return run function z_ch_harmonizer_model:harmonizer/animations/sit_start/zzz/loop_mode_stop
+execute if score @s z_ch_harmonizer_model.harmonizer.sit_start.frame matches 40.. run return run function z_ch_harmonizer_model:harmonizer/animations/sit_start/pause
 scoreboard players add @s z_ch_harmonizer_model.harmonizer.sit_start.frame 1

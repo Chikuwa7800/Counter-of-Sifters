@@ -11,3 +11,6 @@
  # スコアを持っていないなら適用
   execute unless score @s eii.entity_id matches -2147483648..2147483647 at @s run function entity_id:_set_id
  execute store result entity @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] data."targeting_id" int 1 run scoreboard players get @s eii.entity_id
+ execute store result score @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] ch_harmonizer.target.id run scoreboard players get @s eii.entity_id
+ execute as @e[tag=ch_floaty_sentinel.collision] if score @s eii.entity_id = @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] eii.entity_id store result score @s ch_harmonizer.target.id run scoreboard players get @n[tag=z_ch_harmonizer_model.floaty_sentinel.root] ch_harmonizer.target.id
+ 

@@ -4,7 +4,7 @@ $data merge entity $(mouse1) {transformation: [-1f,0f,0f,0f,0f,0.9938f,-0.0548f,
 $data merge entity $(bright5) {transformation: [-1f,0f,0f,-0.25f,0f,0.9938f,-0.0548f,1.2269f,0f,-0.0558f,-0.9984f,-0.2035f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,0.9938f,-0.0548f,1.3578f,0f,-0.0558f,-0.9984f,0.4777f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,0.9938f,-0.0548f,1.3578f,0f,-0.0558f,-0.9984f,0.4777f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(tongue) {transformation: [-1f,0f,0f,0f,0f,0.9922f,0.079f,1.1565f,0f,0.0786f,-0.9969f,-0.2085f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(tongue1) {transformation: [-1f,0f,0f,0f,0f,0.9922f,0.079f,1.1565f,0f,0.0786f,-0.9969f,-0.2085f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(stomach) {transformation: [-1f,0f,0f,0f,0f,0.9922f,0.079f,0.1397f,0f,0.0786f,-0.9969f,0.0244f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright) {transformation: [-1f,0f,0f,0f,0f,0.9922f,0.079f,0.6358f,0f,0.0786f,-0.9969f,0.0637f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(left) {transformation: [-0.7334f,0.2901f,0.6149f,-0.1563f,0.0364f,0.9156f,-0.3886f,0.2194f,-0.6789f,-0.2645f,-0.6849f,0.1906f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}

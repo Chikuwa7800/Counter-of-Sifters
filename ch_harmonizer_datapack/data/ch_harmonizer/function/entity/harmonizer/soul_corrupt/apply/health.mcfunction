@@ -1,4 +1,4 @@
-tag @s add ch_harmonizer.root.condition.soul_corapted.Health
+tag @s add ch_harmonizer.root.condition.soul_corrupted.Health
 data modify entity @s data."soul_enchant" set value "Health"
 execute store result score @s ch_harmonizer.poise run compute entity @s integer {"type":"mul",inputs:[{"type":"score",score:"ch_harmonizer.poise",target:"this"},2]}
 $execute store result score @s ch_custom_entity.health.max run compute entity @s float {"type":"mul",inputs:[1.6,$(max_health)]}

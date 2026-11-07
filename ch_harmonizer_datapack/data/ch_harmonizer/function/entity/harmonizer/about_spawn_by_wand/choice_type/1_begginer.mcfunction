@@ -1,0 +1,1 @@
+function ch_harmonizer:entity/harmonizer/about_spawn/type/normal

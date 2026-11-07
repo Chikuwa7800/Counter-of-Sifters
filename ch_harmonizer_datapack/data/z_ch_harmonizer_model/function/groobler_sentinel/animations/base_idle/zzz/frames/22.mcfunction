@@ -4,7 +4,7 @@ $data merge entity $(mouse1) {transformation: [-1f,0f,0f,0f,0f,1f,0f,1.1268f,0f,
 $data merge entity $(bright5) {transformation: [-1f,0f,0f,-0.25f,0f,1f,0f,1.1268f,0f,0f,-1f,-0.3125f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,1f,0f,1.2205f,0f,0f,-1f,0.375f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,1f,0f,1.2205f,0f,0f,-1f,0.375f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(tongue) {transformation: [-1f,0f,0f,0f,0f,1f,0f,1.0643f,0f,0f,-1f,-0.3125f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(tongue1) {transformation: [-1f,0f,0f,0f,0f,1f,0f,1.0643f,0f,0f,-1f,-0.3125f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(stomach) {transformation: [-1f,0f,0f,0f,0f,1f,0f,0.0643f,0f,0f,-1f,0f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright) {transformation: [-1f,0f,0f,0f,0f,1f,0f,0.5643f,0f,0f,-1f,0f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 data modify storage animated_java:temp entry.data merge value {"locators":{"mouse":{"px":0,"py":1.0643,"pz":0,"ry":0,"rx":0},"tongue":{"px":0,"py":1.0643,"pz":-0.0625,"ry":0,"rx":0},"tongue2":{"px":0,"py":1.0643,"pz":0.1875,"ry":0,"rx":0},"collision":{"px":0,"py":-0.1857,"pz":0,"ry":0,"rx":0}}}

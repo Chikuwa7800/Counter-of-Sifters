@@ -2,9 +2,9 @@
 $data merge entity $(head) {transformation: [-1f,0f,0f,0f,0f,1f,0.0082f,1.1406f,0f,0.0082f,-1f,0.0102f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(mouse1) {transformation: [-1f,0f,0f,0f,0f,0.9994f,-0.0354f,1.2061f,0f,-0.0354f,-0.9994f,-0.3642f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright5) {transformation: [-1f,0f,0f,-0.25f,0f,0.9994f,-0.0354f,1.2084f,0f,-0.0354f,-0.9994f,-0.3018f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,0.2998f,-0.0354f,1.3264f,0f,-0.0106f,-0.9994f,0.382f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,0f,-0.0354f,1.3264f,0f,0f,-0.9994f,0.382f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
-$data merge entity $(tongue) {transformation: [-1f,0f,0f,0f,0f,1f,0.0082f,1.1431f,0f,0.0082f,-1f,-0.3023f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(eye) {transformation: [-1f,0f,0f,0f,0f,0f,0f,1.3264f,0f,0f,0f,0.382f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(iris) {transformation: [-1f,0f,0f,0f,0f,0f,0f,1.3264f,0f,0f,0f,0.382f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
+$data merge entity $(tongue1) {transformation: [-1f,0f,0f,0f,0f,1f,0.0082f,1.1431f,0f,0.0082f,-1f,-0.3023f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(stomach) {transformation: [-1f,0f,0f,0f,0f,1f,0.0082f,0.1406f,0f,0.0082f,-1f,0.002f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(bright) {transformation: [-1f,0f,0f,0f,0f,1f,0.0082f,0.6406f,0f,0.0082f,-1f,0.0061f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}
 $data merge entity $(left) {transformation: [-0.7674f,0.3044f,0.5644f,-0.1563f,0.0269f,0.8947f,-0.4459f,0.2331f,-0.6406f,-0.327f,-0.6947f,0.1591f,0f,0f,0f,1f],start_interpolation: 0,interpolation_duration: 1}

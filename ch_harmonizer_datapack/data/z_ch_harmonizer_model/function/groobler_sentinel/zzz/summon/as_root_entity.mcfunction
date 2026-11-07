@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:groobler_sentinel"
-data modify storage animated_java:temp entry.data.rig_hash set value "ae651b27f5b3315347cb2b06d3e72feab80341d62459e0e8b1b6c1b9063d4a02"
+data modify storage animated_java:temp entry.data.rig_hash set value "691f306086a0fd6539f2e1974aec6453bfd453cb56b43ae52c9a88b2685f736f"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:mannequin ^0 ^-0.125 ^0 {Tags:["aj.global.bone.body.decendant","aj.global.bone.body.decendant.locator","aj.global.bone.body.tree","aj.global.bone.collision1.child","aj.global.bone.collision1.child.locator","aj.global.bone.collision1.decendant","aj.global.bone.collision1.decendant.locator","aj.global.bone.collision1.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision","aj.new","z_ch_harmonizer_model.groobler_sentinel.bone.body.decendant","z_ch_harmonizer_model.groobler_sentinel.bone.body.decendant.locator","z_ch_harmonizer_model.groobler_sentinel.bone.body.tree","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.child","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.child.locator","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.decendant","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.decendant.locator","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.tree","z_ch_harmonizer_model.groobler_sentinel.entity","z_ch_harmonizer_model.groobler_sentinel.locator","z_ch_harmonizer_model.groobler_sentinel.locator.collision","z_ch_harmonizer_model.groobler_sentinel.node","z_ch_harmonizer_model.groobler_sentinel.node.collision"]}
 execute as @n[ type=minecraft:mannequin, tag=z_ch_harmonizer_model.groobler_sentinel.locator.collision, tag=aj.new, distance=..1 ] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_locator/collision
@@ -34,9 +34,9 @@ data modify storage animated_java:temp entry.data.uuids_by_name.eye set from sto
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.iris] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/iris
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.iris set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.tongue] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/tongue
+execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.tongue1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/tongue1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.tongue set from storage animated_java:gu out
+data modify storage animated_java:temp entry.data.uuids_by_name.tongue1 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.stomach] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/stomach
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.stomach set from storage animated_java:gu out
