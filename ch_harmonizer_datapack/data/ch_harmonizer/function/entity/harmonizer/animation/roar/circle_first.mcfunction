@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/roar/circle_first
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/roar/tick
+#||
+#|| ------ End ------ ||#
 $execute rotated ~0 0 positioned ^ ^ ^1 run particle $(particle) ~ ~ ~ ^ ^ ^100000 0.0000035 0 force
 
 $execute rotated ~7.2 0 positioned ^ ^ ^1 run particle $(particle) ~ ~ ~ ^ ^ ^100000 0.0000035 0 force

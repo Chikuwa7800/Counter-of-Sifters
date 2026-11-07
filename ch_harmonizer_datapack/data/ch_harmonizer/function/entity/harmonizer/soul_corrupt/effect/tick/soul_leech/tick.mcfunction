@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/tick
+#||
+#|| ------ End ------ ||#
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/particle with entity @s data
 
 scoreboard players add @s bullet.bullet.damage 1

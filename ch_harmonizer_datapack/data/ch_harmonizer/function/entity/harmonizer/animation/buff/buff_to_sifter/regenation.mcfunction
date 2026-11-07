@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/regenation
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/buff/buff_to_sifter/confirm
+#||
+#|| ------ End ------ ||#
 scoreboard players add @s[type=!player] ch_custom_entity.health.now 50
 effect give @s[type=player,predicate=!ch_harmonizer:effect_regenation] minecraft:regeneration 1 3
 particle trial_spawner_detection ~ ~0.75 ~ 0.5 0.5 0.5 0 2

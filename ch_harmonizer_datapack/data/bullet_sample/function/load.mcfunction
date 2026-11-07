@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:load
+#||
+#||    # tags/function
+#||        @minecraft:load
+#||
+#|| ------ End ------ ||#
 ## スコア設定
  # エンティティid
   scoreboard objectives add bullet.entity_id dummy

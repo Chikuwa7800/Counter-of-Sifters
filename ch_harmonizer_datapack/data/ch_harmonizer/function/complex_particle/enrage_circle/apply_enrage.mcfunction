@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:complex_particle/enrage_circle/apply_enrage
+#||
+#||    # function
+#||        @ch_harmonizer:complex_particle/enrage_circle/play
+#||
+#|| ------ End ------ ||#
 $function $(model)/variants/enraged/apply
 tag @s add ch_harmonizer.root.condition.enraged
 playsound ch_harmonizer:entity.sifter.enraged hostile @a ~ ~ ~ 1 1

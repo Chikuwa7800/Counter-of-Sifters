@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/has_owner
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/tick
+#||
+#|| ------ End ------ ||#
 $execute as @e[type=#ch_harmonizer:can_target_player,distance=..40,tag=!ch_harmonizer.is_violence.$(id),tag=!ch_sentinels.collision,tag=!ch_harmonizer.custom_ai] unless score @s eii.entity_id matches $(id) at @s on target if score @s eii.entity_id matches $(tamed_by) run tag @n[type=#ch_harmonizer:can_target_player,tag=!ch_sentinels.collision] add ch_harmonizer.is_violence.$(id)
 $execute as @e[distance=..40,tag=ch_sentinels.collision] unless score @s eii.entity_id matches $(id) at @s if score @s ch_harmonizer.target.id matches $(tamed_by) run tag @n[tag=ch_sentinels.collision] add ch_harmonizer.is_violence.$(id)
 

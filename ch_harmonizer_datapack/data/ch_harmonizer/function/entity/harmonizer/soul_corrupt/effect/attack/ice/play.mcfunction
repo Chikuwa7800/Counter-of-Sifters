@@ -1,3 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/ice/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/gravity_slam/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/swipe/tick
+#||
+#|| ------ End ------ ||#
 playsound ch_harmonizer:entity.harmonizer.soul_corrupted.ice hostile @a ~ ~ ~ 2 1
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/particle {"particle":"snowflake"}
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/particle {"particle":"snowflake"}

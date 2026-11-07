@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/end
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start
+#||
+#|| ------ End ------ ||#
 particle end_rod ^ ^ ^ 0.0 0.0 0.0 0 1
 particle end_rod ^ ^ ^0.25 0.0 0.0 0.0 0 1
 particle end_rod ^ ^ ^0.5 0.0 0.0 0.0 0 1

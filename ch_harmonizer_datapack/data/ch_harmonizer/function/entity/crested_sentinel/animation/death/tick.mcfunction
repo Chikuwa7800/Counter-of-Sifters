@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/wild_sentinel/animation/death/tick
+#|| @ch_harmonizer:entity/crested_sentinel/animation/death/tick
 #||
 #||    # function
-#||        @ch_harmonizer:entity/wild_sentinel/tick
+#||        @ch_harmonizer:entity/crested_sentinel/tick
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.animation.tick 1

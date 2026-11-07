@@ -1,3 +1,7 @@
+#|| --- CrossRefs --- ||#
+#|| @_debug:give_netherites
+#||
+#|| ------ End ------ ||#
 item replace entity @s armor.head with netherite_helmet[unbreakable={}] 1
 item replace entity @s armor.chest with netherite_chestplate[unbreakable={}] 1
 item replace entity @s armor.legs with netherite_leggings[unbreakable={}] 1

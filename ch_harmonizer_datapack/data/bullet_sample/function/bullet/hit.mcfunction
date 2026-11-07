@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/hit
+#||
+#||    # function
+#||        @bullet_sample:bullet/check_hit
+#||
+#|| ------ End ------ ||#
 ## エンティティヒット
  # ヒット処理
   $execute as @n[tag=bullet.normal_bullet] run function $(hit)

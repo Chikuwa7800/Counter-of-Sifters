@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/_body_shot
+#||
+#||    # function
+#||        @bullet_sample:bullet/hit
+#||
+#|| ------ End ------ ||#
 ## ボディショット
  # 演出
   playsound block.stone.step neutral @a ~ ~ ~ 0.5 2

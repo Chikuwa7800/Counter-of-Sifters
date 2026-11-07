@@ -9,9 +9,9 @@
  # ティック増加
   execute unless score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. run scoreboard players add $ch_harmonizer.tick.day ch_harmonizer.amount 1
  # ティックが120000を超えた(100分経った)際に実行
-  execute if score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. unless score $ch_harmonizer.tick.minutes ch_harmonizer.amount matches -2147483648..2147483647 at @r[predicate=ch_harmonizer:not_invulnerable] unless predicate ch_harmonizer:near_by_a_village run function ch_harmonizer:entity/harmonizer/about_spawn/set_position
+  execute if score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. unless score $ch_harmonizer.tick.minutes ch_harmonizer.amount matches -2147483648..2147483647 at @r unless predicate ch_harmonizer:near_by_a_village run function ch_harmonizer:entity/harmonizer/about_spawn/set_position
   execute if score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. if score $ch_harmonizer.tick.minutes ch_harmonizer.amount matches -2147483648..2147483647 run scoreboard players add $ch_harmonizer.tick.minutes ch_harmonizer.amount 1
-  execute if score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. if score $ch_harmonizer.tick.minutes ch_harmonizer.amount matches 12600.. at @r[predicate=ch_harmonizer:not_invulnerable] unless predicate ch_harmonizer:near_by_a_village run function ch_harmonizer:try_summon
+  execute if score $ch_harmonizer.tick.day ch_harmonizer.amount matches 120000.. if score $ch_harmonizer.tick.minutes ch_harmonizer.amount matches 12600.. at @r unless predicate ch_harmonizer:near_by_a_village run function ch_harmonizer:try_summon
 
 execute as @e[type=item_display,tag=ch_groobler_sentinel.glob_lob] at @s run function ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/glob_tick
 

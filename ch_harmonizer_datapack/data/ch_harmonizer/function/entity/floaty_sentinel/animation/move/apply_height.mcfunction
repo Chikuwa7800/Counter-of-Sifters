@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/apply_height
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/move/apply_height
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/move/match_height
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/move/match_height
 #||
 #|| ------ End ------ ||#
 $execute if score @s ch_harmonizer.height.own = @s ch_harmonizer.height.target run return run data modify entity @s data."move" set value {"after_attack":"$(after_attack)","height":0}

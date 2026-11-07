@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/move_to_owner/check_move
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/move_to_owner/movement
+#||
+#|| ------ End ------ ||#
 #予測で行ける？
     $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=..20] at @s positioned ^ ^ ^2.35 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \

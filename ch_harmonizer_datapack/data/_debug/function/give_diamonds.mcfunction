@@ -1,3 +1,7 @@
+#|| --- CrossRefs --- ||#
+#|| @_debug:give_diamonds
+#||
+#|| ------ End ------ ||#
 item replace entity @s armor.head with diamond_helmet[unbreakable={}] 1
 item replace entity @s armor.chest with diamond_chestplate[unbreakable={}] 1
 item replace entity @s armor.legs with diamond_leggings[unbreakable={}] 1

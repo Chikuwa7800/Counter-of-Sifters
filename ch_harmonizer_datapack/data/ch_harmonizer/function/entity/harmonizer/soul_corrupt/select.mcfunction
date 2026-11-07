@@ -1,3 +1,12 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/select
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/about_spawn/type/both
+#||        @ch_harmonizer:entity/harmonizer/about_spawn/type/soul_corrupted
+#||        @_debug:_1_summon_harmonzier_souled
+#||
+#|| ------ End ------ ||#
 $execute if function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/$(soul_enchantment) run return fail
 execute store result score @s ch_harmonizer.amount run random value 1..12
 execute if score @s ch_harmonizer.amount matches 1 run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/fire

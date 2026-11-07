@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/check_hit
+#||
+#||    # function
+#||        @bullet_sample:bullet/do_on_moving
+#||
+#|| ------ End ------ ||#
 execute if entity @s[tag=!bullet.bullet.hitted] positioned ^ ^ ^ positioned ~-0.001 ~-0.001 ~-0.001 as @e[dx=0,dy=0,dz=0,type=!#bullet_sample:cannot_hurt_entities,tag=!bullet.normal_bullet,tag=!ch_wild_sentinel.collision,tag=!ch_baby_sentinel.collision,tag=!ch_crested_sentinel.collision,tag=!ch_groobler_sentinel.collision,tag=!ch_floaty_sentinel.collision,tag=!ch_harmonizer.root.untamed,tag=!ch_harmonizer.custom_ai] positioned ~-0.998 ~-0.998 ~-0.998 if entity @s[dx=0,dy=0,dz=0] unless score @s bullet.entity_id = @n[tag=bullet.normal_bullet] bullet.entity_id positioned ~0.999 ~0.999 ~0.999 run return run function bullet_sample:bullet/hit with entity @n[tag=bullet.normal_bullet] data
 execute if entity @s[tag=!bullet.bullet.hitted] positioned ^ ^ ^ unless block ~ ~ ~ #bullet_sample:no_collision run return run function bullet_sample:bullet/hit_to_ground with entity @s data
 execute if entity @s[tag=!bullet.bullet.hitted] positioned ^ ^ ^0.125 positioned ~-0.001 ~-0.001 ~-0.001 as @e[dx=0,dy=0,dz=0,type=!#bullet_sample:cannot_hurt_entities,tag=!bullet.normal_bullet,tag=!ch_wild_sentinel.collision,tag=!ch_baby_sentinel.collision,tag=!ch_crested_sentinel.collision,tag=!ch_groobler_sentinel.collision,tag=!ch_floaty_sentinel.collision,tag=!ch_harmonizer.root.untamed,tag=!ch_harmonizer.custom_ai] positioned ~-0.998 ~-0.998 ~-0.998 if entity @s[dx=0,dy=0,dz=0] unless score @s bullet.entity_id = @n[tag=bullet.normal_bullet] bullet.entity_id positioned ~0.999 ~0.999 ~0.999 run return run function bullet_sample:bullet/hit with entity @n[tag=bullet.normal_bullet] data

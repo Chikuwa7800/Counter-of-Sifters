@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:complex_particle/blur/remove_all
+#||
+#||    # function
+#||        @ch_harmonizer:complex_particle/blur/play
+#||
+#|| ------ End ------ ||#
 posteffect remove @s ch_harmonizer:radical_center/radical_blur_0
 posteffect remove @s ch_harmonizer:radical_center/radical_blur_1
 posteffect remove @s ch_harmonizer:radical_center/radical_blur_2

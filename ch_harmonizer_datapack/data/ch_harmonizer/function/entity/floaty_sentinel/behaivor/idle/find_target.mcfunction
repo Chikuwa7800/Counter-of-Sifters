@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/idle/find_target
+#|| @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/find_target
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/tick
 #||
 #|| ------ End ------ ||#
 ## ターゲティング

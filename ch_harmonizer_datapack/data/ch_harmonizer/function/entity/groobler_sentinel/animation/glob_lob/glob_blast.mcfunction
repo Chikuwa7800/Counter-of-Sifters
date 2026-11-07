@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/glob_blast
+#||
+#||    # function
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/glob_tick
+#||
+#|| ------ End ------ ||#
 particle minecraft:explosion ~ ~ ~ 0.75 0.75 0.75 0 10
 particle minecraft:poof ~ ~ ~ 0 0 0 0.2 10
 particle minecraft:wax_on ~ ~ ~ 1 1 1 0 20

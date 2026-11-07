@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/stun/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/stun/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/hurt
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/hurt
 #||
 #|| ------ End ------ ||#
 

@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/groobler_sentinel/animation/stun/tick
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/tick
 #||
 #||    # function
-#||        @ch_harmonizer:entity/groobler_sentinel/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/tick
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.animation.tick 1

@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/buff/buff_to_sifter/regenation
+#||
+#||    # function
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/buff/buff_to_sifter/confirm
+#||
+#|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.health.now 45
 particle trial_spawner_detection ~ ~0.75 ~ 0.5 0.5 0.5 0 2
 particle wax_on ~ ~0.75 ~ 0.5 0.5 0.5 0 1 force

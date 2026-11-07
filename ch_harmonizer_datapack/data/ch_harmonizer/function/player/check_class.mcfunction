@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:player/check_class
+#||
+#||    # function
+#||        @ch_harmonizer:player_tick
+#||
+#|| ------ End ------ ||#
 ## 強さ指数で召喚するハーモナイザーの種類を決定
  # ネザライトの剣以上の武器、20以上の防御力を持っているのならばクラス4
   execute if function ch_harmonizer:player/if_function_for_class/4_hero run return run scoreboard players set @s ch_harmonizer.player.class 4

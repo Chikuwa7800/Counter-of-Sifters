@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:echo_shard
+#||
+#||    # function
+#||        @ch_harmonizer:tick
+#||
+#|| ------ End ------ ||#
 tag @s add ch_harmonizer.defined_echo_shard
 execute store success score @s bullet.10 run data get entity @s Thrower
 execute if score @s bullet.10 matches 0 run return fail

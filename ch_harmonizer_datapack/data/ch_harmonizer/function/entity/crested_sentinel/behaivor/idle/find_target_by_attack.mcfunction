@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/idle/find_target
+#|| @ch_harmonizer:entity/crested_sentinel/behaivor/idle/find_target_by_attack
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
+#||        @ch_harmonizer:entity/crested_sentinel/behaivor/hurt
 #||
 #|| ------ End ------ ||#
 ## ターゲティング

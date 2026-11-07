@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/forward
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/move/forward
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/move/movement
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/move/movement
 #||
 #|| ------ End ------ ||#
 tag @s add ch_harmonizer.root.behaive.could_move_forward

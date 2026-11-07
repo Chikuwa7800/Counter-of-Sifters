@@ -1,10 +1,11 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/swipe/tick
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/swipe/tick
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/tick
 #||
-#|| ------ End ------ ||#d
+#|| ------ End ------ ||#
+d
 scoreboard players add @s ch_custom_entity.animation.tick 1
 execute if score @s ch_custom_entity.animation.tick matches 0 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 1 2
 execute if score @s ch_custom_entity.animation.tick matches 7 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 1 2

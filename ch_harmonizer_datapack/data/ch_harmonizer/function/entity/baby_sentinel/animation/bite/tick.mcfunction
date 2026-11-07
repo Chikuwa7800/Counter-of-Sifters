@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/baby_sentinel/animation/scratch/tick
+#|| @ch_harmonizer:entity/baby_sentinel/animation/bite/tick
 #||
 #||    # function
 #||        @ch_harmonizer:entity/baby_sentinel/tick

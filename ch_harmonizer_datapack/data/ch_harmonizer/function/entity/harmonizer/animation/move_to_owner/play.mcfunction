@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/play
+#|| @ch_harmonizer:entity/harmonizer/animation/move_to_owner/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/attack
+#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
 #||
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/harmonizer/animation/reset

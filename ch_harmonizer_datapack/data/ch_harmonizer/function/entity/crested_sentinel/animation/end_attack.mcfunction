@@ -2,10 +2,8 @@
 #|| @ch_harmonizer:entity/crested_sentinel/animation/end_attack
 #||
 #||    # function
-#||        @ch_harmonizer:entity/crested_sentinel/animation/backstep/tick
-#||        @ch_harmonizer:entity/crested_sentinel/animation/bite_left/tick
-#||        @ch_harmonizer:entity/crested_sentinel/animation/bite_right/tick
-#||        @ch_harmonizer:entity/crested_sentinel/animation/scratch/tick
+#||        @ch_harmonizer:entity/crested_sentinel/animation/escape/tick
+#||        @ch_harmonizer:entity/crested_sentinel/animation/range/tick
 #||        @ch_harmonizer:entity/crested_sentinel/animation/stun/play
 #||        @ch_harmonizer:entity/crested_sentinel/animation/stun/tick
 #||

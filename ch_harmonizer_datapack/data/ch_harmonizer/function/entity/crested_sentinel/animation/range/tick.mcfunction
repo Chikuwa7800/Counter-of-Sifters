@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/crested_sentinel/animation/scratch/tick
+#|| @ch_harmonizer:entity/crested_sentinel/animation/range/tick
 #||
 #||    # function
 #||        @ch_harmonizer:entity/crested_sentinel/tick

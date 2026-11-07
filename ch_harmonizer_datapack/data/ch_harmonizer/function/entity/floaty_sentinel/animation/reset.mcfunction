@@ -2,13 +2,15 @@
 #|| @ch_harmonizer:entity/floaty_sentinel/animation/reset
 #||
 #||    # function
-#||        @ch_custom_entity:entity/death
 #||        @ch_harmonizer:entity/floaty_sentinel/animation/buff/tick
 #||        @ch_harmonizer:entity/floaty_sentinel/animation/death/play
-#||        @ch_harmonizer:entity/floaty_sentinel/animation/gravity_slam/tick
 #||        @ch_harmonizer:entity/floaty_sentinel/animation/move/end
 #||        @ch_harmonizer:entity/floaty_sentinel/animation/move/play
-#||        @ch_harmonizer:entity/floaty_sentinel/animation/roar/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/stun/play
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/stun/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/end_play
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/play
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/tick
 #||        @ch_harmonizer:entity/floaty_sentinel/animation/swipe/tick
 #||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/find_target
 #||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/start

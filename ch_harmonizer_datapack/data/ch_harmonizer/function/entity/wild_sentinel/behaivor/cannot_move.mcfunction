@@ -3,6 +3,7 @@
 #||
 #||    # function
 #||        @ch_harmonizer:entity/wild_sentinel/animation/death/play
+#||        @ch_harmonizer:entity/wild_sentinel/animation/scratch/tick
 #||        @ch_harmonizer:entity/wild_sentinel/animation/stun/play
 #||        @ch_harmonizer:entity/wild_sentinel/behaivor/main
 #||

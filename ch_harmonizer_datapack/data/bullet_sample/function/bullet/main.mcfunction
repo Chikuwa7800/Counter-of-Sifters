@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/main
+#||
+#||    # function
+#||        @bullet_sample:tick
+#||
+#|| ------ End ------ ||#
 ## 弾丸メイン処理
  # スコア増加
   scoreboard players add @s bullet.bullet.tick 1

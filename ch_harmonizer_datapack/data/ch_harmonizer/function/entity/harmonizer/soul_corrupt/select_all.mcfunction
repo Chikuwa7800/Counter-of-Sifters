@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/select_all
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/about_spawn/type/supreme
+#||
+#|| ------ End ------ ||#
 function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/fire
 function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/ice
 function ch_harmonizer:entity/harmonizer/soul_corrupt/apply/lightning

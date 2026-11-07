@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:player/tame/success/main
+#||
+#||    # function
+#||        @ch_harmonizer:player/tame/random
+#||
+#|| ------ End ------ ||#
 particle heart ~ ~1 ~ 1 1 1 0 20 force
 playsound ch_harmonizer:entity.harmonizer.eat hostile @a ~ ~ ~ 1 1.5
 tag @s add ch_harmonizer.root.has_owner

@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/baby_sentinel/animation/scratch/damage
+#|| @ch_harmonizer:entity/baby_sentinel/animation/bite/damage
 #||
 #||    # function
-#||        @ch_harmonizer:entity/baby_sentinel/animation/scratch/tick
+#||        @ch_harmonizer:entity/baby_sentinel/animation/bite/tick
 #||
 #|| ------ End ------ ||#
 ## ダメージ判定

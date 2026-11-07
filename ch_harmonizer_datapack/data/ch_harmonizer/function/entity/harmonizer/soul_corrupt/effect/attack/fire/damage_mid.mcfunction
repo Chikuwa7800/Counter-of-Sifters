@@ -1,1 +1,8 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/fire/damage_mid
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/fire/play
+#||
+#|| ------ End ------ ||#
 $damage @s 13 ch_harmonizer:soul_corrupt/fire by @n[tag=ch_sentinels.collision,scores={eii.entity_id=$(id)}]

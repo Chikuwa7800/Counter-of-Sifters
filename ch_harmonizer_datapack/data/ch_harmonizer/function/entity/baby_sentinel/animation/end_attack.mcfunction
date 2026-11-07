@@ -2,12 +2,7 @@
 #|| @ch_harmonizer:entity/baby_sentinel/animation/end_attack
 #||
 #||    # function
-#||        @ch_harmonizer:entity/baby_sentinel/animation/backstep/tick
-#||        @ch_harmonizer:entity/baby_sentinel/animation/bite_left/tick
-#||        @ch_harmonizer:entity/baby_sentinel/animation/bite_right/tick
-#||        @ch_harmonizer:entity/baby_sentinel/animation/scratch/tick
-#||        @ch_harmonizer:entity/baby_sentinel/animation/stun/play
-#||        @ch_harmonizer:entity/baby_sentinel/animation/stun/tick
+#||        @ch_harmonizer:entity/baby_sentinel/animation/bite/tick
 #||
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/baby_sentinel/behaivor/can_move

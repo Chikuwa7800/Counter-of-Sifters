@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:complex_particle/gravity/tick
+#||
+#||    # function
+#||        @ch_harmonizer:complex_particle/tick
+#||
+#|| ------ End ------ ||#
 #タイマー設定
   execute unless entity @s[scores={ch_harmonizer.complex_particles.tick=0..}] run scoreboard players set @s ch_harmonizer.complex_particles.tick 0
 

@@ -2,7 +2,7 @@
 #|| @ch_harmonizer:entity/groobler_sentinel/summon/init_collision
 #||
 #||    # function
-#||        @z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/custom_locator_collision_entity
+#||        @z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/custom_locator_collision
 #||
 #|| ------ End ------ ||#
 data merge entity @s {Silent:1b,NoAI:1b,PersistenceRequired:1b,attributes:[{id:"minecraft:scale",base:1.35},{id:"max_health",base:1000}],active_effects:[{id:"minecraft:invisibility",amplifier:0,duration:-1,show_particles:0b,show_icon:0b,ambient:0b}],Health:1000f,DeathTime:19,drop_chances:{saddle:0}}

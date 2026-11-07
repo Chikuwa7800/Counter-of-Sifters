@@ -2,7 +2,7 @@
 #|| @ch_harmonizer:entity/floaty_sentinel/animation/buff/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/special
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/random_root
 #||
 #|| ------ End ------ ||#
 

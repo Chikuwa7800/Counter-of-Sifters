@@ -1,3 +1,7 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/buff/spike
+#||
+#|| ------ End ------ ||#
 execute rotated 0 0 positioned ^ ^ ^1 run particle end_rod ~ ~ ~ ^ ^ ^100000 0.000005 0 force
 execute rotated 14.4 0 positioned ^ ^ ^1 run particle end_rod ~ ~ ~ ^ ^ ^100000 0.000005 0 force
 execute rotated 28.8 0 positioned ^ ^ ^1 run particle end_rod ~ ~ ~ ^ ^ ^100000 0.000005 0 force

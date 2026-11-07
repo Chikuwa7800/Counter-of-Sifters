@@ -1,3 +1,13 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:set_entity_id
+#||
+#||    # function
+#||        @ch_custom_entity:entity/set_entity_id
+#||
+#||    # advancement
+#||        @bullet_sample:join_the_world
+#||
+#|| ------ End ------ ||#
 ## エンティティid
  # 注意：無改造では負荷軽減並びにバグ対策のためプレイヤーにのみエンティティidを付与しています。
  #      他のエンティティにエンティティidを付与したい際は、

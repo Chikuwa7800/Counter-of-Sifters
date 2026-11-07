@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/particle
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_leech/tick
+#||
+#|| ------ End ------ ||#
 $execute store result entity @s data."leech"."start"."start_x" float 1 run data get entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] Pos[0] 1
 $execute store result entity @s data."leech"."start"."start_y" float 1 run data get entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] Pos[1] 1
 $execute store result entity @s data."leech"."start"."start_z" float 1 run data get entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] Pos[2] 1

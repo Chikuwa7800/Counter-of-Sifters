@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/groobler_sentinel/animation/scratch/play
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/play
 #||
 #||    # function
 #||        @ch_harmonizer:entity/groobler_sentinel/behaivor/main

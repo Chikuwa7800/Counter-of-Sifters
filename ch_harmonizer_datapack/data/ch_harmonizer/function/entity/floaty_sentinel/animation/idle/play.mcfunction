@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/idle/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/idle/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/tick
 #||
 #|| ------ End ------ ||#
 

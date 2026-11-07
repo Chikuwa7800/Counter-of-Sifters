@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/prep
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
+#||
+#|| ------ End ------ ||#
 playsound ch_harmonizer:entity.harmonizer.soul_corrupted.reverse hostile @a ~ ~ ~ 2 1
 summon marker ~ ~ ~ {Tags:["ch_harmonizer.motion_marker"]}
 execute if entity @s[type=#minecraft:arrows] run return run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/arrow

@@ -21,3 +21,4 @@ $team join ch_harmonizer.harmonizer.$(id) @s
 tag @s add ch_harmonizer.collision
 $tag @s add ch_harmonizer.collision.$(id)
 tag @s add ch_sentinels.collision
+tag @s add ch_harmonizer.root.untamed

@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/baby_sentinel/animation/scratch/play
+#|| @ch_harmonizer:entity/baby_sentinel/animation/bite/play
 #||
 #||    # function
 #||        @ch_harmonizer:entity/baby_sentinel/behaivor/main

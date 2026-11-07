@@ -1,9 +1,10 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/targeting
+#|| @ch_harmonizer:entity/floaty_sentinel/behaivor/targeting
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/find_target
-#||        @ch_harmonizer:entity/harmonizer/behaivor/set_target
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/find_target
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/find_target_by_attack
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/set_target
 #||
 #|| ------ End ------ ||#
 ## ターゲットタグなど

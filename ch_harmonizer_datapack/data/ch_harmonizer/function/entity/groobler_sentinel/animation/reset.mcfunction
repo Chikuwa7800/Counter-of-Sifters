@@ -4,8 +4,11 @@
 #||    # function
 #||        @ch_harmonizer:entity/groobler_sentinel/animation/death/play
 #||        @ch_harmonizer:entity/groobler_sentinel/animation/end_attack
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/play
 #||        @ch_harmonizer:entity/groobler_sentinel/animation/idle_hostile/play
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/strike/play
 #||        @ch_harmonizer:entity/groobler_sentinel/behaivor/idle/find_target
+#||        @ch_harmonizer:entity/groobler_sentinel/behaivor/idle/find_target_by_attack
 #||        @ch_harmonizer:entity/groobler_sentinel/behaivor/idle/start
 #||
 #|| ------ End ------ ||#

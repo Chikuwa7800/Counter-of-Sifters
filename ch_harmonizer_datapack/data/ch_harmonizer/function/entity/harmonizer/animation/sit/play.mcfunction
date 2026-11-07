@@ -1,8 +1,9 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/stun/play
+#|| @ch_harmonizer:entity/harmonizer/animation/sit/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/hurt
+#||        @ch_harmonizer:entity/harmonizer/has_owner
+#||        @ch_harmonizer:player/tame/success/main
 #||
 #|| ------ End ------ ||#
 

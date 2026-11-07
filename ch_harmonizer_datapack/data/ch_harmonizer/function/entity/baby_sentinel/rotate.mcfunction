@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/wild_sentinel/rotate
+#|| @ch_harmonizer:entity/baby_sentinel/rotate
 #||
 #||    # function
-#||        @ch_harmonizer:entity/wild_sentinel/tick
+#||        @ch_harmonizer:entity/baby_sentinel/tick
 #||
 #|| ------ End ------ ||#
 execute unless entity @s[tag=!ch_harmonizer.root.animation.bite,tag=!ch_custom_entity.death] run return fail

@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/groobler_sentinel/animation/scratch/tick
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/tick
 #||
 #||    # function
 #||        @ch_harmonizer:entity/groobler_sentinel/tick

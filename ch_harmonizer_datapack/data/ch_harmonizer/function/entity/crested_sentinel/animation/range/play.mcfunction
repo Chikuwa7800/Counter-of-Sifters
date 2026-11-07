@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/crested_sentinel/animation/scratch/play
+#|| @ch_harmonizer:entity/crested_sentinel/animation/range/play
 #||
 #||    # function
 #||        @ch_harmonizer:entity/crested_sentinel/behaivor/main

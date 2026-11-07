@@ -1,3 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/roar/summon
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/about_spawn/check_can_spawn
+#||        @ch_harmonizer:entity/harmonizer/animation/roar/tick
+#||
+#|| ------ End ------ ||#
 execute store result score @s ch_harmonizer.random run random value 1..2
 function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"wild_sentinel"}
 execute if score @s ch_harmonizer.random matches 1 run function ch_harmonizer:entity/harmonizer/animation/roar/summon_prep {"summon_entity":"wild_sentinel"}

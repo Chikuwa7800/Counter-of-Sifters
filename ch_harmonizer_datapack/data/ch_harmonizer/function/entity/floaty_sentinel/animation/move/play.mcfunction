@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/move/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/attack
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/random_root
 #||
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/floaty_sentinel/animation/reset

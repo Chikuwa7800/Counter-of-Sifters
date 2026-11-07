@@ -2,9 +2,14 @@
 #|| @entity_id:_set_id
 #||
 #||    # function
+#||        @ch_custom_entity:entity/set_entity_id
+#||        @ch_harmonizer:entity/baby_sentinel/behaivor/targeting
+#||        @ch_harmonizer:entity/crested_sentinel/behaivor/targeting
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/targeting
+#||        @ch_harmonizer:entity/groobler_sentinel/behaivor/targeting
+#||        @ch_harmonizer:entity/harmonizer/behaivor/targeting
+#||        @ch_harmonizer:entity/wild_sentinel/behaivor/targeting
 #||        @entity_id:_set_id
-#||        @z_ch_harmonizer_model:harmonizer/summon
-#||        @z_ch_harmonizer_model:wild_sentinel/summon
 #||
 #||    # advancement
 #||        @ch_harmonizer:join

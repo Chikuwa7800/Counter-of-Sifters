@@ -2,10 +2,8 @@
 #|| @ch_harmonizer:entity/groobler_sentinel/animation/end_attack
 #||
 #||    # function
-#||        @ch_harmonizer:entity/groobler_sentinel/animation/backstep/tick
-#||        @ch_harmonizer:entity/groobler_sentinel/animation/bite_left/tick
-#||        @ch_harmonizer:entity/groobler_sentinel/animation/bite_right/tick
-#||        @ch_harmonizer:entity/groobler_sentinel/animation/scratch/tick
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/tick
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/strike/tick
 #||        @ch_harmonizer:entity/groobler_sentinel/animation/stun/play
 #||        @ch_harmonizer:entity/groobler_sentinel/animation/stun/tick
 #||

@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/despawn
+#|| @ch_harmonizer:entity/floaty_sentinel/despawn
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/tick
 #||
 #|| ------ End ------ ||#
 execute if entity @a[distance=..30] run scoreboard players reset @s ch_harmonizer.despawn

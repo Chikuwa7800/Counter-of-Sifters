@@ -1,8 +1,9 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/idle/play
+#|| @ch_harmonizer:entity/harmonizer/animation/sit/end_play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
+#||        @ch_harmonizer:entity/harmonizer/behaivor/idle/find_target_by_attack
+#||        @ch_harmonizer:entity/harmonizer/has_owner
 #||
 #|| ------ End ------ ||#
 

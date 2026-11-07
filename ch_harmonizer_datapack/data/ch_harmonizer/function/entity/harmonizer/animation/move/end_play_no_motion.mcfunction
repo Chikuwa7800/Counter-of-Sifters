@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/end_play
+#|| @ch_harmonizer:entity/harmonizer/animation/move/end_play_no_motion
 #||
 #||    # function
 #||        @ch_harmonizer:entity/harmonizer/animation/move/tick

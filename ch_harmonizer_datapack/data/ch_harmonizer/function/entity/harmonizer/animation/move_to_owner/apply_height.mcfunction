@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/apply_height
+#|| @ch_harmonizer:entity/harmonizer/animation/move_to_owner/apply_height
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/move/match_height
+#||        @ch_harmonizer:entity/harmonizer/animation/move_to_owner/match_height
 #||
 #|| ------ End ------ ||#
 execute if score @s ch_harmonizer.height.own = @s ch_harmonizer.height.target run return run data modify entity @s data."move_to_owner"."height" set value 0

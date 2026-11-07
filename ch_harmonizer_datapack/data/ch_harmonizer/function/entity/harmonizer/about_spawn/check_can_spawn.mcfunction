@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/about_spawn/check_can_spawn
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/about_spawn/set_position
+#||
+#|| ------ End ------ ||#
 $execute positioned ~$(pos_x) ~ ~$(pos_z) positioned over ocean_floor if block ~ ~ ~ #ch_harmonizer:cannot_spawn run return run kill @e[type=marker,tag=ch_harmonizer.summon.harmonizer,limit=1]
 $execute positioned ~$(pos_x) ~ ~$(pos_z) positioned over ocean_floor if entity @e[type=villager,distance=..30] run return run kill @e[type=marker,tag=ch_harmonizer.summon.harmonizer,limit=1]
 $execute positioned ~$(pos_x) ~ ~$(pos_z) positioned over ocean_floor if entity @e[distance=..0.01] run return run kill @e[type=marker,tag=ch_harmonizer.summon.harmonizer,limit=1]

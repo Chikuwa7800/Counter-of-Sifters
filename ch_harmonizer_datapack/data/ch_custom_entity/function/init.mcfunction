@@ -10,5 +10,6 @@ $data merge entity @s {data:{"max_health":"$(max_health)","first_health":"$(heal
 $scoreboard players set @s ch_custom_entity.health.max $(max_health)
 $scoreboard players set @s ch_custom_entity.health.now $(health)
 tag @s add ch_custom_entity.root
-$tag @s add $(tags)
+$tag @s add $(tag0)
+$tag @s add $(tag1)
 $execute as @e[tag=$(collision_tag)] if score @s eii.entity_id = @n[tag=$(root_tag)] eii.entity_id run tag @s add ch_custom_entity.collision

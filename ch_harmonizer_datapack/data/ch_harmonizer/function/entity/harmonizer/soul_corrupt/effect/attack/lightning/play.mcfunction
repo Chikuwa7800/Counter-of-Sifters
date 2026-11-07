@@ -1,3 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/gravity_slam/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/swipe/tick
+#||
+#|| ------ End ------ ||#
 playsound ch_harmonizer:entity.harmonizer.soul_corrupted.lightning hostile @a ~ ~ ~ 2 1
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start
 function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/lightning/bolt/start

@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/buff/start_play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/buff/start_play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/buff/play
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/buff/play
 #||
 #|| ------ End ------ ||#
 function z_ch_harmonizer_model:floaty_sentinel/animations/pause_all

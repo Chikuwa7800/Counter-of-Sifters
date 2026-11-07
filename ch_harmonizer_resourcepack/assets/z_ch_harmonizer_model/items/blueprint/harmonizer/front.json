@@ -15,10 +15,10 @@
 				}
 			},
 			{
-				"when": "soul_corapted",
+				"when": "soul_corrupted",
 				"model": {
 					"type": "minecraft:model",
-					"model": "z_ch_harmonizer_model:blueprint/harmonizer/front/aj_model_slot/soul_corapted",
+					"model": "z_ch_harmonizer_model:blueprint/harmonizer/front/aj_model_slot/soul_corrupted",
 					"tints": [
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
@@ -29,6 +29,16 @@
 				"model": {
 					"type": "minecraft:model",
 					"model": "z_ch_harmonizer_model:blueprint/harmonizer/front/aj_model_slot/hurt",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "soul_corrupted_hurt",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/harmonizer/front/aj_model_slot/soul_corrupted_hurt",
 					"tints": [
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]

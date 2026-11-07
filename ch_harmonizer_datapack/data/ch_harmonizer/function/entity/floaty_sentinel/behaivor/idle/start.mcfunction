@@ -1,9 +1,9 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/idle/start
+#|| @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/start
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/set_target
-#||        @ch_harmonizer:entity/harmonizer/_1_summon
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/set_target
+#||        @ch_harmonizer:entity/floaty_sentinel/_1_summon
 #||
 #|| ------ End ------ ||#
 execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail

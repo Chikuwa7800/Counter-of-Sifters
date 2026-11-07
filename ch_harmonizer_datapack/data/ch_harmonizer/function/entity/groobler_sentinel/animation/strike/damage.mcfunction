@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/groobler_sentinel/animation/scratch/damage
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/strike/damage
 #||
 #||    # function
-#||        @ch_harmonizer:entity/groobler_sentinel/animation/scratch/tick
+#||        @ch_harmonizer:entity/groobler_sentinel/animation/strike/tick
 #||
 #|| ------ End ------ ||#
 ## ダメージ判定

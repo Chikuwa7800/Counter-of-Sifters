@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/buff/decide_pos_of_buff_absorb_dot
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/buff/tick
+#||
+#|| ------ End ------ ||#
 $execute store result entity @s data."buff"."start"."start_y" float 1 run compute entity @s float {type:"sub",left:$(y),right:4}
 execute store result entity @s data."buff"."start"."start_x" float 1 run data get entity @s Pos[0] 1
 execute store result entity @s data."buff"."start"."start_z" float 1 run data get entity @s Pos[2] 1

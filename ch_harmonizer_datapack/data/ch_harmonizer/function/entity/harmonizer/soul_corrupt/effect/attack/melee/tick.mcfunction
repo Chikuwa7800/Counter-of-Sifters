@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/tick
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/tick
+#||
+#|| ------ End ------ ||#
 scoreboard players add @s bullet.10 1
 execute if score @s bullet.10 matches 1 rotated ~36 ~ positioned ~ ~1.5 ~ run particle sweep_attack ^ ^ ^4 0.05 0.05 0.05 0 3 force
 execute if score @s bullet.10 matches 1 rotated ~36 ~ positioned ~ ~1.5 ~ run particle gust ^ ^ ^4 0.05 0.05 0.05 0 3 force

@@ -3,7 +3,6 @@
 #||
 #||    # function
 #||        @ch_harmonizer:entity/baby_sentinel/animation/death/play
-#||        @ch_harmonizer:entity/baby_sentinel/animation/stun/play
 #||        @ch_harmonizer:entity/baby_sentinel/behaivor/main
 #||
 #|| ------ End ------ ||#

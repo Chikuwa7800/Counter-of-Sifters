@@ -1,5 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/swipe/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/swipe/play
+#||
+#||    # function
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/move/end
 #||
 #|| ------ End ------ ||#
 

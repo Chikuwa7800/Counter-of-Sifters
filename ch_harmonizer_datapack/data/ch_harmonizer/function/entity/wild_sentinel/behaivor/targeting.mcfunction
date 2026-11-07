@@ -3,6 +3,7 @@
 #||
 #||    # function
 #||        @ch_harmonizer:entity/wild_sentinel/behaivor/idle/find_target
+#||        @ch_harmonizer:entity/wild_sentinel/behaivor/idle/find_target_by_attack
 #||        @ch_harmonizer:entity/wild_sentinel/behaivor/set_target
 #||
 #|| ------ End ------ ||#

@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/move
+#||
+#||    # function
+#||        @bullet_sample:bullet/main
+#||
+#|| ------ End ------ ||#
 ## 弾丸移動
  # 次の移動先が読み込み範囲外なら消去
   execute unless loaded ^ ^ ^0.5 run function bullet_sample:bullet/hit_to_ground

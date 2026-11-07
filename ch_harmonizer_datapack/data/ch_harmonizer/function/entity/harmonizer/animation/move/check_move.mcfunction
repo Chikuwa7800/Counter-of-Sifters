@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/animation/move/check_move
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/move/movement
+#||
+#|| ------ End ------ ||#
 #予測で行ける？
     $execute at @s positioned ^ ^ ^2.25 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \

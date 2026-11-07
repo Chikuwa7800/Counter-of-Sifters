@@ -5,6 +5,8 @@
 
 function ch_harmonizer:entity/groobler_sentinel/despawn
 
+execute if entity @s[tag=ch_harmonizer.root.hurt_flash] run function ch_harmonizer:hurt_flash/tick with entity @s data
+
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/groobler_sentinel/animation/death/tick
 
 function ch_harmonizer:entity/groobler_sentinel/check_death with entity @s data

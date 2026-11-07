@@ -1,3 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/about_spawn/set_position
+#||
+#||    # function
+#||        @ch_harmonizer:tick
+#||        @ch_harmonizer:try_summon
+#||
+#|| ------ End ------ ||#
 scoreboard players set $ch_harmonizer.tick.minutes ch_harmonizer.amount 0
 execute unless dimension overworld run return fail
 execute store result score $ch_harmonizer.summon.check_system ch_harmonizer.amount run difficulty

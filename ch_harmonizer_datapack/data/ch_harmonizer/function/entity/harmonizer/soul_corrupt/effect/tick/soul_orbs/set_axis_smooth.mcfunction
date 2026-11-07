@@ -1,15 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/set_axis_smooth
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/set_axis_smooth
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/roar/tick
-#||        @ch_harmonizer:entity/harmonizer/animation/swipe/tick
-#||        @ch_harmonizer:entity/harmonizer/behaivor/set_axis_smooth
-#||        @ch_harmonizer:entity/wild_sentinel/animation/backstep/tick
-#||        @ch_harmonizer:entity/wild_sentinel/animation/bite_left/tick
-#||        @ch_harmonizer:entity/wild_sentinel/animation/bite_right/tick
-#||        @ch_harmonizer:entity/wild_sentinel/animation/scratch/tick
-#||        @ch_harmonizer:entity/wild_sentinel/rotate
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/tick
 #||
 #|| ------ End ------ ||#
 ##滑らかなホーミング

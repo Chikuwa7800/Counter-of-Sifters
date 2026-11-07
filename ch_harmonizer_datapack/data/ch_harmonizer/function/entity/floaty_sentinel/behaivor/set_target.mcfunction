@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/set_target
+#|| @ch_harmonizer:entity/floaty_sentinel/behaivor/set_target
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/random_root
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/random_root
 #||
 #|| ------ End ------ ||#
 ## ターゲット選択

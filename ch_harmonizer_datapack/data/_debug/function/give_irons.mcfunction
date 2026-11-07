@@ -1,3 +1,7 @@
+#|| --- CrossRefs --- ||#
+#|| @_debug:give_irons
+#||
+#|| ------ End ------ ||#
 item replace entity @s armor.head with iron_helmet[unbreakable={}] 1
 item replace entity @s armor.chest with iron_chestplate[unbreakable={}] 1
 item replace entity @s armor.legs with iron_leggings[unbreakable={}] 1

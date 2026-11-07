@@ -2,6 +2,7 @@
 #|| @ch_harmonizer:entity/wild_sentinel/animation/death/remove
 #||
 #||    # function
+#||        @ch_harmonizer:entity/crested_sentinel/animation/death/tick
 #||        @ch_harmonizer:entity/wild_sentinel/animation/death/tick
 #||
 #|| ------ End ------ ||#

@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:complex_particle/blur/tick
+#||
+#||    # function
+#||        @ch_harmonizer:player_tick
+#||
+#|| ------ End ------ ||#
  #タイマーを動かす
   scoreboard players add @s ch_harmonizer.complex_particles.tick 1
 

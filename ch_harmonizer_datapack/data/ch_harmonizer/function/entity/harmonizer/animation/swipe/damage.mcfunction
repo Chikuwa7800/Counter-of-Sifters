@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/scratch/damage
+#|| @ch_harmonizer:entity/harmonizer/animation/swipe/damage
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/scratch/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/swipe/tick
 #||
 #|| ------ End ------ ||#
 ## ダメージ判定

@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:item/lift_wand/use
+#||
+#||    # function
+#||        @ch_harmonizer:player_tick
+#||
+#|| ------ End ------ ||#
 execute if score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if predicate ch_harmonizer:has_lift_wand_ready run function ch_harmonizer:item/lift_wand/cannot_use/check
 execute if score @s ch_harmonizer.player.cooldown_lift_wand matches ..0 if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
 

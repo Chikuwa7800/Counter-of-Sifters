@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/death/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/death/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/check_death
+#||        @ch_harmonizer:entity/floaty_sentinel/check_death
 #||
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/floaty_sentinel/animation/reset

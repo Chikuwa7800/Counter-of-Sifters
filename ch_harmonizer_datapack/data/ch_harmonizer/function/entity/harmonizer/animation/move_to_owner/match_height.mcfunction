@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/match_height
+#|| @ch_harmonizer:entity/harmonizer/animation/move_to_owner/match_height
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/move/movement
+#||        @ch_harmonizer:entity/harmonizer/animation/move_to_owner/movement
 #||
 #|| ------ End ------ ||#
 execute store result score @s ch_harmonizer.height.own run data get entity @s Pos[1] 100

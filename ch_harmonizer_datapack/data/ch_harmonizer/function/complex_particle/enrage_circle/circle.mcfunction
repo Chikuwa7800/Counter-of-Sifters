@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:complex_particle/enrage_circle/circle
+#||
+#||    # function
+#||        @ch_harmonizer:complex_particle/enrage_circle/play
+#||
+#|| ------ End ------ ||#
 $execute rotated ~0 0 positioned ^ ^ ^1 run particle $(particle) ~ ~ ~ ^ ^ ^100000 0.000$(speed) 0 force
 
 $execute rotated ~7.2 0 positioned ^ ^ ^1 run particle $(particle) ~ ~ ~ ^ ^ ^100000 0.000$(speed) 0 force

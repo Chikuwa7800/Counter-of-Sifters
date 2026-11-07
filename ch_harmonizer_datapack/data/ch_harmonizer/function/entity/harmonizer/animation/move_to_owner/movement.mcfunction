@@ -1,9 +1,9 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/move/movement
+#|| @ch_harmonizer:entity/harmonizer/animation/move_to_owner/movement
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/animation/move/movement
-#||        @ch_harmonizer:entity/harmonizer/animation/move/tick
+#||        @ch_harmonizer:entity/harmonizer/animation/move_to_owner/movement
+#||        @ch_harmonizer:entity/harmonizer/animation/move_to_owner/tick
 #||
 #|| ------ End ------ ||#
 ## 移動

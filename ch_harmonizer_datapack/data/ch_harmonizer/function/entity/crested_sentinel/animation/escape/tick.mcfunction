@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/crested_sentinel/animation/backstep/tick
+#|| @ch_harmonizer:entity/crested_sentinel/animation/escape/tick
 #||
 #||    # function
 #||        @ch_harmonizer:entity/crested_sentinel/tick

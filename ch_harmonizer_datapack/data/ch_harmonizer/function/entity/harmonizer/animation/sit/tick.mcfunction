@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/groobler_sentinel/animation/stun/tick
+#|| @ch_harmonizer:entity/harmonizer/animation/sit/tick
 #||
 #||    # function
-#||        @ch_harmonizer:entity/groobler_sentinel/tick
+#||        @ch_harmonizer:entity/harmonizer/tick
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s[tag=!ch_harmonizer.root.animation.sit_loop] ch_custom_entity.animation.tick 1

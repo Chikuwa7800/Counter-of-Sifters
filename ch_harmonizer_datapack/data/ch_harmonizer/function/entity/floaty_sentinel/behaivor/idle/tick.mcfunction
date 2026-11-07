@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/behaivor/idle/tick
+#|| @ch_harmonizer:entity/floaty_sentinel/behaivor/idle/tick
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/tick
 #||
 #|| ------ End ------ ||#
 ## アイドル状態

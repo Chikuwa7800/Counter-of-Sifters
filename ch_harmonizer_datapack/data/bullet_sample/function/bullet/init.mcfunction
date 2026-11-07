@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/init
+#||
+#||    # function
+#||        @bullet_sample:bullet/summon
+#||
+#|| ------ End ------ ||#
 ## 状態決め
  # 識別タグ付け
   tag @s add bullet.bullet

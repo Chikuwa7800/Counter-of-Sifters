@@ -1,3 +1,12 @@
+#|| --- CrossRefs --- ||#
+#|| @bullet_sample:bullet/hit_to_ground
+#||
+#||    # function
+#||        @bullet_sample:bullet/check_hit
+#||        @bullet_sample:bullet/main
+#||        @bullet_sample:bullet/move
+#||
+#|| ------ End ------ ||#
 ## 弾が地面に当たったり
  # tag
   tag @s add bullet.bullet.hitted

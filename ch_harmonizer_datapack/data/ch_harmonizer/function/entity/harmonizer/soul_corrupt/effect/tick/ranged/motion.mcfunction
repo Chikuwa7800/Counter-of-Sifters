@@ -1,3 +1,17 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/motion
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/arrow
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/fireball
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/firework_rocket
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/others
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/potions
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/small_fireball
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/reflect/wither_skull
+#||        @ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_suppression/reflect
+#||
+#|| ------ End ------ ||#
 tag @s add ch_harmonizer.counterd_arrow
 
 execute store result score @s ch_harmonizer.motion_x1 run data get entity @s Pos[0] 1000

@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/glob_tick
+#||
+#||    # function
+#||        @ch_harmonizer:tick
+#||
+#|| ------ End ------ ||#
 execute unless entity @s[tag=ch_groobler_sentinel.glob_lob.on_ground] run return run function ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/glob_non_ground with entity @s data
 scoreboard players add @s ch_custom_entity.animation.tick 1
 execute if score @s ch_custom_entity.animation.tick matches 1 run data merge entity @s {brightness:{block:0,sky:5}}

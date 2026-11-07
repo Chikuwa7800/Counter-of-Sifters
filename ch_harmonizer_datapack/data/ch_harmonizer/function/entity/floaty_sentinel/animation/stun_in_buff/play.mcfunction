@@ -1,8 +1,9 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:entity/harmonizer/animation/stun/play
+#|| @ch_harmonizer:entity/floaty_sentinel/animation/stun_in_buff/play
 #||
 #||    # function
-#||        @ch_harmonizer:entity/harmonizer/behaivor/hurt
+#||        @ch_harmonizer:entity/floaty_sentinel/animation/buff/tick
+#||        @ch_harmonizer:entity/floaty_sentinel/behaivor/hurt
 #||
 #|| ------ End ------ ||#
 function z_ch_harmonizer_model:floaty_sentinel/variants/default/apply
