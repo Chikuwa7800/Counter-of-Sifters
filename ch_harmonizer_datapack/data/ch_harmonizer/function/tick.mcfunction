@@ -19,6 +19,10 @@ execute as @e[type=area_effect_cloud,tag=ch_groobler_sentinel.glob.area_effect] 
 
 execute store result score $ch_harmonizer.number.sifters ch_harmonizer.amount if entity @e[tag=ch_harmonizer.sifters_without_harmonizer]
 execute store result score $ch_harmonizer.number.players ch_harmonizer.amount if entity @a[predicate=ch_harmonizer:not_invulnerable]
+execute store result score $ch_harmonizer.number.hostile_harmonziers ch_harmonizer.amount if entity @e[tag=z_ch_harmonizer_model.harmonizer.root,tag=!ch_harmonizer.root.has_owner]
+execute store result score $ch_harmonizer.gamerule.spawn_mobs ch_harmonizer.amount run gamerule spawn_mobs
+execute store result score $ch_harmonizer.gamerule.spawn_monsters ch_harmonizer.amount run gamerule spawn_monsters
+execute store result score $ch_harmonizer.difficulty ch_harmonizer.amount run difficulty
 execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 
 execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick

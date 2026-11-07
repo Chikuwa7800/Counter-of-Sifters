@@ -6,7 +6,7 @@
  # 音
   playsound ch_harmonizer:entity.harmonizer.hurt hostile @a ~ ~ ~ 2 1
  # 見た目
-  function ch_harmonizer:hurt_flash/play with entity @s data
+  execute unless score @s ch_custom_entity.health.now matches ..0 run function ch_harmonizer:hurt_flash/play with entity @s data
 
  # ターゲット再設定
   $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,type=!#bullet_sample:cannot_hurt_entities,distance=..48] as @n[tag=ch_custom_entity.root,tag=!ch_harmonizer.root.has_permanent_target] if score @s eii.entity_id matches $(id) run function ch_harmonizer:entity/harmonizer/behaivor/idle/find_target_by_attack with entity @s data

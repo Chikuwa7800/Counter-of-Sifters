@@ -5,7 +5,7 @@
 #||        @ch_harmonizer:entity/harmonizer/tick
 #||
 #|| ------ End ------ ||#
-d
+
 scoreboard players add @s ch_custom_entity.animation.tick 1
 execute if score @s ch_custom_entity.animation.tick matches 0 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 2 1
 execute if score @s ch_custom_entity.animation.tick matches 6 run playsound ch_harmonizer:entity.harmonizer.swipe.prep.foley hostile @a ~ ~ ~ 2 1

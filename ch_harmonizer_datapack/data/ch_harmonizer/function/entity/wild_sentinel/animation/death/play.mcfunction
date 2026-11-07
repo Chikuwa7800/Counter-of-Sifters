@@ -8,6 +8,7 @@
 function ch_harmonizer:entity/wild_sentinel/animation/reset
 
 function z_ch_harmonizer_model:wild_sentinel/variants/default/apply
+$function $(model)/variants/hurt/apply
 function z_ch_harmonizer_model:wild_sentinel/animations/death/play
 function ch_harmonizer:entity/wild_sentinel/behaivor/cannot_move
 tag @s add ch_harmonizer.root.animation.death

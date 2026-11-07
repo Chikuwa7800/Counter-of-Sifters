@@ -9,6 +9,7 @@ function ch_harmonizer:entity/floaty_sentinel/animation/reset
 
 
 function z_ch_harmonizer_model:floaty_sentinel/variants/default/apply
+$function $(model)/variants/hurt/apply
 function z_ch_harmonizer_model:floaty_sentinel/animations/death/play
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death

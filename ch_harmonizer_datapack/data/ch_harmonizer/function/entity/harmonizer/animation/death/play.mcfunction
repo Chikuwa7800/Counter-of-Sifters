@@ -9,6 +9,8 @@ function ch_harmonizer:entity/harmonizer/animation/reset
 
 
 function z_ch_harmonizer_model:harmonizer/variants/default/apply
+$execute unless entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run function $(model)/variants/hurt/apply
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run function z_ch_harmonizer_model:harmonizer/variants/hurt_soul_corrupt/apply
 function z_ch_harmonizer_model:harmonizer/animations/death/play
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death
