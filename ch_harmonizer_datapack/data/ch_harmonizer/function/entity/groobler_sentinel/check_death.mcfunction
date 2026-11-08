@@ -6,3 +6,4 @@
 #||
 #|| ------ End ------ ||#
 $execute unless entity @n[tag=ch_groobler_sentinel.collision,scores={eii.entity_id=$(id)}] run function ch_harmonizer:entity/groobler_sentinel/animation/death/play with entity @s data
+$execute unless entity @n[tag=ch_groobler_sentinel.ai,scores={eii.entity_id=$(id)}] run function ch_harmonizer:entity/groobler_sentinel/animation/death/play with entity @s data
