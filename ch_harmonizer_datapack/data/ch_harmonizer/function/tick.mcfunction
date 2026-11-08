@@ -36,3 +36,5 @@ execute as @e[type=#ch_harmonizer:can_be_tamed,tag=!ch_harmonizer.is_tamed] run 
 execute as @e[type=armor_stand,tag=ch_harmonizer.soul_protector.armor_stand] at @s rotated 0 0 run function ch_harmonizer:block/soul_protector/place
 
 execute as @e[type=item_display,tag=ch_harmonizer.soul_protector] at @s run function ch_harmonizer:block/soul_protector/tick
+
+execute as @e[tag=ch_custom_entity.collision] store result score @s ch_harmonizer.burn run data get entity @s Fire

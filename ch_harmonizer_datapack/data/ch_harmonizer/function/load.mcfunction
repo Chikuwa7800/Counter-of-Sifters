@@ -28,6 +28,7 @@ scoreboard objectives add ch_harmonizer.despawn.random dummy
 scoreboard objectives add ch_harmonizer.check_move dummy
 scoreboard objectives add ch_harmonizer.poise dummy
 scoreboard objectives add ch_harmonizer.check_distance dummy
+scoreboard objectives add ch_harmonizer.burn dummy
 
 scoreboard objectives add ch_harmonizer.attack.cooldown.1 dummy
 scoreboard objectives add ch_harmonizer.attack.cooldown.2 dummy
