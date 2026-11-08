@@ -1,0 +1,51 @@
+{
+    "type": "crafting_shaped",
+    "pattern": [
+        " #X",
+        " %#",
+        "%  "
+    ],
+    "key": {
+        "X": "echo_shard",
+        "#": "gold_ingot",
+        "%": "iron_ingot"
+    },
+    "category": "equipment",
+    "show_notification": true,
+    "result": {
+        "id": "clock",
+        "components": {
+            "item_name": {
+                "translate": "item.ch_harmonizer.lift_wand"
+            },
+            "lore": [
+                {
+                    "translate": "item.ch_harmonizer.lift_wand.lore0",
+                    "color": "gray",
+                    "italic": false
+                },
+                {
+                    "translate": "item.ch_harmonizer.lift_wand.lore1",
+                    "color": "gray",
+                    "italic": false
+                }
+            ],
+            "item_model": "ch_harmonizer:lift_wand",
+            "custom_data": {
+                "datapack": "ch_harmonizer",
+                "item": "lift_wand",
+                "condition": "ready"
+            },
+            "consumable": {
+                "animation": "trident",
+                "consume_seconds": 1000000000
+            },
+            "use_effects":{
+                "speed_multiplier": 0,
+                "can_sprint": false
+            },
+            "max_stack_size": 1
+        },
+        "count": 1
+    }
+}

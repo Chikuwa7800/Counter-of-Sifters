@@ -363,8 +363,7 @@
 				"assets/z_ch_harmonizer_model/models/blueprint/groobler_sentinel/tongue1/hurt_slot/hurt.json",
 				"assets/z_ch_harmonizer_model/textures/blueprint/groobler_sentinel/enraged.png",
 				"assets/z_ch_harmonizer_model/textures/blueprint/groobler_sentinel/hurt.png",
-				"assets/z_ch_harmonizer_model/textures/blueprint/groobler_sentinel/texture.png",
-				"assets/z_ch_harmonizer_model/textures/blueprint/groobler_sentinel/un_enraged.png"
+				"assets/z_ch_harmonizer_model/textures/blueprint/groobler_sentinel/texture.png"
 			]
 		},
 		"z_ch_harmonizer_model:harmonizer": {

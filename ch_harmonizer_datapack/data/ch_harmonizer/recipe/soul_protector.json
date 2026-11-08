@@ -1,0 +1,50 @@
+{
+    "type": "crafting_shaped",
+    "pattern": [
+        "###",
+        "#X#",
+        "%%%"
+    ],
+    "key": {
+        "X": "echo_shard",
+        "#": "stone",
+        "%": "stone_slab"
+    },
+    "category": "misc",
+    "show_notification": true,
+    "result": {
+        "id": "armor_stand",
+        "components": {
+            "item_name": {
+                "translate": "item.ch_harmonizer.soul_protector"
+            },
+            "lore": [
+                {
+                    "translate": "item.ch_harmonizer.soul_protector.lore0",
+                    "color": "gray",
+                    "italic": false
+                },
+                {
+                    "translate": "item.ch_harmonizer.soul_protector.lore1",
+                    "color": "gray",
+                    "italic": false
+                }
+            ],
+            "custom_data":{
+                "datapack": "ch_harmonizer",
+                "item": "soul_protector"
+            },
+            "entity_data":{
+                "id": "armor_stand",
+                "Small": true,
+                "Invisible": true,
+                "Invulnerable": true,
+                "NoGravity": true,
+                "Tags": ["ch_harmonizer.soul_protector.armor_stand"]
+            },
+            "item_model": "ch_harmonizer:soul_protector",
+            "max_stack_size": 64
+        },
+        "count": 1
+    }
+}

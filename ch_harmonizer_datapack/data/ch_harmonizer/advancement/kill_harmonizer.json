@@ -17,5 +17,11 @@
         "announce_to_chat": true,
         "show_toast": true
     },
-    "parent": "adventure/kill_a_mob"
+    "parent": "adventure/kill_a_mob",
+    "rewards": {
+        "recipes": [
+            "ch_harmonizer:soul_protector",
+            "ch_harmonizer:lift_wand"
+        ]
+    }
 }

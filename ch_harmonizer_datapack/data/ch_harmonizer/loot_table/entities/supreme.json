@@ -1,0 +1,381 @@
+{
+    "type": "entity",
+    "pools": [
+        {
+            "rolls": {
+                "type": "uniform",
+                "max": 2,
+                "min": 1
+            },
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "enchant_with_levels",
+                        "levels": {
+                            "type": "uniform",
+                            "max": 50,
+                            "min": 20
+                        },
+                        "options": "#on_random_loot"
+                    }
+                }
+            ]
+        },
+        {
+            "rolls": {
+                "type": "uniform",
+                "max": 2,
+                "min": 1
+            },
+            "bonus_rolls": {
+                "type": "uniform",
+                "max": 3,
+                "min": 0
+            },
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "bane_of_arthropods": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "blast_protection": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "breach": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "density": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "depth_strider": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "efficiency": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "feather_falling": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "fire_aspect": 3
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "fire_protection": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "fortune": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "frost_walker": 3
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "impaling": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "knockback": 3
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "looting": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "loyalty": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "luck_of_the_sea": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "lunge": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "lure": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "piercing": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "power": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "projectile_protection": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "protection": 5
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "punch": 3
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "quick_charge": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "respiration": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "riptide": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "sharpness": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "smite": 6
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "soul_speed": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "sweeping_edge": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "swift_sneak": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "thorns": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "unbreaking": 4
+                        }
+                    }
+                },
+                {
+                    "type": "item",
+                    "name": "book",
+                    "modifier": {
+                        "type": "set_enchantments",
+                        "enchantments": {
+                            "wind_burst": 4
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

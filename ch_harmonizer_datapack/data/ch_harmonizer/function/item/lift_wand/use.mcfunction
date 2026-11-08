@@ -5,8 +5,10 @@
 #||        @ch_harmonizer:player_tick
 #||
 #|| ------ End ------ ||#
+execute unless score @s ch_harmonizer.player.experience matches 160.. if predicate ch_harmonizer:has_lift_wand_ready run function ch_harmonizer:item/lift_wand/cannot_use/check
+execute if score @s ch_harmonizer.player.experience matches 160.. if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
 execute if score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if predicate ch_harmonizer:has_lift_wand_ready run function ch_harmonizer:item/lift_wand/cannot_use/check
-execute if score @s ch_harmonizer.player.cooldown_lift_wand matches ..0 if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
+execute unless score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
 
 execute if predicate {"type": "entity_properties",entity:"this",predicate:{"type_specific/player":{advancements:{"ch_harmonizer:use_lift_wand":false}}}} run function ch_harmonizer:item/lift_wand/reset
 advancement revoke @s only ch_harmonizer:use_lift_wand
@@ -27,5 +29,8 @@ execute if score @s ch_harmonizer.player.use_lift_wand matches 30..66 anchored f
 execute if score @s ch_harmonizer.player.use_lift_wand matches 30..66 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle dust{color:14417663,scale:1} ~ ~ ~ 0.25 0.25 0.25 5 2 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 30..66 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle dust{color:14409215,scale:1} ~ ~ ~ 0.25 0.25 0.25 5 2 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 30..66 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle dust{color:16505855,scale:1} ~ ~ ~ 0.25 0.25 0.25 5 2 force
-execute if score @s ch_harmonizer.player.use_lift_wand matches 45..66 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-3866633} ~ ~ ~ 1.0 1.0 1.0 1 2 force
+execute if score @s ch_harmonizer.player.use_lift_wand matches 45..50 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-3866633} ~ ~ ~ 0.5 0.5 0.5 0 1 force
+execute if score @s ch_harmonizer.player.use_lift_wand matches 51..55 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-3866633} ~ ~ ~ 0.25 0.25 0.25 0 1 force
+execute if score @s ch_harmonizer.player.use_lift_wand matches 56..61 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-3866633} ~ ~ ~ 0.125 0.125 0.125 0 1 force
+execute if score @s ch_harmonizer.player.use_lift_wand matches 62..66 anchored feet positioned ^-0.3 ^ ^ positioned ~ ~2.25 ~ run particle flash{"color":-3866633} ~ ~ ~ 0.0 0.0 0.0 0 1 force
 execute if score @s ch_harmonizer.player.use_lift_wand matches 66 run function ch_harmonizer:item/lift_wand/used

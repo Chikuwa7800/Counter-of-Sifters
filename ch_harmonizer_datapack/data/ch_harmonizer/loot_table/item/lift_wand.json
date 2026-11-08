@@ -15,7 +15,12 @@
                             },
                             "lore": [
                                 {
-                                    "translate": "item.ch_harmonizer.lift_wand.lore",
+                                    "translate": "item.ch_harmonizer.lift_wand.lore0",
+                                    "color": "gray",
+                                    "italic": false
+                                },
+                                {
+                                    "translate": "item.ch_harmonizer.lift_wand.lore1",
                                     "color": "gray",
                                     "italic": false
                                 }

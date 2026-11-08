@@ -1,0 +1,26 @@
+{
+    "criteria":{
+        "by_function":{
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "display": {
+        "title": {
+            "translate": "advancements.adventure.place_soul_protector.title"
+        },
+        "description": {
+            "translate": "advancements.adventure.place_soul_protector.description"
+        },
+        "icon": {
+            "id": "acacia_button",
+            "components": {
+                "item_model": "ch_harmonizer:soul_protector"
+            }
+        },
+        "frame": "goal",
+        "hidden": false,
+        "announce_to_chat": true,
+        "show_toast": true
+    },
+    "parent": "ch_harmonizer:kill_harmonizer"
+}

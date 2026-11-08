@@ -25,10 +25,14 @@ execute store result score $ch_harmonizer.gamerule.spawn_monsters ch_harmonizer.
 execute store result score $ch_harmonizer.difficulty ch_harmonizer.amount run difficulty
 execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 
-execute as @e[tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
+execute as @e[type=#ch_harmonizer:displays,tag=ch_harmonizer.complex_particle] at @s run function ch_harmonizer:complex_particle/tick
 
 execute as @e[type=item,predicate=ch_harmonizer:is_echo_shard,tag=!ch_harmonizer.defined_echo_shard] run function ch_harmonizer:echo_shard
 
 execute as @a at @s run function ch_harmonizer:player_tick
 
 execute as @e[type=#ch_harmonizer:can_be_tamed,tag=!ch_harmonizer.is_tamed] run function ch_harmonizer:tamed_mobs
+
+execute as @e[type=armor_stand,tag=ch_harmonizer.soul_protector.armor_stand] at @s rotated 0 0 run function ch_harmonizer:block/soul_protector/place
+
+execute as @e[type=item_display,tag=ch_harmonizer.soul_protector] at @s run function ch_harmonizer:block/soul_protector/tick

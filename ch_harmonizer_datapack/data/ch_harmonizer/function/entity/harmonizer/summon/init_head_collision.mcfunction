@@ -5,7 +5,7 @@
 #||        @z_ch_harmonizer_model:harmonizer/zzz/summon/on_summon/custom_locator_collision_head
 #||
 #|| ------ End ------ ||#
-data merge entity @s {Silent:1b,PersistenceRequired:1b,NoAI:1b,attributes:[{id:"minecraft:scale",base:6},{id:"max_health",base:1000}],active_effects:[{id:"minecraft:invisibility",amplifier:0,duration:-1,show_particles:0b,show_icon:0b,ambient:0b}],Health:1000f,DeathTime:19,drop_chances:{saddle:0}}
+data merge entity @s {Silent:1b,PersistenceRequired:1b,NoAI:1b,CanPickUpLoot:false,attributes:[{id:"minecraft:scale",base:6},{id:"max_health",base:1000}],active_effects:[{id:"minecraft:invisibility",amplifier:0,duration:-1,show_particles:0b,show_icon:0b,ambient:0b}],Health:1000f,DeathTime:19,drop_chances:{saddle:0}}
 item replace entity @s saddle with saddle[enchantments={"ch_harmonizer:harmonizer":1}]
 data merge entity @s {CustomName:{translate:"entity.ch_harmonizer.harmonizer"},CustomNameVisible: false}
 scoreboard players operation @s eii.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] eii.entity_id

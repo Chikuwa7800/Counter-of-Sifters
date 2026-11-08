@@ -17,5 +17,5 @@
         "announce_to_chat": true,
         "show_toast": true
     },
-    "parent": "ch_harmonizer:tame_harmonzier"
+    "parent": "ch_harmonizer:tame_harmonizer"
 }

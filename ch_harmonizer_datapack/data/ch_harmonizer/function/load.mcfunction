@@ -51,16 +51,16 @@ scoreboard objectives add ch_harmonizer.player.armor dummy
 scoreboard objectives add ch_harmonizer.player.tame_ratio dummy
 scoreboard objectives add ch_harmonizer.player.use_lift_wand dummy
 scoreboard objectives add ch_harmonizer.player.cooldown_lift_wand dummy
+scoreboard objectives add ch_harmonizer.player.experience.point dummy
+scoreboard objectives add ch_harmonizer.player.experience.level dummy
+scoreboard objectives add ch_harmonizer.player.experience dummy
 
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt_random dummy
 scoreboard objectives add ch_harmonizer.soul_corrupted.bolt dummy
 
 scoreboard objectives add ch_harmonizer.entity.is_tamed dummy
 
-scoreboard objectives add ch_harmonizer.owner_uuid.0 dummy
-scoreboard objectives add ch_harmonizer.owner_uuid.1 dummy
-scoreboard objectives add ch_harmonizer.owner_uuid.2 dummy
-scoreboard objectives add ch_harmonizer.owner_uuid.3 dummy
+scoreboard objectives add ch_harmonizer.owner dummy
 scoreboard objectives add ch_harmonizer.harmonizer_amount dummy
 
 scoreboard objectives add ch_harmonizer.hurt_flash dummy

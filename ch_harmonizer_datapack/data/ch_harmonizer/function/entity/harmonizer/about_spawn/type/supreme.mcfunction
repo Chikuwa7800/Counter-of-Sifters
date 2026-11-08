@@ -14,6 +14,6 @@ execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] run execute store resul
 execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] run execute store result score @s ch_custom_entity.health.now run data get entity @s data."first_health"
 execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] at @s run function z_ch_harmonizer_model:harmonizer/variants/soul_corrupted/apply
 tag @n[tag=z_ch_harmonizer_model.harmonizer.root] add ch_harmonizer.root.condition.soul_corrupted
-tag @n[tag=z_ch_harmonizer_model.harmonizer.root] add ch_harmonizer.root.condition.soul_corrupted.spureme
+tag @n[tag=z_ch_harmonizer_model.harmonizer.root] add ch_harmonizer.root.condition.soul_corrupted.supreme
 tag @n[tag=z_ch_harmonizer_model.harmonizer.root] add ch_harmonizer.root.condition.can_summon_floaty_sentinel
 execute as @n[tag=z_ch_harmonizer_model.harmonizer.root] run function ch_harmonizer:entity/harmonizer/soul_corrupt/select_all

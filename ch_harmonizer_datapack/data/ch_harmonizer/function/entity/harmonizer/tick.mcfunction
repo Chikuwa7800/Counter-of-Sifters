@@ -13,7 +13,7 @@ execute store result score @s ch_harmonizer.harmonizer_amount if entity @e[tag=z
 $execute store result score @s bullet.previous_ammo run data get entity @n[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] InLove
 execute if score @s bullet.previous_ammo matches 1.. run function ch_harmonizer:entity/harmonizer/health with entity @s data
 
-$execute unless entity @s[tag=ch_harmonizer.root.has_owner] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
+$execute if entity @s[tag=!ch_harmonizer.root.has_owner,tag=!ch_harmonizer.root.condition.soul_corrupted] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
 
 $execute if entity @s[tag=!ch_harmonizer.root.untamed] as @e[tag=ch_harmonizer.root.untamed,tag=ch_harmonizer.collision] if score @s eii.entity_id matches $(id) run tag @s remove ch_harmonizer.root.untamed
 

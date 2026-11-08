@@ -17,5 +17,5 @@
         "announce_to_chat": true,
         "show_toast": true
     },
-    "parent": "ch_harmonizer:kill_harmonzier_soul_corrupted"
+    "parent": "ch_harmonizer:kill_harmonizer_soul_corrupted"
 }
