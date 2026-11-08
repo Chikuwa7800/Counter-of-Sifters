@@ -4,4 +4,5 @@ execute store result storage animated_java:temp args.id int 1 run scoreboard pla
 # Data Manager: Read
 function animated_java:global/data_manager/read with storage animated_java:temp args
 function z_ch_harmonizer_model:groobler_sentinel/variants/default/zzz/0 with storage animated_java:temp entry.data.uuids_by_name
+execute on passengers if entity @s[tag=!z_ch_harmonizer_model.groobler_sentinel.bone.iris] run data remove entity @s brightness
 return 1

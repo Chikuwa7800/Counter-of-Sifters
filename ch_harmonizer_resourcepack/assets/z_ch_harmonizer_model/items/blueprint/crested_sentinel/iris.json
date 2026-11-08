@@ -8,7 +8,27 @@
 				"when": "hurt",
 				"model": {
 					"type": "minecraft:model",
-					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/hurt_slot/hurt",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/texture/hurt",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "enraged",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/texture/enraged",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			},
+			{
+				"when": "hurt_enraged",
+				"model": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/texture/hurt_enraged",
 					"tints": [
 						{"type": "minecraft:dye", "default": [1, 1, 1]}
 					]
@@ -17,7 +37,7 @@
 		],
 		"fallback": {
 			"type": "minecraft:model",
-			"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/hurt_slot",
+			"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/iris/texture",
 			"tints": [
 				{"type": "minecraft:dye", "default": [1, 1, 1]}
 			]

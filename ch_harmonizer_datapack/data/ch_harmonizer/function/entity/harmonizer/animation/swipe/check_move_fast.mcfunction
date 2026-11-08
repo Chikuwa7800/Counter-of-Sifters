@@ -39,5 +39,4 @@
     positioned ^ ^ ^-2 \
     run function ch_harmonizer:entity/harmonizer/animation/move/forward with entity @s data."move"
    #だめかぁ
-    execute if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] if block ~ ~11.125 ~ #ch_harmonizer:no_collision_exclude_liquid run tp ~ ~0.125 ~
     tag @s remove ch_harmonizer.root.behaive.could_move_forward

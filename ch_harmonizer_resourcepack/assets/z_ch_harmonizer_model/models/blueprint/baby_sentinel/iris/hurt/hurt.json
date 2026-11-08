@@ -1,7 +1,0 @@
-{
-	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
-	"parent": "z_ch_harmonizer_model:blueprint/baby_sentinel/iris/hurt",
-	"textures": {
-		"slot_hurt": "z_ch_harmonizer_model:blueprint/baby_sentinel/hurt"
-	}
-}

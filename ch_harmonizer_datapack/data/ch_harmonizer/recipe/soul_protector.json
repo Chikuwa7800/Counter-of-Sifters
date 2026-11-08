@@ -28,6 +28,11 @@
                     "translate": "item.ch_harmonizer.soul_protector.lore1",
                     "color": "gray",
                     "italic": false
+                },
+                {
+                    "translate": "item.ch_harmonizer.soul_protector.lore2",
+                    "color": "gray",
+                    "italic": false
                 }
             ],
             "custom_data":{

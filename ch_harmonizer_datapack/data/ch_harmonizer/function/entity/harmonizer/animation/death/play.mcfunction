@@ -7,8 +7,6 @@
 #|| ------ End ------ ||#
 function ch_harmonizer:entity/harmonizer/animation/reset
 
-
-function z_ch_harmonizer_model:harmonizer/variants/default/apply
 $execute unless entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run function $(model)/variants/hurt/apply
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run function z_ch_harmonizer_model:harmonizer/variants/hurt_soul_corrupt/apply
 function z_ch_harmonizer_model:harmonizer/animations/death/play
@@ -25,5 +23,11 @@ execute if entity @s[tag=!ch_harmonizer.root.condition.soul_corrupted,tag=ch_har
 execute if entity @s[tag=!ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run loot spawn ~ ~ ~ loot ch_harmonizer:entities/normal
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run loot spawn ~ ~ ~ loot ch_harmonizer:entities/soul_corrupted
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=ch_harmonizer.root.condition.soul_corrupted.supreme] run loot spawn ~ ~ ~ loot ch_harmonizer:entities/supreme
+
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":200,"min":0,"max":75}
+execute if entity @s[tag=!ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":75,"min":0,"max":25}
+execute if entity @s[tag=!ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":50,"min":0,"max":0}
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=!ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=!ch_harmonizer.root.condition.soul_corrupted.supreme] run function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":100,"min":0,"max":50}
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted,tag=ch_harmonizer.root.condition.can_summon_floaty_sentinel,tag=ch_harmonizer.root.condition.soul_corrupted.supreme] run function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":500,"min":0,"max":500}
 playsound ch_harmonizer:entity.harmonizer.death hostile @a ~ ~ ~ 4 1
 function ch_harmonizer:complex_particle/enrage_circle/play

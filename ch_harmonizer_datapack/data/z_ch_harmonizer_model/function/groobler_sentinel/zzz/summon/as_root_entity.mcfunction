@@ -12,7 +12,7 @@ function animated_java:global/data_manager/read with storage animated_java:temp 
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.root_uuid set from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.blueprint_id set value "z_ch_harmonizer_model:groobler_sentinel"
-data modify storage animated_java:temp entry.data.rig_hash set value "691f306086a0fd6539f2e1974aec6453bfd453cb56b43ae52c9a88b2685f736f"
+data modify storage animated_java:temp entry.data.rig_hash set value "dd22259a9299c92b2a8096209dc631b51a98ab456a3ffc21db64f11ec27137d2"
 tp @s ~ ~ ~ ~ ~
 summon minecraft:mannequin ^0 ^-0.125 ^0 {Tags:["aj.global.bone.body.decendant","aj.global.bone.body.decendant.locator","aj.global.bone.body.tree","aj.global.bone.collision1.child","aj.global.bone.collision1.child.locator","aj.global.bone.collision1.decendant","aj.global.bone.collision1.decendant.locator","aj.global.bone.collision1.tree","aj.global.entity","aj.global.locator","aj.global.node","aj.global.node.collision","aj.new","z_ch_harmonizer_model.groobler_sentinel.bone.body.decendant","z_ch_harmonizer_model.groobler_sentinel.bone.body.decendant.locator","z_ch_harmonizer_model.groobler_sentinel.bone.body.tree","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.child","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.child.locator","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.decendant","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.decendant.locator","z_ch_harmonizer_model.groobler_sentinel.bone.collision1.tree","z_ch_harmonizer_model.groobler_sentinel.entity","z_ch_harmonizer_model.groobler_sentinel.locator","z_ch_harmonizer_model.groobler_sentinel.locator.collision","z_ch_harmonizer_model.groobler_sentinel.node","z_ch_harmonizer_model.groobler_sentinel.node.collision"]}
 execute as @n[ type=minecraft:mannequin, tag=z_ch_harmonizer_model.groobler_sentinel.locator.collision, tag=aj.new, distance=..1 ] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_locator/collision
@@ -25,9 +25,6 @@ data modify storage animated_java:temp entry.data.uuids_by_name.head set from st
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.mouse1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/mouse1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.mouse1 set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright5] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright5
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright5 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.eye] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/eye
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.eye set from storage animated_java:gu out
@@ -40,33 +37,18 @@ data modify storage animated_java:temp entry.data.uuids_by_name.tongue1 set from
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.stomach] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/stomach
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.stomach set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.left] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/left
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright1
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright1 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.right] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/right
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright4] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright4
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright4 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.left1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/left1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.left1 set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright2] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright2
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright2 set from storage animated_java:gu out
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.right1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/right1
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
 data modify storage animated_java:temp entry.data.uuids_by_name.right1 set from storage animated_java:gu out
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright3] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/as_node/bright3
-data modify storage animated_java:temp entry.data.uuids append from storage animated_java:gu out
-data modify storage animated_java:temp entry.data.uuids_by_name.bright3 set from storage animated_java:gu out
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
 function z_ch_harmonizer_model:groobler_sentinel/zzz/set_default_pose
@@ -86,12 +68,6 @@ function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/zzz/2 with storage a
 data modify storage animated_java:temp entry.data.uuids append from storage animated_java:temp uuids
 # Data Manager: Write
 function animated_java:global/data_manager/write with storage animated_java:temp args
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright5] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright5
 execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.iris] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_iris
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright1] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright1
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright4] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright4
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright2] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright2
-execute on passengers if entity @s[tag=z_ch_harmonizer_model.groobler_sentinel.node.bright3] run function z_ch_harmonizer_model:groobler_sentinel/zzz/summon/on_summon/bone_bright3
 tag @s remove aj.new
 execute on passengers run tag @s remove aj.new

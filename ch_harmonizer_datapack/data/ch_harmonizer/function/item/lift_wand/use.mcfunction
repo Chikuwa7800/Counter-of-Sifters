@@ -8,7 +8,7 @@
 execute unless score @s ch_harmonizer.player.experience matches 160.. if predicate ch_harmonizer:has_lift_wand_ready run function ch_harmonizer:item/lift_wand/cannot_use/check
 execute if score @s ch_harmonizer.player.experience matches 160.. if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
 execute if score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if predicate ch_harmonizer:has_lift_wand_ready run function ch_harmonizer:item/lift_wand/cannot_use/check
-execute unless score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
+execute unless score @s ch_harmonizer.player.cooldown_lift_wand matches 1.. if score @s ch_harmonizer.player.experience matches 160.. if predicate ch_harmonizer:has_lift_wand_cannot_use run function ch_harmonizer:item/lift_wand/can_use/check
 
 execute if predicate {"type": "entity_properties",entity:"this",predicate:{"type_specific/player":{advancements:{"ch_harmonizer:use_lift_wand":false}}}} run function ch_harmonizer:item/lift_wand/reset
 advancement revoke @s only ch_harmonizer:use_lift_wand

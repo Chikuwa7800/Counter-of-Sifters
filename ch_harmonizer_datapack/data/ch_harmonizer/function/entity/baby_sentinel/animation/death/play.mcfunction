@@ -13,5 +13,6 @@ function z_ch_harmonizer_model:baby_sentinel/animations/death/play
 function ch_harmonizer:entity/baby_sentinel/behaivor/cannot_move
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death
+function ch_harmonizer:entity/experience_orb/_1_summon_onetime {"constant":4,"min":0,"max":0}
 $execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}
 playsound ch_harmonizer:entity.baby_sentinel.death hostile @a ~ ~ ~ 1 1

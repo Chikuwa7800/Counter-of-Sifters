@@ -64,3 +64,5 @@ scoreboard objectives add ch_harmonizer.owner dummy
 scoreboard objectives add ch_harmonizer.harmonizer_amount dummy
 
 scoreboard objectives add ch_harmonizer.hurt_flash dummy
+
+scoreboard objectives add ch_harmonizer.experience_orb dummy
