@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:player/advancements/killed_harmonizer
+#|| @ch_harmonizer:player/advancements/killed_harmonizer_with_tamed_harmonzier
 #||
 #||    # function
 #||        @ch_harmonizer:entity/harmonizer/animation/death/play

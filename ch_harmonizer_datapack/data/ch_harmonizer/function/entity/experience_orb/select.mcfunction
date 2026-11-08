@@ -1,3 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/experience_orb/select
+#||
+#||    # function
+#||        @ch_harmonizer:entity/experience_orb/summon
+#||        @ch_harmonizer:entity/experience_orb/_1_summon
+#||
+#|| ------ End ------ ||#
 execute if score @s ch_harmonizer.experience_orb matches 2477.. run return run function ch_harmonizer:entity/experience_orb/summon {"value":2477}
 execute if score @s ch_harmonizer.experience_orb matches 1237.. run return run function ch_harmonizer:entity/experience_orb/summon {"value":1237}
 execute if score @s ch_harmonizer.experience_orb matches 617.. run return run function ch_harmonizer:entity/experience_orb/summon {"value":617}

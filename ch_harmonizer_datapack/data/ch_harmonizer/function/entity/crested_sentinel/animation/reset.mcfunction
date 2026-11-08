@@ -8,7 +8,6 @@
 #||        @ch_harmonizer:entity/crested_sentinel/animation/idle_hostile/play
 #||        @ch_harmonizer:entity/crested_sentinel/animation/range/play
 #||        @ch_harmonizer:entity/crested_sentinel/behaivor/idle/find_target
-#||        @ch_harmonizer:entity/crested_sentinel/behaivor/idle/find_target_by_attack
 #||        @ch_harmonizer:entity/crested_sentinel/behaivor/idle/start
 #||
 #|| ------ End ------ ||#

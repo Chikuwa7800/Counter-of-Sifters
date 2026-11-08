@@ -1,3 +1,10 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:check_experience
+#||
+#||    # function
+#||        @ch_harmonizer:player_tick
+#||
+#|| ------ End ------ ||#
 execute store result score @s ch_harmonizer.player.experience.point run experience query @s points
 execute store result score @s ch_harmonizer.player.experience.level run experience query @s points
 execute if score @s ch_harmonizer.player.experience.level matches ..16 store result score @s ch_harmonizer.player.experience run compute entity @s integer {type:"add",inputs:[{type:"pow",base:{"type":"score",score:"ch_harmonizer.player.experience.level",target:"this"},exponent:2},{type:"mul",inputs:[6,{"type":"score",score:"ch_harmonizer.player.experience.level",target:"this"}]}]}

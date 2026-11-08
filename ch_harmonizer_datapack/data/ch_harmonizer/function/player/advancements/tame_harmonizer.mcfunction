@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @ch_harmonizer:player/advancements/tamed_harmonizer
+#|| @ch_harmonizer:player/advancements/tame_harmonizer
 #||
 #||    # function
 #||        @ch_harmonizer:player/tame/success/main
