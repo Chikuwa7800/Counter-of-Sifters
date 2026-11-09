@@ -1,4 +1,7 @@
 {
+    "targets": { 
+        "swap": {} 
+    },
     "passes": [
         {
             "vertex_shader": "minecraft:core/screenquad",
@@ -11,7 +14,7 @@
                 }
             ],
 
-            "output": "minecraft:main",
+            "output": "swap",
 
             "uniforms": {
                 "ShakeConfig": [
