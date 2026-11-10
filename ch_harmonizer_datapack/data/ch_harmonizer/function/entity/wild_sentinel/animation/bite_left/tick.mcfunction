@@ -6,8 +6,8 @@
 #||
 #|| ------ End ------ ||#
 scoreboard players add @s ch_custom_entity.animation.tick 1
-$execute if score @s ch_custom_entity.animation.tick matches ..14 facing entity @e[scores={eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~ 0
-$execute if score @s ch_custom_entity.animation.tick matches 15..26 on vehicle unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..1,predicate=ch_harmonizer:not_invulnerable] positioned ^ ^ ^0.35 if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.25 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.5 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-1 ~ #ch_harmonizer:no_collision_exclude_liquid rotated ~ 0 run tp @s ~ ~ ~
+$execute if score @s ch_custom_entity.animation.tick matches ..14 facing entity @e[scores={ch_harm_eii.entity_id=$(targeting_id)},limit=1] feet run rotate @s ~ 0
+$execute if score @s ch_custom_entity.animation.tick matches 15..26 on vehicle unless entity @e[scores={ch_harm_eii.entity_id=$(targeting_id)},limit=1,distance=..1,predicate=ch_harmonizer:not_invulnerable] positioned ^ ^ ^0.35 if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.25 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-0.5 ~ #ch_harmonizer:no_collision_exclude_liquid unless block ~ ~-1 ~ #ch_harmonizer:no_collision_exclude_liquid rotated ~ 0 run tp @s ~ ~ ~
 execute if score @s ch_custom_entity.animation.tick matches 15..26 on vehicle run data merge entity @s {OnGround:1b}
 execute if score @s ch_custom_entity.animation.tick matches 15 run function ch_harmonizer:entity/wild_sentinel/animation/bite_left/jump
 execute if score @s ch_custom_entity.animation.tick matches 15 run playsound entity.horse.step hostile @a ~ ~ ~ 1 2

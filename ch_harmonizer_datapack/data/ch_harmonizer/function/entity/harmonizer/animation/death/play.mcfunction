@@ -12,7 +12,7 @@ execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] run functi
 function z_ch_harmonizer_model:harmonizer/animations/death/play
 tag @s add ch_harmonizer.root.animation.death
 tag @s add ch_custom_entity.death
-$execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}
+$execute as @e[tag=ch_custom_entity.collision] if score @s ch_harm_eii.entity_id matches $(id) run data merge entity @s {Invulnerable:1b}
 $execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted] as @a[tag=ch_harmonizer.player.attacked_to_harmonizer.$(id)] at @s run function ch_harmonizer:player/advancements/killed_harmonizer_soul_corrupted
 $execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.supreme] as @a[tag=ch_harmonizer.player.attacked_to_harmonizer.$(id)] at @s run function ch_harmonizer:player/advancements/killed_harmonizer_supreme
 $execute as @e[tag=ch_harmonizer.root.has_owner,distance=..40] at @s run function ch_harmonizer:player/advancements/killed_harmonizer_with_tamed_harmonzier {"id":$(id)}

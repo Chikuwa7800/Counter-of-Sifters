@@ -2,7 +2,7 @@
 	"replace": false,
 	"values": [
 		"animated_java:global/data_manager/on_tick",
-		"bullet_sample:tick",
+		"ch_harm_bullet_sample:tick",
 		"ch_custom_entity:tick",
 		"ch_harmonizer:tick",
 		"animated_java:global/on_tick"

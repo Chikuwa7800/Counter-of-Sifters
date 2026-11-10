@@ -10,12 +10,12 @@ function ch_harmonizer:entity/harmonizer/bossber_amount with entity @s data
 
 execute store result score @s ch_harmonizer.harmonizer_amount if entity @e[tag=z_ch_harmonizer_model.harmonizer.root,distance=..50]
 
-$execute store result score @s bullet.previous_ammo run data get entity @n[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] InLove
-execute if score @s bullet.previous_ammo matches 1.. run function ch_harmonizer:entity/harmonizer/health with entity @s data
+$execute store result score @s ch_harm.bullet.previous_ammo run data get entity @n[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={ch_harm_eii.entity_id=$(id)}] InLove
+execute if score @s ch_harm.bullet.previous_ammo matches 1.. run function ch_harmonizer:entity/harmonizer/health with entity @s data
 
-$execute if entity @s[tag=!ch_harmonizer.root.has_owner,tag=!ch_harmonizer.root.condition.soul_corrupted] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
+$execute if entity @s[tag=!ch_harmonizer.root.has_owner,tag=!ch_harmonizer.root.condition.soul_corrupted] at @e[tag=ch_custom_entity.collision,tag=aj.global.node.collision_head,scores={ch_harm_eii.entity_id=$(id)}] positioned ~-1 ~ ~-1 if entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] run function ch_harmonizer:player/tame/random with entity @n[type=item,dx=1,dy=1,dz=1,tag=ch_harmonizer.defined_echo_shard,tag=ch_harmonizer.defined_echo_shard.has_thrower] data
 
-$execute if entity @s[tag=!ch_harmonizer.root.untamed] as @e[tag=ch_harmonizer.root.untamed,tag=ch_harmonizer.collision] if score @s eii.entity_id matches $(id) run tag @s remove ch_harmonizer.root.untamed
+$execute if entity @s[tag=!ch_harmonizer.root.untamed] as @e[tag=ch_harmonizer.root.untamed,tag=ch_harmonizer.collision] if score @s ch_harm_eii.entity_id matches $(id) run tag @s remove ch_harmonizer.root.untamed
 
 execute if entity @s[tag=ch_harmonizer.root.hurt_flash] run function ch_harmonizer:hurt_flash/tick with entity @s data
 
@@ -24,7 +24,7 @@ execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.Ranged] run
 
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/harmonizer/animation/death/tick
 
-$execute as @e[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,distance=..48] run tag @s add ch_harmonizer.player.attacked_to_harmonizer
+$execute as @e[tag=ch_custom_entity.collision] if score @s ch_harm_eii.entity_id matches $(id) on attacker if entity @s[predicate=ch_harmonizer:not_invulnerable,distance=..48] run tag @s add ch_harmonizer.player.attacked_to_harmonizer
 
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulRipple,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_ripple/cooltime with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulOrbs,tag=ch_harmonizer.root.has_target] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_orbs/cooltime with entity @s data

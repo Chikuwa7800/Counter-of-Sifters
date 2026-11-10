@@ -7,7 +7,7 @@
   execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
  # ターゲット選択
   # ターゲットが居なくなるとターゲット再選択
-   $execute unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..40,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/harmonizer/behaivor/set_target with entity @s data
+   $execute unless entity @e[scores={ch_harm_eii.entity_id=$(targeting_id)},limit=1,distance=..40,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/harmonizer/behaivor/set_target with entity @s data
   # 攻撃回数保存
    scoreboard players add @s ch_harmonizer.attacked_amount 1
   # 3行動するとターゲット再選択

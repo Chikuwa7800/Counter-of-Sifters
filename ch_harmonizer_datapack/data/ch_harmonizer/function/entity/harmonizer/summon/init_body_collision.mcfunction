@@ -8,10 +8,10 @@
 data merge entity @s {Silent:1b,PersistenceRequired:1b,NoAI:1b,CanPickUpLoot:false,attributes:[{id:"minecraft:scale",base:9.5},{id:"max_health",base:1000}],active_effects:[{id:"minecraft:invisibility",amplifier:0,duration:-1,show_particles:0b,show_icon:0b,ambient:0b}],Health:1000f,DeathTime:19,drop_chances:{saddle:0}}
 item replace entity @s saddle with saddle[enchantments={"ch_harmonizer:harmonizer":1}]
 data merge entity @s {CustomName:{translate:"entity.ch_harmonizer.harmonizer"},CustomNameVisible: false}
-scoreboard players operation @s eii.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] eii.entity_id
-execute store result entity @s data."id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] eii.entity_id
-scoreboard players operation @s bullet.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] bullet.entity_id
-execute store result entity @s data."bullet_id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] bullet.entity_id
+scoreboard players operation @s ch_harm_eii.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] ch_harm_eii.entity_id
+execute store result entity @s data."id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] ch_harm_eii.entity_id
+scoreboard players operation @s ch_harm.bullet.entity_id = @n[tag=z_ch_harmonizer_model.harmonizer.root] ch_harm.bullet.entity_id
+execute store result entity @s data."bullet_id" int 1 run scoreboard players get @n[tag=z_ch_harmonizer_model.harmonizer.root] ch_harm.bullet.entity_id
 $team add ch_harmonizer.harmonizer.$(id)
 $team modify ch_harmonizer.harmonizer.$(id) seeFriendlyInvisibles false
 $team modify ch_harmonizer.harmonizer.$(id) collisionRule always

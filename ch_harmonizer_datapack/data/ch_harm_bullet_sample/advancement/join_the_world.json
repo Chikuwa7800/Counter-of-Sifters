@@ -5,6 +5,6 @@
     }
   },
   "rewards": {
-    "function": "bullet_sample:set_entity_id"
+    "function": "ch_harm_bullet_sample:set_entity_id"
   }
 }

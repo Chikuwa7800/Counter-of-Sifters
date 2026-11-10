@@ -6,4 +6,4 @@
 #||
 #|| ------ End ------ ||#
 data merge entity @s {Tags:["ch_floaty_sentinel.connect_endpoint"],Duration:1,custom_particle:{type:"block",block_state:"air"}}
-$scoreboard players set @s eii.entity_id $(id)
+$scoreboard players set @s ch_harm_eii.entity_id $(id)

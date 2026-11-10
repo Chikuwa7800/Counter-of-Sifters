@@ -6,7 +6,7 @@
 #||
 #|| ------ End ------ ||#
 #予測で行ける？
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=..20] at @s positioned ^ ^ ^2.35 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=..20] at @s positioned ^ ^ ^2.35 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -24,7 +24,7 @@
     positioned ^ ^ ^-2 \
     run return run tp @s ~ ~ ~
 
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=20..40] at @s positioned ^ ^ ^2.5 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=20..40] at @s positioned ^ ^ ^2.5 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -42,7 +42,7 @@
     positioned ^ ^ ^-2 \
     run return run tp @s ~ ~ ~
 
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=40..] at @s positioned ^ ^ ^3 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=40..] at @s positioned ^ ^ ^3 positioned ~ ~$(height) ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -61,7 +61,7 @@
     run return run tp @s ~ ~ ~
 
    #予測無しなら行ける？
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=..20] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^2.35 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=..20] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^2.35 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -76,7 +76,7 @@
     positioned ^ ^ ^-2 \
     run return run tp @s ~ ~ ~
 
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=20..40] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^2.5 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=20..40] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^2.5 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -91,7 +91,7 @@
     positioned ^ ^ ^-2 \
     run return run tp @s ~ ~ ~
 
-    $execute if entity @a[scores={eii.entity_id=$(tamed_by)},distance=40..] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^3 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @a[scores={ch_harm_eii.entity_id=$(tamed_by)},distance=40..] if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^3 positioned ~ ~ ~ if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \

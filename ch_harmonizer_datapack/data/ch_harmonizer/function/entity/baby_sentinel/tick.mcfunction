@@ -13,7 +13,7 @@ function ch_harmonizer:entity/baby_sentinel/check_death with entity @s data
 
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return fail
 
-$execute as @n[tag=ch_custom_entity.collision] if score @s eii.entity_id matches $(id) run function ch_harmonizer:entity/baby_sentinel/in_block
+$execute as @n[tag=ch_custom_entity.collision] if score @s ch_harm_eii.entity_id matches $(id) run function ch_harmonizer:entity/baby_sentinel/in_block
 
 scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.1=1..}] ch_harmonizer.attack.cooldown.1 1
 scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.2=1..}] ch_harmonizer.attack.cooldown.2 1

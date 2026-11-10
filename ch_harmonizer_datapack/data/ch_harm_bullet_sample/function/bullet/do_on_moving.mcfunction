@@ -1,12 +1,12 @@
 #|| --- CrossRefs --- ||#
-#|| @bullet_sample:bullet/do_on_moving
+#|| @ch_harm_bullet_sample:bullet/do_on_moving
 #||
 #||    # function
-#||        @bullet_sample:bullet/move
+#||        @ch_harm_bullet_sample:bullet/move
 #||
 #|| ------ End ------ ||#
 ## 移動時に再起実行
  # hit検知
- function bullet_sample:bullet/check_hit
+ function ch_harm_bullet_sample:bullet/check_hit
  # 処理
   $function $(tick)
