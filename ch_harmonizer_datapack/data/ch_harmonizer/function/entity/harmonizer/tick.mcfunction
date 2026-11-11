@@ -20,6 +20,7 @@ $execute if entity @s[tag=!ch_harmonizer.root.untamed] as @e[tag=ch_harmonizer.r
 execute if entity @s[tag=ch_harmonizer.root.hurt_flash] run function ch_harmonizer:hurt_flash/tick with entity @s data
 
 execute if entity @s[tag=ch_harmonizer.root.effect.melee] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/attack/melee/tick
+execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.SoulSuppression] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/soul_suppression/check
 execute if entity @s[tag=ch_harmonizer.root.condition.soul_corrupted.Ranged] run function ch_harmonizer:entity/harmonizer/soul_corrupt/effect/tick/ranged/check
 
 execute if entity @s[tag=ch_harmonizer.root.animation.death] run return run function ch_harmonizer:entity/harmonizer/animation/death/tick

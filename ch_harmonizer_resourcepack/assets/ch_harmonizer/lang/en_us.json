@@ -48,6 +48,7 @@
     "item.ch_harmonizer.soul_protector": "Soul Protector",
     "item.ch_harmonizer.soul_protector.lore0": "Prevents Harmonizers from ",
     "item.ch_harmonizer.soul_protector.lore1": "spawning near players within a 32-block radius",
+    "item.ch_harmonizer.soul_protector.lore2": "And harmonizers do not spawn in the area",
     "subtitles.entity.baby_sentinel.bite": "Bites",
     "subtitles.entity.baby_sentinel.hurt": "Seedling hurts",
     "subtitles.entity.baby_sentinel.death": "Seedling dies",
