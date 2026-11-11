@@ -10,7 +10,7 @@
 #||        @z_ch_harmonizer_model:wild_sentinel/summon
 #||
 #|| ------ End ------ ||#
-function entity_id:_set_id
-execute store result entity @s data."id" int 1 run scoreboard players get @s eii.entity_id
-function bullet_sample:set_entity_id
-execute store result entity @s data."bullet_id" int 1 run scoreboard players get @s bullet.entity_id
+function ch_harm_entity_id:_set_id
+execute store result entity @s data."id" int 1 run scoreboard players get @s ch_harm_eii.entity_id
+function ch_harm_bullet_sample:set_entity_id
+execute store result entity @s data."bullet_id" int 1 run scoreboard players get @s ch_harm.bullet.entity_id

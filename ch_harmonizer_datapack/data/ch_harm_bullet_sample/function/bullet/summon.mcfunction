@@ -1,8 +1,8 @@
 #|| --- CrossRefs --- ||#
-#|| @bullet_sample:bullet/summon
+#|| @ch_harm_bullet_sample:bullet/summon
 #||
 #||    # function
-#||        @bullet_sample:_sample_bullet_summon
+#||        @ch_harm_bullet_sample:_sample_bullet_summon
 #||        @ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_1
 #||        @ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_2
 #||        @ch_harmonizer:entity/crested_sentinel/animation/range/summon_throun_3
@@ -14,9 +14,9 @@
 #|| ------ End ------ ||#
 ## 召喚
  # タグ付け
-  tag @s add bullet.shot
+  tag @s add ch_harm.bullet.shot
  # 弾召喚 with コマンドマクロ
-  $execute summon item_display run function bullet_sample:bullet/init {"damage_type":"$(damage_type)","speed":$(speed),"damage":$(damage),"head_damage":$(head_damage),"gravity":$(gravity),"tick":"$(tick)","hit":"$(hit)","delete_time":$(delete_time),"model":"$(model)"}
+  $execute summon item_display run function ch_harm_bullet_sample:bullet/init {"damage_type":"$(damage_type)","speed":$(speed),"damage":$(damage),"head_damage":$(head_damage),"gravity":$(gravity),"tick":"$(tick)","hit":"$(hit)","delete_time":$(delete_time),"model":"$(model)"}
  # タグ消し
-  tag @s remove bullet.shot
+  tag @s remove ch_harm.bullet.shot
   

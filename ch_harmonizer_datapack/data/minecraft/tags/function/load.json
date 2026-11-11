@@ -1,4 +1,4 @@
 {
 	"replace": false,
-	"values": ["animated_java:global/on_load", "bullet_sample:load", "ch_custom_entity:load", "ch_harmonizer:load", "entity_id:load"]
+	"values": ["animated_java:global/on_load", "ch_harm_bullet_sample:load", "ch_custom_entity:load", "ch_harmonizer:load", "ch_harm_entity_id:load"]
 }

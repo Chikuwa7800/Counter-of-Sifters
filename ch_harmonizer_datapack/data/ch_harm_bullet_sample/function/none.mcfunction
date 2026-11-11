@@ -1,5 +1,5 @@
 #|| --- CrossRefs --- ||#
-#|| @bullet_sample:none
+#|| @ch_harm_bullet_sample:none
 #||
 #|| ------ End ------ ||#
 ## 何もないよ

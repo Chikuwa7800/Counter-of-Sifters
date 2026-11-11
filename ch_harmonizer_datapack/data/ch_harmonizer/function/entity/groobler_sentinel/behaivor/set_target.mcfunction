@@ -9,7 +9,7 @@
  # 行動回数リセット
   scoreboard players reset @s ch_harmonizer.attacked_amount
  # 元ターゲットが永続的なターゲットの場合失敗
-  execute if entity @s[tag=ch_harmonizer.root.has_permanent_target] if score @n[predicate=ch_harmonizer:aliving,predicate=ch_harmonizer:not_invulnerable] eii.entity_id = @s ch_harmonizer.target.id run return fail
+  execute if entity @s[tag=ch_harmonizer.root.has_permanent_target] if score @n[predicate=ch_harmonizer:aliving,predicate=ch_harmonizer:not_invulnerable] ch_harm_eii.entity_id = @s ch_harmonizer.target.id run return fail
  # 現ターゲティングを解除
   scoreboard players reset @s ch_harmonizer.target.id
   tag @s remove ch_harmonizer.root.has_target

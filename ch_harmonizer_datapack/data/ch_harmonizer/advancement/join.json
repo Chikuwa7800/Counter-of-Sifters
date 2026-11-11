@@ -9,7 +9,7 @@
                     "predicate": {
                         "entity_tags": {
                             "none_of": [
-                                "eii.has_entity_id"
+                                "ch_harm_eii.has_entity_id"
                             ]
                         }
                     }
@@ -18,6 +18,6 @@
         }
     },
     "rewards": {
-        "function": "entity_id:_set_id"
+        "function": "ch_harm_entity_id:_set_id"
     }
 }

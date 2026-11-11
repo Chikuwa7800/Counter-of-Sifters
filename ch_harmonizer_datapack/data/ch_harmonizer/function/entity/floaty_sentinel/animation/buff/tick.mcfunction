@@ -8,8 +8,8 @@
 scoreboard players add @s ch_custom_entity.animation.tick 1
 execute if score @s ch_custom_entity.animation.tick matches 0 run playsound ch_harmonizer:entity.harmonizer.buff.start.vocal hostile @a ~ ~ ~ 1 2
 execute if score @s ch_custom_entity.animation.tick matches 0 run playsound ch_harmonizer:entity.harmonizer.buff.start.foley hostile @a ~ ~ ~ 1 2
-$execute if score @s ch_custom_entity.animation.tick matches ..20 as @e[tag=ch_custom_entity.collision,tag=ch_floaty_sentinel.collision] if score @s eii.entity_id matches $(id) store result entity @s data."pos"."y" float 1 run data get entity @s Pos[1]
-$execute if score @s ch_custom_entity.animation.tick matches ..20 as @e[tag=ch_custom_entity.collision,tag=ch_floaty_sentinel.collision] if score @s eii.entity_id matches $(id) run function ch_harmonizer:entity/floaty_sentinel/animation/buff/decide_pos_of_buff_absorb_dot with entity @s data."pos"
+$execute if score @s ch_custom_entity.animation.tick matches ..20 as @e[tag=ch_custom_entity.collision,tag=ch_floaty_sentinel.collision] if score @s ch_harm_eii.entity_id matches $(id) store result entity @s data."pos"."y" float 1 run data get entity @s Pos[1]
+$execute if score @s ch_custom_entity.animation.tick matches ..20 as @e[tag=ch_custom_entity.collision,tag=ch_floaty_sentinel.collision] if score @s ch_harm_eii.entity_id matches $(id) run function ch_harmonizer:entity/floaty_sentinel/animation/buff/decide_pos_of_buff_absorb_dot with entity @s data."pos"
 execute if score @s ch_custom_entity.animation.tick matches 30 run scoreboard players reset @s ch_harmonizer.amount
 execute if score @s ch_custom_entity.animation.tick matches 30.. unless entity @n[tag=ch_harmonizer.sifters,distance=0.01..20] run function ch_harmonizer:entity/floaty_sentinel/animation/buff/end_play
 execute if score @s ch_custom_entity.animation.tick matches 30.. unless entity @n[tag=ch_harmonizer.sifters,distance=0.01..20] run scoreboard players set @s ch_custom_entity.animation.tick 301

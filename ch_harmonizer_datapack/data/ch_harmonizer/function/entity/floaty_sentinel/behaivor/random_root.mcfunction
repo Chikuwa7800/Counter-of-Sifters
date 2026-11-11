@@ -8,7 +8,7 @@
   
  # ターゲット選択
   # ターゲットが居なくなるとターゲット再選択
-   $execute unless entity @e[scores={eii.entity_id=$(targeting_id)},limit=1,distance=..32,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/floaty_sentinel/behaivor/set_target
+   $execute unless entity @e[scores={ch_harm_eii.entity_id=$(targeting_id)},limit=1,distance=..32,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/floaty_sentinel/behaivor/set_target
   # 攻撃回数保存
    scoreboard players add @s ch_harmonizer.attacked_amount 1
   # 3行動するとターゲット再選択
