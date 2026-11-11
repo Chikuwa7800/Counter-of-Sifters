@@ -14,3 +14,4 @@ function ch_harmonizer:check_experience
 execute if predicate ch_harmonizer:has_lift_wand run function ch_harmonizer:item/lift_wand/use
 execute unless entity @s[tag=ch_harmonizer.harmonizer_cannot_spawn] if entity @n[type=item_display,tag=ch_harmonizer.soul_protector,distance=..32] run tag @s add ch_harmonizer.harmonizer_cannot_spawn
 execute if entity @s[tag=ch_harmonizer.harmonizer_cannot_spawn] unless entity @n[type=item_display,tag=ch_harmonizer.soul_protector,distance=..32] run tag @s remove ch_harmonizer.harmonizer_cannot_spawn
+execute if score @s ch_harmonizer.player.death_count matches 1.. run function ch_harmonizer:death_reset

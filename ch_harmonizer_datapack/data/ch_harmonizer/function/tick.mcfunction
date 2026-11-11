@@ -22,6 +22,7 @@ execute store result score $ch_harmonizer.number.players ch_harmonizer.amount if
 execute store result score $ch_harmonizer.number.hostile_harmonziers ch_harmonizer.amount if entity @e[tag=z_ch_harmonizer_model.harmonizer.root,tag=!ch_harmonizer.root.has_owner]
 execute store result score $ch_harmonizer.gamerule.spawn_mobs ch_harmonizer.amount run gamerule spawn_mobs
 execute store result score $ch_harmonizer.gamerule.spawn_monsters ch_harmonizer.amount run gamerule spawn_monsters
+execute store result score $ch_harmonizer.gamerule.pvp ch_harmonizer.amount run gamerule pvp
 execute store result score $ch_harmonizer.difficulty ch_harmonizer.amount run difficulty
 execute if score $ch_harmonizer.number.players ch_harmonizer.amount matches ..0 run scoreboard players set $ch_harmonizer.number.players ch_harmonizer.amount 1
 

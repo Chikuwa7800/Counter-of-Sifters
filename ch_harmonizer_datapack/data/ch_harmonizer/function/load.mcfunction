@@ -67,3 +67,5 @@ scoreboard objectives add ch_harmonizer.harmonizer_amount dummy
 scoreboard objectives add ch_harmonizer.hurt_flash dummy
 
 scoreboard objectives add ch_harmonizer.experience_orb dummy
+
+scoreboard objectives add ch_harmonizer.player.death_count deathCount
