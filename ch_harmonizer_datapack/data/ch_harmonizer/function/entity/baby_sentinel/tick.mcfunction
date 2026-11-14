@@ -25,4 +25,4 @@ function ch_harmonizer:entity/baby_sentinel/move with entity @s data
 
 execute if entity @s[tag=ch_harmonizer.root.animation.bite] run function ch_harmonizer:entity/baby_sentinel/animation/bite/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/baby_sentinel/behaivor/idle/tick
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/baby_sentinel/behaivor/idle/tick

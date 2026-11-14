@@ -19,4 +19,4 @@ execute if entity @s[tag=ch_harmonizer.root.animation.move] run function ch_harm
 execute if entity @s[tag=ch_harmonizer.root.animation.swipe] run function ch_harmonizer:entity/floaty_sentinel/animation/swipe/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.buff] run function ch_harmonizer:entity/floaty_sentinel/animation/buff/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/floaty_sentinel/behaivor/idle/tick with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/floaty_sentinel/behaivor/idle/tick with entity @s data

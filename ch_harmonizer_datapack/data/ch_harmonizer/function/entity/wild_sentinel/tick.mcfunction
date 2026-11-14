@@ -30,4 +30,4 @@ execute if entity @s[tag=ch_harmonizer.root.animation.bite_left] run function ch
 execute if entity @s[tag=ch_harmonizer.root.animation.bite_right] run function ch_harmonizer:entity/wild_sentinel/animation/bite_right/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.backstep] run function ch_harmonizer:entity/wild_sentinel/animation/backstep/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/wild_sentinel/behaivor/idle/tick
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/wild_sentinel/behaivor/idle/tick

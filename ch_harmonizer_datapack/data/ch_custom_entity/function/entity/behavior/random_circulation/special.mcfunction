@@ -7,4 +7,4 @@
 #|| ------ End ------ ||#
 tag @s add ch_custom_entity.behaving
 scoreboard players reset @s ch_custom_entity.behavior.count
-$function $(behaive_2)
+$function $(behave_2)

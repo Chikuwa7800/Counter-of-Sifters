@@ -4,7 +4,7 @@
 #|| ------ End ------ ||#
 ## ランダム行動
  # アイドル状態なら実行切り上げ
-  execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
+  execute if entity @s[tag=ch_harmonizer.root.behave.idle] run return fail
 
  # ターゲットが居なくなるとターゲット再選択
    $execute unless entity @e[scores={ch_harm_eii.entity_id=$(targeting_id)},limit=1,distance=..32,predicate=ch_harmonizer:not_invulnerable] run return run function ch_harmonizer:entity/crested_sentinel/behaivor/set_target

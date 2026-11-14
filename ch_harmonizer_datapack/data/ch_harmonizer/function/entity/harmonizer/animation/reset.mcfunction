@@ -41,7 +41,7 @@ tag @s remove ch_harmonizer.root.animation.stun
 tag @s remove ch_harmonizer.root.animation.stun_in_buff
 tag @s remove ch_harmonizer.root.near_to_target
 tag @s remove ch_harmonizer.root.near_to_owner
-tag @s remove ch_harmonizer.root.behaive.idle
+tag @s remove ch_harmonizer.root.behave.idle
 tag @s remove ch_harmonizer.root.animation.sit
 tag @s remove ch_harmonizer.root.animation.sit_start
 tag @s remove ch_harmonizer.root.animation.sit_loop

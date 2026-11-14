@@ -27,4 +27,4 @@ function ch_harmonizer:entity/crested_sentinel/move with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.range] run function ch_harmonizer:entity/crested_sentinel/animation/range/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.escape] run function ch_harmonizer:entity/crested_sentinel/animation/escape/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/crested_sentinel/behaivor/idle/tick
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/crested_sentinel/behaivor/idle/tick

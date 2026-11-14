@@ -25,4 +25,4 @@ function ch_harmonizer:entity/groobler_sentinel/move with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.glob_lob] run function ch_harmonizer:entity/groobler_sentinel/animation/glob_lob/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.strike] run function ch_harmonizer:entity/groobler_sentinel/animation/strike/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/groobler_sentinel/behaivor/idle/tick
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/groobler_sentinel/behaivor/idle/tick

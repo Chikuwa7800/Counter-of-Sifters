@@ -11,4 +11,4 @@
 #||
 #|| ------ End ------ ||#
 $function $(model)/summon {args:{}}
-$execute as @n[tag=$(root_tag)] at @s run function ch_custom_entity:init {"model":"$(model)","root_tag":"$(root_tag)","collision_tag":"$(collision_tag)","tag0":"$(tag0)","tag1":"$(tag1)","max_health":$(max_health)00,"health":$(health)00,"tick":"$(tick)","death":"$(death)","behavior":"$(behavior)","circulation_count":$(circulation_count),"behaive_1":"$(behaive_1)","behaive_2":"$(behaive_2)","hurt":"$(hurt)"}
+$execute as @n[tag=$(root_tag)] at @s run function ch_custom_entity:init {"model":"$(model)","root_tag":"$(root_tag)","collision_tag":"$(collision_tag)","tag0":"$(tag0)","tag1":"$(tag1)","max_health":$(max_health)00,"health":$(health)00,"tick":"$(tick)","death":"$(death)","behavior":"$(behavior)","circulation_count":$(circulation_count),"behave_1":"$(behave_1)","behave_2":"$(behave_2)","hurt":"$(hurt)"}

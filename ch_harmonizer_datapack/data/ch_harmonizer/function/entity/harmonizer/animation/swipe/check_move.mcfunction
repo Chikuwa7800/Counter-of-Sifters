@@ -24,7 +24,7 @@
     positioned ^ ^ ^$(move_sign_inversed)2 \
     run function ch_harmonizer:entity/harmonizer/animation/swipe/forward with entity @s data."move_swipe"
    #予測無しなら行ける？
-    $execute if entity @s[tag=!ch_harmonizer.root.behaive.could_move_forward] at @s positioned ^ ^ ^$(move_sign)2 positioned ^ ^ ^$(move_for) if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
+    $execute if entity @s[tag=!ch_harmonizer.root.behave.could_move_forward] at @s positioned ^ ^ ^$(move_sign)2 positioned ^ ^ ^$(move_for) if block ~ ~ ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~1 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~2 ~ #ch_harmonizer:no_collision_exclude_liquid \
     if block ~ ~3 ~ #ch_harmonizer:no_collision_exclude_liquid \
@@ -39,4 +39,4 @@
     positioned ^ ^ ^$(move_sign_inversed)2 \
     run function ch_harmonizer:entity/harmonizer/animation/swipe/forward with entity @s data."move_swipe"
    #だめかぁ
-    tag @s remove ch_harmonizer.root.behaive.could_move_forward
+    tag @s remove ch_harmonizer.root.behave.could_move_forward

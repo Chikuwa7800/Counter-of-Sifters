@@ -12,7 +12,7 @@
 function z_ch_harmonizer_model:baby_sentinel/animations/pause_all
 scoreboard players set @s ch_custom_entity.animation.tick -1
 tag @s remove ch_custom_entity.behaving
-tag @s remove ch_harmonizer.root.behaive.idle
+tag @s remove ch_harmonizer.root.behave.idle
 tag @s remove ch_harmonizer.root.animation.death
 tag @s remove ch_harmonizer.root.animation.bite
 tag @s remove ch_harmonizer.root.animation.idle

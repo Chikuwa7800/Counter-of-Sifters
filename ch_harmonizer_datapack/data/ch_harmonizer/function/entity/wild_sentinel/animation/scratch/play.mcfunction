@@ -6,10 +6,10 @@
 #||
 #|| ------ End ------ ||#
 
-tag @s remove ch_harmonizer.root.behaive.bite_lefted
-tag @s remove ch_harmonizer.root.behaive.bite_righted
-tag @s remove ch_harmonizer.root.behaive.backsteped
-tag @s add ch_harmonizer.root.behaive.scratched
+tag @s remove ch_harmonizer.root.behave.bite_lefted
+tag @s remove ch_harmonizer.root.behave.bite_righted
+tag @s remove ch_harmonizer.root.behave.backsteped
+tag @s add ch_harmonizer.root.behave.scratched
 tag @s add ch_custom_entity.behaving
 
 scoreboard players remove @s[scores={ch_harmonizer.attack.cooldown.4=1..}] ch_harmonizer.attack.cooldown.4 75

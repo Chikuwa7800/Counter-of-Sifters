@@ -4,7 +4,7 @@
 #|| ------ End ------ ||#
 ## ランダム行動
  # アイドル状態なら実行切り上げ
-  execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
+  execute if entity @s[tag=ch_harmonizer.root.behave.idle] run return fail
   
  # ターゲット選択
   # ターゲットが居なくなるとターゲット再選択

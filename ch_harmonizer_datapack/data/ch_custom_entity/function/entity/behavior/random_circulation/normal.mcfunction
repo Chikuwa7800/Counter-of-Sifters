@@ -6,4 +6,4 @@
 #||
 #|| ------ End ------ ||#
 tag @s add ch_custom_entity.behaving
-$function $(behaive_1)
+$function $(behave_1)

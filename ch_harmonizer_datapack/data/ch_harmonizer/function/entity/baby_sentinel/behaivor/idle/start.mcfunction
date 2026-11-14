@@ -6,9 +6,9 @@
 #||        @ch_harmonizer:entity/baby_sentinel/_1_summon
 #||
 #|| ------ End ------ ||#
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run return fail
 function ch_harmonizer:entity/baby_sentinel/animation/reset
-tag @s add ch_harmonizer.root.behaive.idle
+tag @s add ch_harmonizer.root.behave.idle
 tag @s add ch_custom_entity.behaving
 function ch_harmonizer:entity/baby_sentinel/behaivor/can_move
 execute on vehicle run data remove entity @s Brain."memories"."minecraft:angry_at"

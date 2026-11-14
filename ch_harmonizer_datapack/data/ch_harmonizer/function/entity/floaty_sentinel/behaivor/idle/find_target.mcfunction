@@ -7,7 +7,7 @@
 #|| ------ End ------ ||#
 ## ターゲティング
  # アイドル状態か確認
-  execute unless entity @s[tag=ch_harmonizer.root.behaive.idle] run return fail
+  execute unless entity @s[tag=ch_harmonizer.root.behave.idle] run return fail
  # 最も近いやつがターゲット
   scoreboard players reset @s ch_harmonizer.target.id
   function ch_harmonizer:entity/floaty_sentinel/animation/reset

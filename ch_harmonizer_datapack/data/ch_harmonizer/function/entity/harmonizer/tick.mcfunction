@@ -45,7 +45,7 @@ execute if entity @s[tag=ch_harmonizer.root.animation.gravity_slam] run function
 execute if entity @s[tag=ch_harmonizer.root.animation.buff] run function ch_harmonizer:entity/harmonizer/animation/buff/tick with entity @s data
 execute if entity @s[tag=ch_harmonizer.root.animation.sit] run function ch_harmonizer:entity/harmonizer/animation/sit/tick with entity @s data
 
-execute if entity @s[tag=ch_harmonizer.root.behaive.idle] run function ch_harmonizer:entity/harmonizer/behaivor/idle/tick with entity @s data
+execute if entity @s[tag=ch_harmonizer.root.behave.idle] run function ch_harmonizer:entity/harmonizer/behaivor/idle/tick with entity @s data
 
 execute if entity @s[tag=ch_harmonizer.root.has_owner] run function ch_harmonizer:entity/harmonizer/has_owner with entity @s data
 
