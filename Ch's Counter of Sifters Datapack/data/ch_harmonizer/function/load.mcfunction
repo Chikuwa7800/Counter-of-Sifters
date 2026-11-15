@@ -6,7 +6,7 @@
 #||
 #|| ------ End ------ ||#
 
-tellraw @a "再読み込み完了"
+#tellraw @a "再読み込み完了"
 
 scoreboard objectives add ch_harmonizer.random dummy
 scoreboard objectives add ch_harmonizer.sifter_amount dummy
