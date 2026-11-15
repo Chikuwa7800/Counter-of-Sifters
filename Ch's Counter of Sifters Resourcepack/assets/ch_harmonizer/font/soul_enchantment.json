@@ -1,0 +1,121 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "chars": [
+                "0"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/soul_suppression.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "1"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/fire.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "2"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/ice.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "3"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/soul_leech.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "4"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/soul_orbs.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "5"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/health.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "6"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/melee.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "7"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/ranged.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "8"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/soul_ripple.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "9"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/speed.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "A"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/poison.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "B"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/lightning.png"
+        },
+        {
+            "type": "bitmap",
+            "chars": [
+                "C"
+            ],
+            "height": 8,
+            "ascent": 7,
+            "file": "ch_harmonizer:font/soul_enchantment/all.png"
+        }
+    ]
+}

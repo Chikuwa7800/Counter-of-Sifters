@@ -1,0 +1,186 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_aj_model_slot": "z_ch_harmonizer_model:blueprint/harmonizer/aj_model"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [-4, 6.06452, 1.80645],
+			"to": [1.80645, 20.77419, 1.80645],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [1.41935, 6.06452, 1.41935]
+			},
+			"faces": {
+				"north": {
+					"uv": [0, 3.4375, 0.9375, 5.6875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"south": {
+					"uv": [0.9375, 3.4375, 0, 5.6875],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [14.19355, 6.06452, 1.80645],
+			"to": [20, 20.77419, 1.80645],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [19.6129, 5.67742, 1.41935]
+			},
+			"faces": {
+				"north": {
+					"uv": [0.9375, 3.4375, 0, 5.6875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"south": {
+					"uv": [0, 3.4375, 0.9375, 5.6875],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [1.80645, 8, -4.3871],
+			"to": [14.19355, 16.90323, 8],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [4.90323, 4.51613, -4]
+			},
+			"faces": {
+				"north": {
+					"uv": [2, 2, 4, 3.4375],
+					"texture": "#slot_aj_model_slot"
+				},
+				"east": {
+					"uv": [0, 2, 2, 3.4375],
+					"texture": "#slot_aj_model_slot"
+				},
+				"south": {
+					"uv": [6, 2, 8, 3.4375],
+					"texture": "#slot_aj_model_slot"
+				},
+				"west": {
+					"uv": [4, 2, 6, 3.4375],
+					"texture": "#slot_aj_model_slot"
+				},
+				"up": {
+					"uv": [4, 2, 2, 0],
+					"texture": "#slot_aj_model_slot"
+				},
+				"down": {
+					"uv": [6, 0, 4, 2],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [5.67742, 8.3871, -5.16129],
+			"to": [10.32258, 12.25806, -4.3871],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [4.90323, 4.51613, -4]
+			},
+			"faces": {
+				"north": {
+					"uv": [0.125, 0.125, 0.875, 0.875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"east": {
+					"uv": [0, 0.125, 0.125, 0.875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"south": {
+					"uv": [1, 0.125, 1.75, 0.875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"west": {
+					"uv": [0.875, 0.125, 1, 0.875],
+					"texture": "#slot_aj_model_slot"
+				},
+				"up": {
+					"uv": [0.875, 0.125, 0.125, 0],
+					"texture": "#slot_aj_model_slot"
+				},
+				"down": {
+					"uv": [1.625, 0, 0.875, 0.125],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [1.84516, 6.45161, -4.29032],
+			"to": [14.15484, 8, -4.29032],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [4.94194, -0.51613, -3.90323]
+			},
+			"faces": {
+				"north": {
+					"uv": [6, 0.5, 7.9375, 0.75],
+					"texture": "#slot_aj_model_slot"
+				},
+				"south": {
+					"uv": [6, 0.5, 7.9375, 0.75],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [14.15484, 6.45161, -4],
+			"to": [14.15484, 8, 7.6129],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [4.86452, -0.51613, -3.6129]
+			},
+			"faces": {
+				"east": {
+					"uv": [6, 0, 7.875, 0.25],
+					"texture": "#slot_aj_model_slot"
+				},
+				"west": {
+					"uv": [7.875, 0, 6, 0.25],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		},
+		{
+			"from": [1.84516, 6.45161, -4],
+			"to": [1.84516, 8, 7.6129],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [-7.44516, -0.51613, -3.6129]
+			},
+			"faces": {
+				"east": {
+					"uv": [6, 0, 7.875, 0.25],
+					"texture": "#slot_aj_model_slot"
+				},
+				"west": {
+					"uv": [7.875, 0, 6, 0.25],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		}
+	]
+}

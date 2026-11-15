@@ -1,0 +1,50 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_texture_slot": "z_ch_harmonizer_model:blueprint/floaty_sentinel/texture"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [4, 5, 7],
+			"to": [12, 11, 8],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [6, 5, 9]
+			},
+			"faces": {
+				"north": {
+					"uv": [0.25, 8.25, 2.25, 9.75],
+					"texture": "#slot_texture_slot"
+				},
+				"east": {
+					"uv": [0, 8.25, 0.25, 9.75],
+					"texture": "#slot_texture_slot"
+				},
+				"south": {
+					"uv": [2.5, 8.25, 4.5, 9.75],
+					"texture": "#slot_texture_slot"
+				},
+				"west": {
+					"uv": [2.25, 8.25, 2.5, 9.75],
+					"texture": "#slot_texture_slot"
+				},
+				"up": {
+					"uv": [2.25, 8.25, 0.25, 8],
+					"texture": "#slot_texture_slot"
+				},
+				"down": {
+					"uv": [4.25, 8, 2.25, 8.25],
+					"texture": "#slot_texture_slot"
+				}
+			}
+		}
+	]
+}

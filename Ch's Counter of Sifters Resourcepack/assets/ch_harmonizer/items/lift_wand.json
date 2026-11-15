@@ -1,0 +1,62 @@
+{
+    "model": {
+        "type": "select",
+        "property":"minecraft:display_context",
+        "cases": [
+            {
+                "when": "none",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            },
+            {
+                "when": "gui",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            },
+            {
+                "when": "head",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            },
+            {
+                "when": "ground",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            },
+            {
+                "when": "fixed",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            },
+            {
+                "when": "on_shelf",
+                "model": {
+                    "type": "model",
+                    "model": "ch_harmonizer:item/lift_wand_in_gui"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "condition",
+            "property": "using_item",
+            "on_true": {
+                "type": "model",
+                "model": "ch_harmonizer:item/lift_wand_using"
+            },
+            "on_false": {
+                "type": "model",
+                "model": "ch_harmonizer:item/lift_wand"
+            }
+        }
+    }
+}

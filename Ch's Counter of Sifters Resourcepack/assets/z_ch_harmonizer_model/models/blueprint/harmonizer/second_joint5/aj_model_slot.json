@@ -1,0 +1,34 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"textures": {
+		"particle": "minecraft:item/pufferfish",
+		"slot_aj_model_slot": "z_ch_harmonizer_model:blueprint/harmonizer/aj_model"
+	},
+	"display": {
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	},
+	"elements": [
+		{
+			"from": [8, -16, 5],
+			"to": [8, 8, 11],
+			"rotation": {
+				"x": 0,
+				"y": 0,
+				"z": 0,
+				"origin": [9, 34, 9]
+			},
+			"faces": {
+				"east": {
+					"uv": [5.9375, 4.9375, 5.5625, 6.4375],
+					"texture": "#slot_aj_model_slot"
+				},
+				"west": {
+					"uv": [5.5625, 4.9375, 5.9375, 6.4375],
+					"texture": "#slot_aj_model_slot"
+				}
+			}
+		}
+	]
+}

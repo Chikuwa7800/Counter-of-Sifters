@@ -1,0 +1,58 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/head",
+				"tints": [
+					{"type": "minecraft:dye", "default": [1, 1, 1]}
+				]
+			},
+			{
+				"type": "minecraft:select",
+				"property": "minecraft:custom_model_data",
+				"index": 0,
+				"cases": [
+					{
+						"when": "hurt",
+						"model": {
+							"type": "minecraft:model",
+							"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/head/texture/hurt",
+							"tints": [
+								{"type": "minecraft:dye", "default": [1, 1, 1]}
+							]
+						}
+					},
+					{
+						"when": "enraged",
+						"model": {
+							"type": "minecraft:model",
+							"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/head/texture/enraged",
+							"tints": [
+								{"type": "minecraft:dye", "default": [1, 1, 1]}
+							]
+						}
+					},
+					{
+						"when": "hurt_enraged",
+						"model": {
+							"type": "minecraft:model",
+							"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/head/texture/hurt_enraged",
+							"tints": [
+								{"type": "minecraft:dye", "default": [1, 1, 1]}
+							]
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "z_ch_harmonizer_model:blueprint/crested_sentinel/head/texture",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		]
+	}
+}
