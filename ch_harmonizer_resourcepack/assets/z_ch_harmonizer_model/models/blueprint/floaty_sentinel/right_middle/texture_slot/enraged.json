@@ -1,7 +1,0 @@
-{
-	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
-	"parent": "z_ch_harmonizer_model:blueprint/floaty_sentinel/right_middle/texture_slot",
-	"textures": {
-		"slot_texture_slot": "z_ch_harmonizer_model:blueprint/floaty_sentinel/enraged"
-	}
-}
