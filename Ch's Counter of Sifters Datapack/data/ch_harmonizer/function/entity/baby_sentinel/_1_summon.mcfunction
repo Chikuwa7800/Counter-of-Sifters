@@ -1,0 +1,11 @@
+#|| --- CrossRefs --- ||#
+#|| @ch_harmonizer:entity/baby_sentinel/_1_summon
+#||
+#||    # function
+#||        @ch_harmonizer:entity/harmonizer/animation/roar/summon_baby_sentinel
+#||
+#|| ------ End ------ ||#
+function ch_custom_entity:summon {"tag0":"ch_harmonizer.sifters","tag1":"ch_harmonizer.sifters_without_harmonizer","model":"z_ch_harmonizer_model:baby_sentinel","root_tag":"z_ch_harmonizer_model.baby_sentinel.root","collision_tag":"ch_baby_sentinel.collision","max_health":10,"health":10,"tick":"ch_harmonizer:entity/baby_sentinel/tick","death":"ch_harmonizer:entity/baby_sentinel/animation/death/play with entity @s data","behavior":"custom","circulation_count":0,"behave_1":"ch_harmonizer:entity/baby_sentinel/behaivor/main with entity @s data","behave_2":"","hurt":"ch_harmonizer:entity/baby_sentinel/behaivor/hurt"}
+summon piglin ~ ~ ~ {Tags:["ch_baby_sentinel.ai"]}
+execute as @n[type=piglin,tag=ch_baby_sentinel.ai,distance=..0.001] run function ch_harmonizer:entity/baby_sentinel/summon_ai with entity @n[tag=z_ch_harmonizer_model.baby_sentinel.root] data
+execute as @n[tag=z_ch_harmonizer_model.baby_sentinel.root] at @s run function ch_harmonizer:entity/baby_sentinel/behaivor/idle/start
